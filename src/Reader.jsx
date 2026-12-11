@@ -68,7 +68,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
   const toggleSave = () => {
     const next = { ...saved };
     if (next[word.clean]) delete next[word.clean];
-    else next[word.clean] = { ar: word.clean, fr: word.fr, ln: word.ln, en: word.en, audio: word.audio, storyId: id, sentence: story.sentences[sel.s].ar, at: Date.now() };
+    else next[word.clean] = { ar: word.clean, spoken: word.spoken, fr: word.fr, ln: word.ln, en: word.en, audio: word.audio, storyId: id, sentence: story.sentences[sel.s].ar, at: Date.now() };
     setSaved(next);
   };
 
@@ -136,7 +136,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
                             setSel({ s: i, w: j });
                             playingRef.current = false;
                             setPlaying(-1);
-                            play(w.audio, w.clean, rate);
+                            play(w.audio, w.spoken, rate);
                           }}
                         >
                           {w.ar}
@@ -209,7 +209,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
           </div>
           <div className="sheet-en">{word.en}</div>
           <div className="row gap">
-            <button className="btn grow" onClick={() => play(word.audio, word.clean, rate)}>
+            <button className="btn grow" onClick={() => play(word.audio, word.spoken, rate)}>
               <Icon.speaker /> Listen
             </button>
             <button className={'btn grow ' + (isSaved ? 'saved' : 'primary')} onClick={toggleSave}>

@@ -13,7 +13,7 @@ import sys
 import edge_tts
 
 # Keep in step with VOICE in scripts/lib.mjs (it is part of every clip's file name)
-VOICE = "ar-EG-SalmaNeural"
+VOICE = "ar-EG-ShakirNeural"
 OUT = "public/audio"
 
 jobs = {}
@@ -23,7 +23,7 @@ for path in sorted(glob.glob("public/content/stories/*.json")):
     for s in story["sentences"]:
         jobs[s["audio"]] = s["audioText"]
         for w in s["words"]:
-            jobs[w["audio"]] = w["clean"]
+            jobs[w["audio"]] = w["spoken"]
 
 todo = [(p, t, VOICE) for p, t in jobs.items() if not os.path.exists(f"{OUT}/{p}")]
 

@@ -22,7 +22,7 @@ export default function Words({ saved, setSaved, settings, index, savedCount }) 
             <div key={w.ar} className="card word-card">
               <div className="row between top">
                 <div className="row gap">
-                  <button className="round-btn" aria-label={`Play ${w.fr}`} onClick={() => play(w.audio, w.ar, settings.speed)}>
+                  <button className="round-btn" aria-label={`Play ${w.fr}`} onClick={() => play(w.audio, w.spoken || w.ar, settings.speed)}>
                     <Icon.play />
                   </button>
                   <div>
