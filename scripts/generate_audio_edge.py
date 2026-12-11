@@ -9,6 +9,7 @@ import glob
 import json
 import os
 import sys
+import time
 
 import edge_tts
 
@@ -39,6 +40,8 @@ os.makedirs(f"{OUT}/w", exist_ok=True)
 
 failed = []
 done = 0
+# Stop starting new clips after 15 minutes so the ones made so far still get saved
+DEADLINE = time.monotonic() + 15 * 60
 
 
 async def make(path, text, voice, sem):
@@ -46,9 +49,12 @@ async def make(path, text, voice, sem):
     out = f"{OUT}/{path}"
     tmp = out + ".part"
     async with sem:
+        if time.monotonic() > DEADLINE:
+            failed.append((path, text, 'out of time'))
+            return
         for attempt in range(5):
             try:
-                await edge_tts.Communicate(text, voice).save(tmp)
+                await asyncio.wait_for(edge_tts.Communicate(text, voice).save(tmp), timeout=45)
                 if os.path.getsize(tmp) < 500:
                     raise RuntimeError("empty audio")
                 os.replace(tmp, out)
