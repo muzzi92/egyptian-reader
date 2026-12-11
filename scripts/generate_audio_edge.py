@@ -25,7 +25,14 @@ for path in sorted(glob.glob("public/content/stories/*.json")):
         for w in s["words"]:
             jobs[w["audio"]] = w["clean"]
 
-todo = [(p, t) for p, t in jobs.items() if not os.path.exists(f"{OUT}/{p}")]
+todo = [(p, t, VOICE) for p, t in jobs.items() if not os.path.exists(f"{OUT}/{p}")]
+
+# Optional listening test (content/audio-test.json → public/audio-test)
+if os.path.exists("content/audio-test.json"):
+    with open("content/audio-test.json", encoding="utf-8") as f:
+        for item in json.load(f):
+            if not os.path.exists(f"public/audio-test/{item['file']}"):
+                todo.append(("../audio-test/" + item["file"], item["text"], item["voice"]))
 print(f"{len(jobs)} clips needed, {len(todo)} missing")
 os.makedirs(f"{OUT}/s", exist_ok=True)
 os.makedirs(f"{OUT}/w", exist_ok=True)
@@ -34,14 +41,14 @@ failed = []
 done = 0
 
 
-async def make(path, text, sem):
+async def make(path, text, voice, sem):
     global done
     out = f"{OUT}/{path}"
     tmp = out + ".part"
     async with sem:
         for attempt in range(5):
             try:
-                await edge_tts.Communicate(text, VOICE).save(tmp)
+                await edge_tts.Communicate(text, voice).save(tmp)
                 if os.path.getsize(tmp) < 500:
                     raise RuntimeError("empty audio")
                 os.replace(tmp, out)
@@ -59,7 +66,7 @@ async def make(path, text, sem):
 
 async def main():
     sem = asyncio.Semaphore(4)
-    await asyncio.gather(*(make(p, t, sem) for p, t in todo))
+    await asyncio.gather(*(make(p, t, v, sem) for p, t, v in todo))
 
 
 asyncio.run(main())
