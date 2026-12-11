@@ -22,6 +22,7 @@ export function phoneticWord(word) {
       let letter = C[ch];
       if (ch === 'ʔ') {
         const v = s[i + 1];
+        if (i === 0 && v === 'ā') { out += 'آ'; i++; continue; }
         if (i === 0) letter = v === 'i' || v === 'ī' || v === 'e' ? 'إ' : 'أ';
         else if (i === s.length - 1) letter = 'ء';
         else letter = SEAT[v] || SEAT[s[i - 1]] || 'ء';

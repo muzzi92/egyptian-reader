@@ -41,7 +41,7 @@ export function buildSentence(s, sIdx, storyId) {
     audio: `s/${hash(VOICE + audioText)}.mp3`,
     audioText,
     words: words.map((w) => {
-      const spoken = w.ln.split(/\s+/).map(phoneticWord).join(' ');
+      const spoken = w.ln.split(/\s+/).map(phoneticWord).join(' ').replace(/^وِي /, 'وِ');
       return { ...w, spoken, audio: `w/${hash(VOICE + spoken)}.mp3` };
     })
   };
