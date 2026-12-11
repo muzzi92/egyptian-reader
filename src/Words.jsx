@@ -1,8 +1,11 @@
+import { useState } from 'react';
 import { BottomNav, Icon } from './ui.jsx';
+import Forms from './Forms.jsx';
 import { play } from './audio.js';
 
-export default function Words({ saved, setSaved, settings, index, savedCount }) {
-  const words = Object.values(saved).sort((a, b) => b.at - a.at);
+export default function Words({ saved, setSaved, settings, index, savedCount, lexicon }) {
+  const [open, setOpen] = useState(null);
+  const words = Object.entries(saved).map(([k, w]) => ({ ...w, key: k })).sort((a, b) => b.at - a.at);
   const title = (id) => index.stories.find((s) => s.id === id)?.titleEn;
   const remove = (k) => {
     const next = { ...saved };
@@ -19,7 +22,7 @@ export default function Words({ saved, setSaved, settings, index, savedCount }) 
         </header>
         <main className="list">
           {words.map((w) => (
-            <div key={w.ar} className="card word-card">
+            <div key={w.key} className="card word-card">
               <div className="row between top">
                 <div className="row gap">
                   <button className="round-btn" aria-label={`Play ${w.fr}`} onClick={() => play(w.audio, w.spoken || w.ar, settings.speed)}>
@@ -34,11 +37,17 @@ export default function Words({ saved, setSaved, settings, index, savedCount }) 
                   {w.ar}
                 </div>
               </div>
+              {w.lexId && lexicon[w.lexId] && open === w.key && <Forms entry={lexicon[w.lexId]} settings={settings} />}
               <div className="row between">
+                {w.lexId && lexicon[w.lexId] && (
+                  <button className="btn subtle small-text" onClick={() => setOpen(open === w.key ? null : w.key)}>
+                    {open === w.key ? 'Hide forms' : 'Show forms'}
+                  </button>
+                )}
                 <a className="small" href={`#/s/${w.storyId}`}>
                   From: {title(w.storyId) || 'a story'}
                 </a>
-                <button className="icon-btn soft small-btn" aria-label={`Remove ${w.fr}`} onClick={() => remove(w.ar)}>
+                <button className="icon-btn soft small-btn" aria-label={`Remove ${w.fr}`} onClick={() => remove(w.key)}>
                   <Icon.trash />
                 </button>
               </div>

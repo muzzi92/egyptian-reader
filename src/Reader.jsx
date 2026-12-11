@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { DisplayOptions, Icon } from './ui.jsx';
+import Forms, { baseForm, findForm } from './Forms.jsx';
 import { play, stop, downloadStory } from './audio.js';
 import { go } from './store.js';
 
 const SIZES = { s: 22, m: 26, l: 31 };
 
-export default function Reader({ id, index, settings, setSettings, saved, setSaved, finished, setFinished, offline, setOffline, flags, setFlags }) {
+export default function Reader({ id, index, lexicon, settings, setSettings, saved, setSaved, finished, setFinished, offline, setOffline, flags, setFlags }) {
   const [story, setStory] = useState(null);
   const [failed, setFailed] = useState(false);
   const [showOptions, setShowOptions] = useState(false);
@@ -64,11 +65,20 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
   };
 
   const word = sel ? story.sentences[sel.s].words[sel.w] : null;
-  const isSaved = word && !!saved[word.clean];
+  const entry = word?.lex ? lexicon[word.lex.id] : null;
+  const here = entry ? findForm(entry, word.lex.code) : null;
+  // Saving any form of a dictionary word saves the word itself
+  const saveKey = word ? (entry ? 'lex:' + entry.id : word.clean) : null;
+  const isSaved = word && !!saved[saveKey];
   const toggleSave = () => {
     const next = { ...saved };
-    if (next[word.clean]) delete next[word.clean];
-    else next[word.clean] = { ar: word.clean, spoken: word.spoken, fr: word.fr, ln: word.ln, en: word.en, audio: word.audio, storyId: id, sentence: story.sentences[sel.s].ar, at: Date.now() };
+    if (next[saveKey]) delete next[saveKey];
+    else {
+      const b = entry ? baseForm(entry) : null;
+      next[saveKey] = b
+        ? { key: saveKey, lexId: entry.id, ar: b.ar, spoken: b.spoken, fr: b.fr, ln: b.ln, en: entry.en, audio: b.audio, storyId: id, sentence: story.sentences[sel.s].ar, at: Date.now() }
+        : { key: saveKey, ar: word.clean, spoken: word.spoken, fr: word.fr, ln: word.ln, en: word.en, audio: word.audio, storyId: id, sentence: story.sentences[sel.s].ar, at: Date.now() };
+    }
     setSaved(next);
   };
 
@@ -131,7 +141,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
                     return (
                       <span key={j}>
                         <button
-                          className={'word' + (on ? ' on' : saved[w.clean] ? ' saved' : '')}
+                          className={'word' + (on ? ' on' : (saved[w.clean] || (w.lex && saved['lex:' + w.lex.id])) ? ' saved' : '')}
                           onClick={() => {
                             setSel({ s: i, w: j });
                             playingRef.current = false;
@@ -188,7 +198,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
       </div>
 
       {word && (
-        <div className="sheet" role="dialog" aria-label="Word details">
+        <div className="sheet word-sheet" role="dialog" aria-label="Word details">
           <div className="row between top">
             <button className="icon-btn soft" aria-label="Close" onClick={() => setSel(null)}>
               <Icon.close />
@@ -208,6 +218,13 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
             </div>
           </div>
           <div className="sheet-en">{word.en}</div>
+          {here && (
+            <div className="here-note">
+              Here: <b>{here.group.name === 'Forms' ? here.form.label : `${here.group.name.toLowerCase()}, ${here.form.label}`}</b>
+              {word.lex.note && <span> · {word.lex.note}</span>}
+            </div>
+          )}
+          {entry && <Forms key={entry.id + word.lex.code} entry={entry} highlight={word.lex.code} settings={settings} />}
           <div className="row gap">
             <button className="btn grow" onClick={() => play(word.audio, word.spoken, rate)}>
               <Icon.speaker /> Listen

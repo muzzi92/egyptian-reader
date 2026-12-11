@@ -1,0 +1,260 @@
+{
+ "yoom": {
+  "en": "day",
+  "sg": "يوم|yōm",
+  "du": "يومين|yumēn",
+  "pl": "أيام|ayyām"
+ },
+ "ahwa": {
+  "en": "café; coffee",
+  "sg": "قهوة|ʔahwa",
+  "du": "قهوتين|ʔahwitēn",
+  "pl": "قهاوي|ʔahāwi"
+ },
+ "beet": {
+  "en": "house, home",
+  "sg": "بيت|bēt",
+  "du": "بيتين|bitēn",
+  "pl": "بيوت|biyūt"
+ },
+ "saa7ib": {
+  "en": "friend",
+  "note": "a female friend is ṣaḥba",
+  "sg": "صاحب|ṣāḥib",
+  "du": "صاحبين|ṣaḥbēn",
+  "pl": "صحاب|ṣḥāb"
+ },
+ "saa3a": {
+  "en": "hour; watch, clock",
+  "sg": "ساعة|sāʕa",
+  "du": "ساعتين|saʕtēn",
+  "pl": "ساعات|saʕāt"
+ },
+ "ahwagi": {
+  "en": "café waiter",
+  "sg": "قهوجي|ʔahwagi",
+  "pl": "قهوجية|ʔahwagiyya"
+ },
+ "3arabiyya": {
+  "en": "car; cart",
+  "sg": "عربية|ʕarabiyya",
+  "du": "عربيتين|ʕarabiyytēn",
+  "pl": "عربيات|ʕarabiyyāt"
+ },
+ "shaari3": {
+  "en": "street",
+  "sg": "شارع|šāriʕ",
+  "du": "شارعين|šarʕēn",
+  "pl": "شوارع|šawāriʕ"
+ },
+ "muftaa7": {
+  "en": "key",
+  "sg": "مفتاح|muftāḥ",
+  "du": "مفتاحين|muftaḥēn",
+  "pl": "مفاتيح|mafatīḥ"
+ },
+ "shanta": {
+  "en": "bag",
+  "sg": "شنطة|šanṭa",
+  "du": "شنطتين|šanṭitēn",
+  "pl": "شنط|šunaṭ"
+ },
+ "baab": {
+  "en": "door",
+  "sg": "باب|bāb",
+  "du": "بابين|babēn",
+  "pl": "بيبان|bibān"
+ },
+ "gaara": {
+  "en": "neighbour (woman)",
+  "note": "a male neighbour is gār",
+  "sg": "جارة|gāra",
+  "du": "جارتين|gartēn",
+  "pl": "جيران|girān"
+ },
+ "bint": {
+  "en": "girl; daughter",
+  "sg": "بنت|bint",
+  "du": "بنتين|bintēn",
+  "pl": "بنات|banāt"
+ },
+ "akla": {
+  "en": "dish, meal",
+  "sg": "أكلة|akla",
+  "du": "أكلتين|akltēn",
+  "pl": "أكلات|aklāt"
+ },
+ "taalib": {
+  "en": "student",
+  "sg": "طالب|ṭālib",
+  "du": "طالبين|ṭalbēn",
+  "pl": "طلبة|ṭalaba"
+ },
+ "3aamil": {
+  "en": "worker",
+  "sg": "عامل|ʕāmil",
+  "du": "عاملين|ʕamlēn",
+  "pl": "عمّال|ʕummāl"
+ },
+ "fikra": {
+  "en": "idea",
+  "sg": "فكرة|fikra",
+  "du": "فكرتين|fikritēn",
+  "pl": "أفكار|afkār"
+ },
+ "taba2": {
+  "en": "plate",
+  "sg": "طبق|ṭabaʔ",
+  "du": "طبقين|ṭabaʔēn",
+  "pl": "أطباق|aṭbāʔ"
+ },
+ "tarabeeza": {
+  "en": "table",
+  "sg": "ترابيزة|tarabēza",
+  "du": "ترابيزتين|tarabeztēn",
+  "pl": "ترابيزات|tarabezāt"
+ },
+ "ma7atta": {
+  "en": "stop, station",
+  "sg": "محطّة|maḥaṭṭa",
+  "du": "محطّتين|maḥaṭṭitēn",
+  "pl": "محطّات|maḥaṭṭāt"
+ },
+ "ra2am": {
+  "en": "number",
+  "sg": "رقم|raʔam",
+  "du": "رقمين|raʔamēn",
+  "pl": "أرقام|arʔām"
+ },
+ "ishaara": {
+  "en": "sign, signal",
+  "sg": "إشارة|išāra",
+  "du": "إشارتين|išartēn",
+  "pl": "إشارات|išarāt"
+ },
+ "iid": {
+  "en": "hand",
+  "note": "for “hands” Egyptians usually use the two-form, idēn",
+  "sg": "إيد|īd",
+  "du": "إيدين|idēn"
+ },
+ "sawwaa2": {
+  "en": "driver",
+  "sg": "سوّاق|sawwāʔ",
+  "du": "سوّاقين|sawwaʔēn",
+  "pl": "سوّاقين|sawwaʔīn"
+ },
+ "haram": {
+  "en": "pyramid",
+  "sg": "هرم|haram",
+  "du": "هرمين|haramēn",
+  "pl": "أهرامات|ahramāt"
+ },
+ "alf": {
+  "en": "thousand",
+  "sg": "ألف|alf",
+  "du": "ألفين|alfēn",
+  "pl": "آلاف|alāf"
+ },
+ "sana": {
+  "en": "year",
+  "sg": "سنة|sana",
+  "du": "سنتين|sanatēn",
+  "pl": "سنين|sinīn"
+ },
+ "malik": {
+  "en": "king",
+  "sg": "ملك|malik",
+  "pl": "ملوك|mulūk"
+ },
+ "7agar": {
+  "en": "stone",
+  "sg": "حجر|ḥagar",
+  "du": "حجرين|ḥagarēn",
+  "pl": "حجارة|ḥigāra"
+ },
+ "madiina": {
+  "en": "city",
+  "sg": "مدينة|madīna",
+  "du": "مدينتين|madintēn",
+  "pl": "مدن|mudun"
+ },
+ "7aaga": {
+  "en": "thing",
+  "sg": "حاجة|ḥāga",
+  "du": "حاجتين|ḥagtēn",
+  "pl": "حاجات|ḥagāt"
+ },
+ "ba7r": {
+  "en": "sea",
+  "sg": "بحر|baḥr",
+  "du": "بحرين|baḥrēn",
+  "pl": "بحور|buḥūr"
+ },
+ "mat3am": {
+  "en": "restaurant",
+  "sg": "مطعم|maṭʕam",
+  "du": "مطعمين|maṭʕamēn",
+  "pl": "مطاعم|maṭāʕim"
+ },
+ "matsh": {
+  "en": "match (game)",
+  "sg": "ماتش|matš",
+  "du": "ماتشين|matšēn",
+  "pl": "ماتشات|matšāt"
+ },
+ "kursi": {
+  "en": "chair",
+  "sg": "كرسي|kursi",
+  "du": "كرسيين|kursiyyēn",
+  "pl": "كراسي|karāsi"
+ },
+ "di2ii2a": {
+  "en": "minute",
+  "sg": "دقيقة|diʔīʔa",
+  "du": "دقيقتين|diʔiʔtēn",
+  "pl": "دقايق|daʔāyiʔ"
+ },
+ "goon": {
+  "en": "goal",
+  "sg": "جون|gōn",
+  "du": "جونين|gonēn",
+  "pl": "أجوان|agwān"
+ },
+ "makaan": {
+  "en": "place",
+  "sg": "مكان|makān",
+  "du": "مكانين|makanēn",
+  "pl": "أماكن|amākin"
+ },
+ "mabna": {
+  "en": "building",
+  "sg": "مبنى|mabna",
+  "du": "مبنيين|mabnayēn",
+  "pl": "مباني|mabāni"
+ },
+ "2arya": {
+  "en": "village",
+  "sg": "قرية|ʔarya",
+  "du": "قريتين|ʔaryitēn",
+  "pl": "قرى|ʔura"
+ },
+ "sirr": {
+  "en": "secret",
+  "sg": "سرّ|sirr",
+  "du": "سرّين|sirrēn",
+  "pl": "أسرار|asrār"
+ },
+ "tarii2": {
+  "en": "road, way",
+  "sg": "طريق|ṭarīʔ",
+  "du": "طريقين|ṭariʔēn",
+  "pl": "طرق|ṭuruʔ"
+ },
+ "tarii2a": {
+  "en": "way, method",
+  "sg": "طريقة|ṭarīʔa",
+  "du": "طريقتين|ṭariʔtēn",
+  "pl": "طرق|ṭuruʔ"
+ }
+}

@@ -26,6 +26,14 @@ for path in sorted(glob.glob("public/content/stories/*.json")):
         for w in s["words"]:
             jobs[w["audio"]] = w["spoken"]
 
+# every form in the word-forms dictionary
+if os.path.exists("public/content/lexicon.json"):
+    with open("public/content/lexicon.json", encoding="utf-8") as f:
+        for entry in json.load(f).values():
+            for g in entry["groups"]:
+                for fm in g["forms"]:
+                    jobs[fm["audio"]] = fm["spoken"]
+
 todo = [(p, t, VOICE) for p, t in jobs.items() if not os.path.exists(f"{OUT}/{p}")]
 
 os.makedirs(f"{OUT}/s", exist_ok=True)

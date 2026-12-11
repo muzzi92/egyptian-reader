@@ -26,8 +26,8 @@ export function punctuate(arToken, translit) {
 export function buildSentence(s, sIdx, storyId) {
   if (!s.en || !Array.isArray(s.w) || !s.w.length) throw new Error(`${storyId} sentence ${sIdx}: needs en and w`);
   s.w.forEach((w, i) => {
-    if (!Array.isArray(w) || w.length !== 4 || w.some((x) => typeof x !== 'string' || !x.trim()))
-      throw new Error(`${storyId} sentence ${sIdx} word ${i}: expected [ar, franco, learner, english], got ${JSON.stringify(w)}`);
+    if (!Array.isArray(w) || w.length < 4 || w.length > 5 || w.some((x) => typeof x !== 'string' || !x.trim()))
+      throw new Error(`${storyId} sentence ${sIdx} word ${i}: expected [ar, franco, learner, english] (+ optional dictionary link), got ${JSON.stringify(w)}`);
     if (!cleanArabic(w[0])) throw new Error(`${storyId} sentence ${sIdx} word ${i}: no Arabic letters in "${w[0]}"`);
   });
   const ar = s.w.map((w) => w[0]).join(' ');

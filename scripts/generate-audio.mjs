@@ -21,6 +21,10 @@ for (const f of readdirSync('public/content/stories')) {
     for (const w of s.words) jobs.set(w.audio, w.spoken);
   }
 }
+if (existsSync('public/content/lexicon.json')) {
+  for (const entry of Object.values(JSON.parse(readFileSync('public/content/lexicon.json', 'utf8'))))
+    for (const g of entry.groups) for (const f of g.forms) jobs.set(f.audio, f.spoken);
+}
 const todo = [...jobs].filter(([path]) => !existsSync(`${OUT}/${path}`));
 console.log(`${jobs.size} clips needed, ${todo.length} missing`);
 

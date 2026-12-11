@@ -116,3 +116,19 @@ p { margin: 0; }
 .flag-list { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-direction: column; gap: 10px; }
 .flag-list li { border-top: 1px solid var(--line); padding-top: 8px; display: flex; flex-direction: column; gap: 2px; }
 .flag-list .ar { font-size: 18px; text-align: right; }
+
+/* Word forms */
+.word-sheet { max-height: 82vh; overflow-y: auto; }
+.here-note { font-size: 13px; color: var(--ink-2); background: var(--teal-soft); border-radius: 10px; padding: 8px 10px; }
+.forms { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
+.forms-head { display: flex; flex-direction: column; gap: 2px; }
+.forms-tabs { display: flex; gap: 6px; }
+.forms-table { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.form-row { display: grid; grid-template-columns: 92px 1fr auto 28px; align-items: center; gap: 8px; min-height: 44px; padding: 4px 10px; border: 0; border-top: 1px solid var(--line); background: #fff; text-align: left; cursor: pointer; }
+.form-row:first-child { border-top: 0; }
+.form-row.here { background: var(--teal-soft); box-shadow: inset 3px 0 0 var(--teal); }
+.form-label { font-size: 12px; color: var(--muted); }
+.form-tr { font-size: 14px; color: var(--teal); font-style: italic; }
+.form-ar { font-size: 20px; text-align: right; }
+.form-play { color: var(--teal); display: flex; justify-content: center; }
+.btn.small-text { min-height: 36px; font-size: 13px; padding: 0 12px; }
