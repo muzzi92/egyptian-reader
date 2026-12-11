@@ -47,21 +47,20 @@ jobs:
             python scripts/generate_audio_edge.py
           fi
 
-      - name: Gemini voice test
-        if: hashFiles('content/gemini-test.json') != ''
+      - name: Generate missing sentence audio (Gemini, Cairo accent)
         continue-on-error: true
-        timeout-minutes: 10
+        timeout-minutes: 20
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           sudo apt-get install -y -qq ffmpeg > /dev/null
-          python scripts/gemini_test.py
+          python scripts/generate_audio_gemini.py
 
       - name: Save new audio to the repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/audio public/audio-test
+          git add public/audio
           if git diff --cached --quiet; then
             echo "No new audio"
           else

@@ -45,7 +45,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
     playingRef.current = false;
     setPlaying(i);
     const s = story.sentences[i];
-    await play(s.audio, s.audioText, rate);
+    await play(s.audio, s.geminiText, rate, s.audioAlt);
     setPlaying((p) => (p === i ? -1 : p));
   };
 
@@ -56,7 +56,7 @@ export default function Reader({ id, index, settings, setSettings, saved, setSav
       setPlaying(i);
       cardRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       const s = story.sentences[i];
-      const ok = await play(s.audio, s.audioText, rate);
+      const ok = await play(s.audio, s.geminiText, rate, s.audioAlt);
       if (!ok || !playingRef.current) return;
     }
     playingRef.current = false;

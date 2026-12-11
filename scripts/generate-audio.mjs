@@ -17,7 +17,7 @@ const jobs = new Map();
 for (const f of readdirSync('public/content/stories')) {
   const story = JSON.parse(readFileSync(`public/content/stories/${f}`, 'utf8'));
   for (const s of story.sentences) {
-    jobs.set(s.audio, s.audioText);
+    jobs.set(s.audioAlt, s.audioText);
     for (const w of s.words) jobs.set(w.audio, w.spoken);
   }
 }

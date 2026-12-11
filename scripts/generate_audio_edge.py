@@ -22,19 +22,12 @@ for path in sorted(glob.glob("public/content/stories/*.json")):
     with open(path, encoding="utf-8") as f:
         story = json.load(f)
     for s in story["sentences"]:
-        jobs[s["audio"]] = s["audioText"]
+        jobs[s["audioAlt"]] = s["audioText"]
         for w in s["words"]:
             jobs[w["audio"]] = w["spoken"]
 
 todo = [(p, t, VOICE) for p, t in jobs.items() if not os.path.exists(f"{OUT}/{p}")]
 
-# Optional listening test (content/audio-test.json → public/audio-test)
-if os.path.exists("content/audio-test.json"):
-    with open("content/audio-test.json", encoding="utf-8") as f:
-        for item in json.load(f):
-            if not os.path.exists(f"public/audio-test/{item['file']}"):
-                todo.append(("../audio-test/" + item["file"], item["text"], item["voice"]))
-print(f"{len(jobs)} clips needed, {len(todo)} missing")
 os.makedirs(f"{OUT}/s", exist_ok=True)
 os.makedirs(f"{OUT}/w", exist_ok=True)
 

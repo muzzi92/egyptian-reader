@@ -43,10 +43,15 @@ export function stop() {
   } catch {}
 }
 
-// Resolves true when the clip finished normally, false if stopped or failed
-export function play(path, text, rate = 1) {
+// Resolves true when the clip finished normally, false if stopped or failed.
+// altPath is tried if the main clip isn't there yet, then the device's own voice.
+export function play(path, text, rate = 1, altPath = null) {
   stop();
   const my = token;
+  return playOne(path, text, rate, altPath, my);
+}
+
+function playOne(path, text, rate, altPath, my) {
   return new Promise((resolve) => {
     if (!el) return resolve(false);
     let settled = false;
@@ -59,7 +64,8 @@ export function play(path, text, rate = 1) {
       if (settled || my !== token) return finish(false);
       settled = true;
       el.onended = el.onerror = null;
-      speakFallback(text, rate).then((ok) => resolve(ok && my === token));
+      if (altPath) playOne(altPath, text, rate, null, my).then(resolve);
+      else speakFallback(text, rate).then((ok) => resolve(ok && my === token));
     };
     el.onended = () => finish(true);
     el.onerror = fail;
@@ -78,6 +84,7 @@ export async function downloadStory(story) {
   const paths = new Set();
   for (const s of story.sentences) {
     paths.add(s.audio);
+    paths.add(s.audioAlt);
     for (const w of s.words) paths.add(w.audio);
   }
   let ok = 0;
