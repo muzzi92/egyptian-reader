@@ -19,8 +19,11 @@ log = []
 
 
 def say(msg):
-    print(msg)
+    print(msg, flush=True)
     log.append(msg)
+    os.makedirs(OUT, exist_ok=True)
+    with open(f"{OUT}/gemini-log.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(log))
 
 
 def call(url, body=None):
@@ -29,11 +32,8 @@ def call(url, body=None):
         return json.load(r)
 
 
-PROMPT = (
-    "Read the following sentence aloud in natural, casual spoken Egyptian Arabic "
-    "(Cairo dialect, عامية مصرية), the way a Cairene talks to a friend, at a relaxed, clear pace. "
-    "Use Egyptian pronunciation: ق is a glottal stop, ج is a hard g. Say only the sentence.\n\n"
-)
+# Gemini reads any long instruction aloud, so keep to its short "Say …: text" style
+PROMPT = "Say in a casual Cairo Egyptian Arabic accent: "
 
 VARIANTS = [
     ("G1", "Gemini, normal spelling, male voice", "ar", "Orus"),
@@ -45,7 +45,7 @@ VARIANTS = [
 def synth(model, text, voice):
     body = {
         "contents": [{"parts": [{"text": PROMPT + text}]}],
-        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
+        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"languageCode": "ar-EG", "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
     }
     for attempt in range(4):
         try:
@@ -98,6 +98,11 @@ def main():
             for m in candidates:
                 try:
                     pcm, mime = synth(m, it[field], voice)
+                except Exception as e:
+                    err = f"{m}: {e}"
+                    say(f"  failed {it['n']}{key} with {err[:300]}")
+                    continue
+                try:
                     to_mp3(pcm, path)
                     if model != m:
                         say(f"Using model {m} ({mime})")
@@ -105,8 +110,9 @@ def main():
                     err = None
                     break
                 except Exception as e:
-                    err = f"{m}: {e}"
-                    say(f"  failed {it['n']}{key} with {err[:300]}")
+                    err = f"converting audio failed: {e}"
+                    say(err)
+                    break
             rows.append((it, key, label, err))
             time.sleep(8)  # stay under free-tier per-minute limits
 

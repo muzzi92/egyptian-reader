@@ -53,7 +53,9 @@ jobs:
         timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/gemini_test.py
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          python scripts/gemini_test.py
 
       - name: Save new audio to the repo
         run: |
