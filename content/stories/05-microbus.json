@@ -1,0 +1,24 @@
+{
+  "titleAr": "إزاي تركب ميكروباص",
+  "titleEn": "How to ride a microbus",
+  "kind": "Explainer",
+  "topic": "Daily life",
+  "level": "Intermediate",
+  "order": 5,
+  "sentences": [
+    { "en": "In Cairo, the microbus is one of the cheapest and fastest ways to get around.",
+      "w": [["في","fi","fi","in"],["القاهرة،","el-2ahera","il-ʔahira","Cairo"],["الميكروباص","el-microbas","il-mikrubāṣ","the microbus (shared minibus)"],["من","men","min","(one) of"],["أرخص","ar5as","arxaṣ","the cheapest"],["المواصلات","el-mowaslat","il-muwaṣlāt","transport"],["وأسرعها.","w asra3ha","wi asraʕha","and the fastest of them"]] },
+    { "en": "But there aren’t many marked stops, or clear route numbers.",
+      "w": [["بس","bas","bass","but"],["مافيش","mafeesh","mafīš","there aren’t"],["محطات","ma7attat","maḥaṭṭāt","stops, stations"],["كتير","kteer","ktīr","many"],["مكتوبة،","maktooba","maktūba","written, marked"],["ولا","wala","wala","nor"],["أرقام","ar2am","arʔām","numbers"],["واضحة.","wad7a","waḍḥa","clear"]] },
+    { "en": "So people make signs with their hands to show where they’re going.",
+      "w": [["عشان","3ashan","ʕašān","because of"],["كده","keda","kida","that"],["الناس","el-nas","in-nās","people"],["بتعمل","bete3mel","bitiʕmil","make"],["إشارات","esharat","išārāt","signs"],["بإيديها","be-ideiha","bi-idēha","with their hands"],["عشان","3ashan","ʕašān","in order to"],["تقول","t2ool","tʔūl","say"],["رايحة","ray7a","rayḥa","(they’re) going"],["فين.","fein","fēn","where"]] },
+    { "en": "When you get on, you pass the fare to the person in front of you, and they pass it on, until it reaches the driver.",
+      "w": [["لما","lamma","lamma","when"],["تركب،","terkab","tirkab","you get on"],["بتدّي","beteddi","bitiddi","you give"],["الأجرة","el-ogra","il-ugra","the fare"],["للي","lel-li","lilli","to the one who (is)"],["قدامك،","2odamak","ʔuddāmak","in front of you"],["وهو","w howa","wi huwwa","and he"],["يدّيها","yeddeeha","yiddīha","gives it"],["للي","lel-li","lilli","to the one who (is)"],["قدامه،","2odamo","ʔuddāmu","in front of him"],["لحد","le7ad","li-ḥadd","until"],["ما","ma","ma","(links “until” to a verb)"],["توصل","tewsal","tiwṣal","it reaches"],["للسواق.","lel-sawwa2","lis-sawwāʔ","the driver"]] },
+    { "en": "And your change comes back to you the same way.",
+      "w": [["والباقي","wel-ba2i","wil-bāʔi","and the change"],["بيرجعلك","beyerga3lak","biyirgaʕlak","comes back to you"],["بنفس","be-nafs","bi-nafs","in the same"],["الطريقة.","el-taree2a","iṭ-ṭarīʔa","way"]] },
+    { "en": "And when you get there, call out loudly: “Pull over, driver!”",
+      "w": [["ولما","w lamma","wi lamma","and when"],["توصل،","tewsal","tiwṣal","you arrive"],["قول","2ool","ʔūl","say"],["بصوت","besot","bi-ṣōt","in a voice"],["عالي:","3ali","ʕāli","loud"],["«على","3ala","ʕala","to, on"],["جنب","gamb","gamb","the side"],["يا","ya","ya","(word used when calling someone)"],["أسطى!»","osta","usṭa","driver (lit. master; used for drivers and craftsmen)"]] },
+    { "en": "The driver will stop and you get off quickly, because he’s always in a hurry.",
+      "w": [["السواق","el-sawwa2","is-sawwāʔ","the driver"],["هيقف،","hayo2af","hayuʔaf","will stop"],["وانت","w enta","wi inta","and you"],["تنزل","tenzel","tinzil","get off"],["بسرعة،","besor3a","bi-surʕa","quickly"],["لأنه","la2eno","laʔinnu","because he (is)"],["مستعجل","mesta3gel","mistaʕgil","in a hurry"],["دايماً.","dayman","dayman","always"]] }
+  ]
+}

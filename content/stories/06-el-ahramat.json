@@ -1,0 +1,26 @@
+{
+  "titleAr": "الأهرامات اتبنت إزاي؟",
+  "titleEn": "How were the pyramids built?",
+  "kind": "Explainer",
+  "topic": "Facts",
+  "level": "Intermediate",
+  "order": 6,
+  "sentences": [
+    { "en": "The Great Pyramid of Giza was built about 4,500 years ago.",
+      "w": [["الهرم","el-haram","il-haram","the pyramid"],["الأكبر","el-akbar","il-akbar","the great(est)"],["في","fi","fi","in"],["الجيزة","el-geeza","ig-gīza","Giza"],["اتبنى","etbana","itbana","was built"],["من","men","min","(…) ago (lit. since)"],["حوالي","7awali","ḥawāli","about"],["أربعة","arba3a","arbaʕa","four"],["آلاف","alaf","alāf","thousand"],["وخمسمية","w 5omsomeya","wi xumsumiyya","and five hundred"],["سنة.","sana","sana","years"]] },
+    { "en": "It was built for King Khufu, and it was the tallest building in the world for thousands of years.",
+      "w": [["اتبنى","etbana","itbana","it was built"],["للملك","lel-malek","lil-malik","for King"],["خوفو،","5ufu","xūfu","Khufu"],["وكان","w kan","wi kān","and it was"],["أعلى","a3la","aʕla","the tallest"],["مبنى","mabna","mabna","building"],["في","fi","fi","in"],["العالم","el-3alam","il-ʕālam","the world"],["لآلاف","le-alaf","li-alāf","for thousands of"],["السنين.","el-seneen","is-sinīn","years"]] },
+    { "en": "It has more than two million stones, and some of them weigh several tonnes.",
+      "w": [["فيه","fih","fī","it has (lit. in it)"],["أكتر","aktar","aktar","more"],["من","men","min","than"],["مليونين","malyoonein","malyunēn","two million"],["حجر،","7agar","ḥagar","stones"],["وفيه","w fih","wi fī","and there are"],["حجارة","7egara","ḥigāra","stones"],["وزنها","waznaha","waznaha","whose weight (is)"],["أطنان.","atnan","aṭnān","tonnes"]] },
+    { "en": "In the past, many people thought it was slaves who built it.",
+      "w": [["زمان","zaman","zamān","in the past"],["ناس","nas","nās","people"],["كتير","kteer","ktīr","many"],["افتكروا","eftakaro","iftakaru","thought"],["إن","en","inn","that"],["العبيد","el-3abeed","il-ʕabīd","slaves"],["هم","homma","humma","(they) were"],["اللي","elli","illi","the ones who"],["بنوه.","banooh","banūh","built it"]] },
+    { "en": "But archaeologists found the workers’ village next to the pyramids, with houses, bread ovens and tombs.",
+      "w": [["بس","bas","bass","but"],["العلما","el-3olama","il-ʕulama","scientists, scholars"],["لقوا","la2o","laʔu","found"],["قرية","2aryet","ʔaryit","the village of"],["العمال","el-3ommal","il-ʕummāl","the workers"],["جنب","gamb","gamb","next to"],["الأهرامات،","el-ahramat","il-ahramāt","the pyramids"],["وفيها","w feeha","wi fīha","and in it (there were)"],["بيوت","biyoot","biyūt","houses"],["وأفران","w afran","wi afrān","and ovens"],["عيش","3eish","ʕēš","(for) bread"],["ومقابر.","w ma2aber","wi maʔābir","and tombs"]] },
+    { "en": "This means the people who built the pyramid were workers who were given food and somewhere to live.",
+      "w": [["ده","da","da","this"],["معناه","ma3nah","maʕnā","means (lit. its meaning)"],["إن","en","inn","that"],["اللي","elli","illi","those who"],["بنوا","bano","banu","built"],["الهرم","el-haram","il-haram","the pyramid"],["كانوا","kano","kānu","were"],["عمال","3ommal","ʕummāl","workers"],["بياخدوا","beyakhdo","biyaxdu","who got"],["أكل","akl","akl","food"],["ومكان","w makan","wi makān","and a place"],["يعيشوا","ye3esho","yiʕīšu","to live"],["فيه.","feeh","fīh","in (it)"]] },
+    { "en": "Most experts say they built ramps out of mud brick and mud, and dragged the stones up them.",
+      "w": [["أغلب","aghlab","aġlab","most"],["العلما","el-3olama","il-ʕulama","scientists, scholars"],["بيقولوا","bey2oolo","biyʔūlu","say"],["إنهم","ennohom","innuhum","that they"],["عملوا","3amalo","ʕamalu","made"],["طرق","toro2","ṭuruʔ","roads, ramps"],["طالعة","tal3a","ṭalʕa","going up"],["من","men","min","(made) of"],["الطوب","el-toob","iṭ-ṭūb","mud brick"],["والطين،","wel-teen","wiṭ-ṭīn","and mud"],["وسحبوا","w sa7abo","wi saḥabu","and they dragged"],["عليها","3aleiha","ʕalēha","along them"],["الحجارة.","el-7egara","il-ḥigāra","the stones"]] },
+    { "en": "But there are still many secrets that nobody knows to this day.",
+      "w": [["بس","bas","bass","but"],["لسه","lessa","lissa","still"],["فيه","fih","fī","there are"],["أسرار","asrar","asrār","secrets"],["كتير","kteer","ktīr","many"],["محدش","ma7addesh","maḥaddiš","nobody"],["عارفها","3arefha","ʕarfaha","knows them"],["لحد","le7ad","li-ḥadd","until"],["النهارده.","ennaharda","innaharda","today"]] }
+  ]
+}

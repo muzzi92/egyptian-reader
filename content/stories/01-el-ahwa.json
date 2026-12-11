@@ -1,0 +1,24 @@
+{
+  "titleAr": "الصبح في القهوة",
+  "titleEn": "Morning at the café",
+  "kind": "Story",
+  "topic": "Daily life",
+  "level": "Beginner",
+  "order": 1,
+  "sentences": [
+    { "en": "Every day in the morning, Ahmed goes to the café next to his house.",
+      "w": [["كل","kol","kull","every"],["يوم","yom","yōm","day"],["الصبح،","el-sob7","iṣ-ṣubḥ","in the morning"],["أحمد","A7mad","aḥmad","Ahmed (a name)"],["بيروح","beyroo7","biyrūḥ","goes"],["القهوة","el-2ahwa","il-ʔahwa","the café (also: coffee)"],["اللي","elli","illi","that, which"],["جنب","gamb","gamb","next to"],["البيت.","el-beit","il-bēt","the house"]] },
+    { "en": "He orders tea with milk and sits with his friends.",
+      "w": [["بيطلب","beyotlob","biyuṭlub","he orders"],["شاي","shay","šāy","tea"],["بلبن","be-laban","bi-laban","with milk"],["وبيقعد","w beyo23od","wi biyuʔʕud","and he sits"],["مع","ma3","maʕa","with"],["صحابه.","so7abo","ṣḥābu","his friends"]] },
+    { "en": "Today the weather is really nice, so they decided to go for a walk along the Corniche.",
+      "w": [["النهارده","ennaharda","innaharda","today"],["الجو","el-gaw","ig-gaww","the weather"],["حلو","7elw","ḥilw","nice, sweet"],["أوي،","awi","ʔawi","very, really"],["فقرروا","fa2arraro","faʔarraru","so they decided"],["يتمشوا","yetmasho","yitmaššu","to go for a walk"],["على","3ala","ʕala","on, along"],["الكورنيش.","el-korneesh","il-kurnīš","the Corniche (riverside walk)"]] },
+    { "en": "His friend Mohamed said to him: “Let’s go before the sun gets hot!”",
+      "w": [["صاحبه","sa7bo","ṣaḥbu","his friend"],["محمد","Mo7amed","muḥammad","Mohamed (a name)"],["قاله:","2alo","ʔallu","said to him"],["«يلا","yalla","yalla","come on"],["بينا","beena","bīna","let’s go (lit. with us)"],["قبل","2abl","ʔabl","before"],["ما","ma","ma","(links “before” to a verb)"],["الشمس","el-shams","iš-šams","the sun"],["تسخن!»","tes5an","tisxan","gets hot"]] },
+    { "en": "They walked for a whole hour, and then went back to the café again.",
+      "w": [["مشيوا","mesho","mišyu","they walked"],["ساعة","sa3a","sāʕa","an hour"],["كاملة،","kamla","kamla","whole, full"],["وبعدين","w ba3deen","wi baʕdēn","and then"],["رجعوا","rag3o","rigʕu","they went back"],["القهوة","el-2ahwa","il-ʔahwa","the café"],["تاني.","tani","tāni","again"]] },
+    { "en": "The waiter laughed and said: “Why are you back so quickly?”",
+      "w": [["القهوجي","el-2ahwagi","il-ʔahwagi","the café waiter"],["ضحك","de7ek","ḍiḥik","laughed"],["وقال:","w 2al","wi ʔāl","and said"],["«إنتو","entu","intu","you (plural)"],["رجعتوا","rge3to","rgiʕtu","came back"],["بسرعة","besor3a","bi-surʕa","quickly"],["كده","keda","kida","like this, so"],["ليه؟»","leh","lēh","why"]] },
+    { "en": "Ahmed said: “Because your tea is nicer than the Corniche!”",
+      "w": [["أحمد","A7mad","aḥmad","Ahmed"],["قال:","2al","ʔāl","said"],["«عشان","3ashan","ʕašān","because"],["الشاي","el-shay","iš-šāy","the tea"],["بتاعك","beta3ak","bitāʕak","your (lit. belonging to you)"],["أحلى","a7la","aḥla","nicer, sweeter"],["من","men","min","than"],["الكورنيش!»","el-korneesh","il-kurnīš","the Corniche"]] }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "titleAr": "الكشري: أكلة الشعب",
+  "titleEn": "Koshari: the people’s dish",
+  "kind": "Explainer",
+  "topic": "Food",
+  "level": "Intermediate",
+  "order": 4,
+  "sentences": [
+    { "en": "If you ask any Egyptian about a popular dish, they’ll probably tell you: koshari.",
+      "w": [["لو","law","law","if"],["سألت","sa2alt","saʔalt","you asked"],["أي","ay","ayy","any"],["مصري","masri","maṣri","Egyptian"],["عن","3an","ʕan","about"],["أكلة","akla","akla","a dish"],["شعبية،","sha3beya","šaʕbiyya","popular, of the people"],["غالباً","ghaliban","ġāliban","probably"],["هيقولك:","hay2ollak","hayʔullak","he’ll tell you"],["كشري.","koshari","kušari","koshari"]] },
+    { "en": "Koshari has rice, lentils, pasta and chickpeas in it.",
+      "w": [["الكشري","el-koshari","il-kušari","koshari"],["فيه","fih","fī","has (lit. in it)"],["رز","roz","ruzz","rice"],["وعدس","w 3ads","wi ʕads","and lentils"],["ومكرونة","w makarona","wi makarōna","and pasta"],["وحمص.","w 7ommos","wi ḥummuṣ","and chickpeas"]] },
+    { "en": "And on top of all that, they put tomato sauce and crispy fried onions.",
+      "w": [["وفوق","w fo2","wi fōʔ","and on top of"],["كل","kol","kull","all"],["ده","da","da","this"],["بيحطوا","bey7ottu","biyḥuṭṭu","they put"],["صلصة","salsa","ṣalṣa","sauce"],["طماطم","tamatem","ṭamāṭim","tomato"],["وبصل","w basal","wi baṣal","and onions"],["محمّر","me7ammar","miḥammar","fried golden"],["مقرمش.","me2armesh","miʔarmiš","crispy"]] },
+    { "en": "There’s always dakka and hot sauce on the table, and everyone adds as much as they like.",
+      "w": [["وعلى","w 3ala","wi ʕala","and on"],["الترابيزة","el-tarabeiza","it-tarabēza","the table"],["دايماً","dayman","dayman","always"],["فيه","fih","fī","there is"],["دقة","da22a","daʔʔa","dakka (garlic and vinegar sauce)"],["وشطة،","w shatta","wi šaṭṭa","and hot sauce"],["وكل","w kol","wi kull","and every"],["واحد","wa7ed","wāḥid","one (person)"],["بيزوّد","beyzawwed","biyzawwid","adds more"],["على","3ala","ʕala","according to"],["مزاجه.","mazago","mazāgu","his taste, his mood"]] },
+    { "en": "Koshari is cheap and filling, which is why students and workers love it.",
+      "w": [["الكشري","el-koshari","il-kušari","koshari"],["رخيص","re5ees","rixīṣ","cheap"],["ومشبّع،","w mshabba3","wi mšabbaʕ","and filling"],["وعشان","w 3ashan","wi ʕašān","and because of"],["كده","keda","kida","this, that"],["الطلبة","el-talaba","iṭ-ṭalaba","students"],["والعمال","wel-3ommal","wil-ʕummāl","and workers"],["بيحبوه.","bey7ebbooh","biyḥibbūh","love it"]] },
+    { "en": "And there’s no meat in it at all.",
+      "w": [["وكمان","w kaman","wi kamān","and also"],["مافيهوش","mafihoosh","mafihūš","there isn’t … in it"],["لحمة","la7ma","laḥma","meat"],["خالص.","5ales","xāliṣ","at all"]] },
+    { "en": "People say koshari grew out of a mix of ideas from India and Italy, but Egyptians made it their own.",
+      "w": [["بيقولوا","bey2oolo","biyʔūlu","they say"],["إن","en","inn","that"],["الكشري","el-koshari","il-kušari","koshari"],["اتولد","etwalad","itwalad","was born"],["من","men","min","from"],["خلطة","5alta","xalṭa","a mix"],["أفكار","afkar","afkār","(of) ideas"],["جات","gat","gat","that came"],["من","men","min","from"],["الهند","el-hend","il-hind","India"],["وإيطاليا،","w Italia","wi iṭalya","and Italy"],["بس","bas","bass","but"],["المصريين","el-masreyeen","il-maṣriyyīn","Egyptians"],["خلّوه","5allooh","xallūh","made it"],["بتاعهم.","beta3hom","bitaʕhum","their own"]] },
+    { "en": "If you go to Cairo, order a big plate of koshari, and don’t forget the dakka!",
+      "w": [["لو","law","law","if"],["رحت","re7t","ruḥt","you go"],["القاهرة،","el-2ahera","il-ʔahira","Cairo"],["اطلب","otlob","uṭlub","order"],["طبق","taba2","ṭabaʔ","a plate"],["كشري","koshari","kušari","(of) koshari"],["كبير،","kebeer","kibīr","big"],["وماتنساش","w matensash","wi matinsāš","and don’t forget"],["الدقة!","el-da22a","id-daʔʔa","the dakka"]] }
+  ]
+}

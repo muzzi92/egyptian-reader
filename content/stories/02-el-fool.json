@@ -1,0 +1,24 @@
+{
+  "titleAr": "الفول على الصبح",
+  "titleEn": "Ful for breakfast",
+  "kind": "Explainer",
+  "topic": "Food",
+  "level": "Beginner",
+  "order": 2,
+  "sentences": [
+    { "en": "In Egypt, the most famous breakfast is ful.",
+      "w": [["في","fi","fi","in"],["مصر،","Masr","maṣr","Egypt"],["الفطار","el-fetar","il-fiṭār","breakfast"],["المشهور","el-mashhoor","il-mašhūr","the famous (one)"],["هو","howa","huwwa","is (lit. it)"],["الفول.","el-fool","il-fūl","ful (slow-cooked fava beans)"]] },
+    { "en": "The beans cook on a low heat all night long.",
+      "w": [["الفول","el-fool","il-fūl","the beans, ful"],["بيستوي","beyestewi","biyistiwi","cooks, gets cooked"],["على","3ala","ʕala","on"],["نار","nar","nār","fire, heat"],["هادية","hadya","hadya","gentle, low"],["طول","tool","ṭūl","all (lit. the length of)"],["الليل.","el-leil","il-lēl","the night"]] },
+    { "en": "Early in the morning, ful carts set up in the streets.",
+      "w": [["الصبح","el-sob7","iṣ-ṣubḥ","in the morning"],["بدري،","badri","badri","early"],["عربيات","3arabeyat","ʕarabiyyāt","carts"],["الفول","el-fool","il-fūl","(of) ful"],["بتقف","beto2af","bitʔaf","stand, stop"],["في","fi","fi","in"],["الشوارع.","el-shaware3","iš-šawāriʕ","the streets"]] },
+    { "en": "People eat ful with oil, cumin and lemon.",
+      "w": [["الناس","el-nas","in-nās","people"],["بتاكل","betakol","bitākul","eat"],["الفول","el-fool","il-fūl","ful"],["بالزيت","bel-zeit","biz-zēt","with oil"],["والكمون","wel-kammoon","wik-kammūn","and cumin"],["والليمون.","wel-lamoon","wil-lamūn","and lemon"]] },
+    { "en": "And with it, you have to have hot baladi bread.",
+      "w": [["ومعاه","w ma3ah","wi maʕāh","and with it"],["لازم","lazem","lāzim","must, have to (have)"],["عيش","3eish","ʕēš","bread"],["بلدي","baladi","baladi","local (Egyptian flatbread)"],["سخن.","so5n","suxn","hot"]] },
+    { "en": "There’s also taameya: Egyptian falafel made from fava beans, not chickpeas.",
+      "w": [["وفيه","w fih","wi fī","and there is"],["كمان","kaman","kamān","also"],["الطعمية،","el-ta3meya","iṭ-ṭaʕmiyya","taameya (Egyptian falafel)"],["وهي","w heya","wi hiyya","and it is"],["فلافل","falafel","falāfil","falafel"],["مصرية","masreya","maṣriyya","Egyptian"],["معمولة","ma3moola","maʕmūla","made"],["من","men","min","from"],["الفول","el-fool","il-fūl","fava beans"],["مش","mesh","miš","not"],["من","men","min","from"],["الحمص.","el-7ommos","il-ḥummuṣ","chickpeas"]] },
+    { "en": "This breakfast is cheap and keeps you full until noon.",
+      "w": [["الفطار","el-fetar","il-fiṭār","breakfast"],["ده","da","da","this"],["رخيص","re5ees","rixīṣ","cheap"],["ويشبّع","w yshabba3","wi yšabbaʕ","and fills you up"],["لحد","le7ad","li-ḥadd","until"],["الضهر.","el-dohr","iḍ-ḍuhr","noon"]] }
+  ]
+}

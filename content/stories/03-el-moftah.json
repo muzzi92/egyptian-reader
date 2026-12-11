@@ -1,0 +1,24 @@
+{
+  "titleAr": "المفتاح الضايع",
+  "titleEn": "The lost key",
+  "kind": "Story",
+  "topic": "Stories",
+  "level": "Beginner",
+  "order": 3,
+  "sentences": [
+    { "en": "Sara came home late at night.",
+      "w": [["سارة","Sara","sāra","Sara (a name)"],["رجعت","rag3et","rigʕit","came back"],["البيت","el-beit","il-bēt","home (lit. the house)"],["متأخر","met2a5ar","mitʔaxxar","late"],["بالليل.","bel-leil","bil-lēl","at night"]] },
+    { "en": "She looked for the key in her bag, but she couldn’t find it.",
+      "w": [["دوّرت","dawwaret","dawwarit","she looked"],["على","3ala","ʕala","for"],["المفتاح","el-moftaa7","il-muftāḥ","the key"],["في","fi","fi","in"],["الشنطة،","el-shanta","iš-šanṭa","the bag"],["بس","bas","bass","but"],["مالقيتهوش.","mal2etoosh","malʔithūš","she didn’t find it"]] },
+    { "en": "She knocked on her neighbour’s door, Umm Mahmoud.",
+      "w": [["خبطت","5abatet","xabaṭit","she knocked"],["على","3ala","ʕala","on"],["باب","bab","bāb","door"],["جارتها،","garet-ha","garitha","her neighbour (f.)"],["أم","om","umm","mother of (Umm)"],["محمود.","Ma7mood","maḥmūd","Mahmoud (a name)"]] },
+    { "en": "Umm Mahmoud opened the door and said: “Is everything OK, dear? What’s wrong?”",
+      "w": [["أم","om","umm","Umm"],["محمود","Ma7mood","maḥmūd","Mahmoud"],["فتحت","fata7et","fataḥit","opened"],["وقالت:","w 2alet","wi ʔālit","and said"],["«خير","5eir","xēr","is everything OK? (lit. good)"],["يا","ya","ya","(word used when calling someone)"],["بنتي؟","benti","binti","my daughter (said with affection)"],["مالك؟»","malek","mālik","what’s wrong with you? (to a woman)"]] },
+    { "en": "Sara said: “I’ve lost my key!”",
+      "w": [["سارة","Sara","sāra","Sara"],["قالت:","2alet","ʔālit","said"],["«المفتاح","el-moftaa7","il-muftāḥ","the key"],["ضاع","da3","ḍāʕ","got lost"],["مني!»","menni","minni","from me (I lost it)"]] },
+    { "en": "Umm Mahmoud laughed and pointed at the door.",
+      "w": [["أم","om","umm","Umm"],["محمود","Ma7mood","maḥmūd","Mahmoud"],["ضحكت","de7ket","ḍiḥkit","laughed"],["وشاورت","w shawret","wi šāwrit","and pointed"],["على","3ala","ʕala","at"],["الباب.","el-bab","il-bāb","the door"]] },
+    { "en": "The key had been in the door since the morning!",
+      "w": [["المفتاح","el-moftaa7","il-muftāḥ","the key"],["كان","kan","kān","was"],["في","fi","fi","in"],["الباب","el-bab","il-bāb","the door"],["من","men","min","since"],["الصبح!","el-sob7","iṣ-ṣubḥ","the morning"]] }
+  ]
+}

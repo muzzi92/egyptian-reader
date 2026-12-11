@@ -1,0 +1,24 @@
+{
+  "titleAr": "يوم في إسكندرية",
+  "titleEn": "A day in Alexandria",
+  "kind": "Explainer",
+  "topic": "Travel",
+  "level": "Intermediate",
+  "order": 7,
+  "sentences": [
+    { "en": "Alexandria is about three hours from Cairo by train.",
+      "w": [["إسكندرية","eskendereya","iskindiriyya","Alexandria"],["على","3ala","ʕala","at"],["بعد","bo3d","buʕd","a distance of"],["حوالي","7awali","ḥawāli","about"],["تلات","talat","talat","three"],["ساعات","sa3at","saʕāt","hours"],["من","men","min","from"],["القاهرة","el-2ahera","il-ʔahira","Cairo"],["بالقطر.","bel-2atr","bil-ʔaṭr","by train"]] },
+    { "en": "The city was founded by Alexander the Great more than two thousand years ago.",
+      "w": [["المدينة","el-madeena","il-madīna","the city"],["دي","di","di","this"],["اتأسست","et2asseset","itʔassisit","was founded"],["على","3ala","ʕala","by (lit. on)"],["إيد","eid","īd","the hand of"],["الإسكندر","el-eskandar","il-iskandar","Alexander"],["الأكبر","el-akbar","il-akbar","the Great"],["من","men","min","(…) ago"],["أكتر","aktar","aktar","more"],["من","men","min","than"],["ألفين","alfein","alfēn","two thousand"],["سنة.","sana","sana","years"]] },
+    { "en": "The first thing to do: take a walk along the Corniche and breathe in the sea air.",
+      "w": [["أول","awel","awwil","the first"],["حاجة","7aga","ḥāga","thing"],["تعملها:","te3melha","tiʕmilha","to do (lit. you do it)"],["تتمشى","tetmasha","titmašša","take a walk"],["على","3ala","ʕala","along"],["الكورنيش","el-korneesh","il-kurnīš","the Corniche"],["وتشم","w teshemm","wi tišimm","and smell"],["هوا","hawa","hawa","the air (of)"],["البحر.","el-ba7r","il-baḥr","the sea"]] },
+    { "en": "After that, go to the Citadel of Qaitbay, which was built where the ancient lighthouse once stood.",
+      "w": [["بعد","ba3d","baʕd","after"],["كده","keda","kida","that"],["روح","roo7","rūḥ","go (to)"],["قلعة","2al3et","ʔalʕit","the Citadel of"],["قايتباي،","2aitbay","ʔāytbāy","Qaitbay"],["اللي","elli","illi","which"],["اتبنت","etbanet","itbanit","was built"],["مكان","makan","makān","in the place of"],["المنارة","el-manara","il-manāra","the lighthouse"],["القديمة.","el-2adeema","il-ʔadīma","old, ancient"]] },
+    { "en": "And don’t miss the new Library of Alexandria; it’s shaped like a sun rising out of the sea.",
+      "w": [["وماتفوتش","w matfootsh","wi matfutš","and don’t miss"],["مكتبة","maktabet","maktabit","the Library of"],["الإسكندرية","el-eskendereya","il-iskindiriyya","Alexandria"],["الجديدة،","el-gedeeda","ig-gidīda","new"],["شكلها","shakl-ha","šaklaha","its shape"],["عامل","3amel","ʕāmil","looks (lit. is making)"],["زي","zay","zayy","like"],["شمس","shams","šams","a sun"],["طالعة","tal3a","ṭalʕa","rising"],["من","men","min","from"],["البحر.","el-ba7r","il-baḥr","the sea"]] },
+    { "en": "And for lunch, eat grilled fish at a restaurant by the sea.",
+      "w": [["وعلى","w 3ala","wi ʕala","and for"],["الغدا،","el-ghada","il-ġada","lunch"],["كُل","kol","kul","eat"],["سمك","samak","samak","fish"],["مشوي","mashwi","mašwi","grilled"],["في","fi","fi","in"],["مطعم","mat3am","maṭʕam","a restaurant"],["على","3ala","ʕala","on"],["البحر.","el-ba7r","il-baḥr","the sea"]] },
+    { "en": "And if it’s hot, end your day with an ice cream while you watch the sunset.",
+      "w": [["ولو","w law","wi law","and if"],["الجو","el-gaw","ig-gaww","the weather (is)"],["حر،","7arr","ḥarr","hot"],["خلّص","5alles","xallaṣ","finish"],["يومك","yomak","yōmak","your day"],["بآيس","be-ice","bi-ays","with ice"],["كريم","kreem","krīm","cream"],["وانت","w enta","wi inta","while you"],["بتتفرج","betetfarrag","bititfarrag","are watching"],["على","3ala","ʕala","(watch) at"],["الغروب.","el-ghoroob","il-ġurūb","the sunset"]] }
+  ]
+}

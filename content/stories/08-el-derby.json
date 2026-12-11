@@ -1,0 +1,24 @@
+{
+  "titleAr": "ماتش القمة",
+  "titleEn": "The big derby",
+  "kind": "Story",
+  "topic": "Sport",
+  "level": "Intermediate",
+  "order": 8,
+  "sentences": [
+    { "en": "In Egypt, the biggest match of the year is Al Ahly against Zamalek.",
+      "w": [["في","fi","fi","in"],["مصر،","Masr","maṣr","Egypt"],["أكبر","akbar","akbar","the biggest"],["ماتش","match","matš","match"],["في","fi","fi","in"],["السنة","el-sana","is-sana","the year"],["هو","howa","huwwa","is (lit. it)"],["ماتش","match","matš","the match (of)"],["الأهلي","el-ahly","il-ahli","Al Ahly"],["والزمالك.","wel-zamalek","wiz-zamālik","and Zamalek"]] },
+    { "en": "People call it “the summit match”, and the streets go empty while it’s on.",
+      "w": [["الناس","el-nas","in-nās","people"],["بتسميه","betsammeeh","bitsammīh","call it"],["«ماتش","match","matš","match"],["القمة»،","el-2emma","il-ʔimma","the summit"],["والشوارع","wel-shaware3","wiš-šawāriʕ","and the streets"],["بتفضى","betefda","bitifḍa","go empty"],["وقته.","wa2to","waʔtu","during it (lit. its time)"]] },
+    { "en": "Karim supports Ahly, his brother Omar supports Zamalek, and they argue at every match.",
+      "w": [["كريم","Kareem","karīm","Karim (a name)"],["أهلاوي،","ahlawy","ahlāwi","an Ahly fan"],["وأخوه","w a5ooh","wi axūh","and his brother"],["عمر","3omar","ʕumar","Omar (a name)"],["زملكاوي،","zamalkawy","zamalkāwi","a Zamalek fan"],["وكل","w kol","wi kull","and every"],["ماتش","match","matš","match"],["بيتخانقوا.","beyetkhan2o","biyitxanʔu","they argue, fight"]] },
+    { "en": "Today they went to the café to watch with everyone.",
+      "w": [["النهارده","ennaharda","innaharda","today"],["راحوا","ra7o","rāḥu","they went (to)"],["القهوة","el-2ahwa","il-ʔahwa","the café"],["عشان","3ashan","ʕašān","in order to"],["يتفرجوا","yetfarrago","yitfarragu","watch"],["مع","ma3","maʕa","with"],["الناس.","el-nas","in-nās","people"]] },
+    { "en": "The café was packed, and there wasn’t a single free chair.",
+      "w": [["القهوة","el-2ahwa","il-ʔahwa","the café"],["كانت","kanet","kānit","was"],["زحمة","za7ma","zaḥma","crowded"],["جداً،","gedan","giddan","very"],["ومفيش","w mafeesh","wi mafīš","and there wasn’t"],["ولا","wala","wala","a single (lit. not even)"],["كرسي","korsi","kursi","chair"],["فاضي.","fadi","fāḍi","free, empty"]] },
+    { "en": "In the 90th minute, Ahly scored, and Karim jumped for joy.",
+      "w": [["في","fi","fi","in"],["الدقيقة","el-de2ee2a","id-diʔīʔa","the minute"],["تسعين،","tes3een","tisʕīn","ninety"],["الأهلي","el-ahly","il-ahli","Ahly"],["جاب","gab","gāb","scored (lit. brought)"],["جون،","goon","gōn","a goal"],["وكريم","w Kareem","wi karīm","and Karim"],["نط","natt","naṭṭ","jumped"],["من","men","min","from, with"],["الفرحة.","el-far7a","il-farḥa","joy"]] },
+    { "en": "Omar went quiet for a moment, then said: “Fine, but the next match is ours!”",
+      "w": [["عمر","3omar","ʕumar","Omar"],["سكت","seket","sikit","went quiet"],["شوية،","shwaya","šwayya","a little"],["وبعدين","w ba3deen","wi baʕdēn","and then"],["قال:","2al","ʔāl","said"],["«ماشي،","mashi","māši","OK, fine"],["بس","bas","bass","but"],["الماتش","el-match","il-matš","the match"],["الجاي","el-gay","ig-gayy","next (lit. coming)"],["بتاعنا!»","beta3na","bitaʕna","(is) ours"]] }
+  ]
+}
