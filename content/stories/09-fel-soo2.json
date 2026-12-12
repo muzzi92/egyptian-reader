@@ -1,0 +1,24 @@
+{
+  "titleAr": "في السوق",
+  "titleEn": "At the market",
+  "kind": "Story",
+  "topic": "Daily life",
+  "level": "Beginner",
+  "order": 9,
+  "sentences": [
+    { "en": "Maryam went to the market early in the morning.",
+      "w": [["مريم","Maryam","maryam","Maryam (a name)"],["راحت","ra7et","rāḥit","went (to)","raah@past.3f"],["السوق","el-soo2","is-sūʔ","the market","suu2@sg|with is- (the)"],["الصبح","el-sob7","iṣ-ṣubḥ","in the morning"],["بدري.","badri","badri","early"]] },
+    { "en": "She wants to buy vegetables and fruit.",
+      "w": [["عايزة","3ayza","ʕayza","she wants","3aayiz@f"],["تشتري","teshteri","tištiri","to buy","ishtara@pres.3f|without b- (after ʕāyiz: “to …”)"],["خضار","5odar","xuḍār","vegetables"],["وفاكهة.","w fak-ha","wi fakha","and fruit"]] },
+    { "en": "She said to the seller: “How much are the tomatoes today?”",
+      "w": [["قالت","2alet","ʔālit","said","2aal@past.3f"],["للبياع:","lel-bayya3","lil-bayyāʕ","to the seller","bayyaa3@sg|with li- (to) and il- (the)"],["«الطماطم","el-tamatem","iṭ-ṭamāṭim","the tomatoes"],["بكام","be-kam","bi-kām","how much (lit. for how much)"],["النهارده؟»","ennaharda","innaharda","today"]] },
+    { "en": "The seller said: “Twenty pounds a kilo.”",
+      "w": [["البياع","el-bayya3","il-bayyāʕ","the seller","bayyaa3@sg|with il- (the)"],["قال:","2al","ʔāl","said","2aal@past.3m"],["«الكيلو","el-kilo","il-kīlu","the kilo"],["بعشرين","be-3eshreen","bi-ʕišrīn","for twenty"],["جنيه.»","geneih","ginēh","pounds (Egyptian money)","gineeh@sg|after numbers over ten, the singular is used"]] },
+    { "en": "Maryam said: “That’s too expensive! Make it fifteen.”",
+      "w": [["مريم","Maryam","maryam","Maryam"],["قالت:","2alet","ʔālit","said","2aal@past.3f"],["«غالي","ghali","ġāli","expensive","ghaali@m"],["أوي!","awi","ʔawi","very, too"],["خليها","5alleeha","xallīha","make it (lit. let it be)","xalla@imp.m|+ -ha: it"],["بخمستاشر.»","be-5amastashar","bi-xamastāšar","for fifteen"]] },
+    { "en": "The seller laughed and said: “All right, madam, just for you.”",
+      "w": [["البياع","el-bayya3","il-bayyāʕ","the seller","bayyaa3@sg|with il- (the)"],["ضحك","de7ek","ḍiḥik","laughed","di7ik@past.3m"],["وقال:","w 2al","wi ʔāl","and said","2aal@past.3m|with wi- (and)"],["«ماشي","mashi","māši","OK, all right"],["يا","ya","ya","(word used when calling someone)"],["ستي،","setti","sitti","madam (lit. my lady)","sitt@sg|+ -i: my"],["عشانك","3ashanek","ʕašānik","for you (to a woman)"],["إنتي","enti","inti","you (to a woman)"],["بس.»","bas","bass","only, just"]] },
+    { "en": "And she went home happy with her full bag.",
+      "w": [["ورجعت","w rag3et","wi rigʕit","and she went back","rigi3@past.3f|with wi- (and)"],["البيت","el-beit","il-bēt","home (lit. the house)","beet@sg|with il- (the)"],["مبسوطة","mabsoota","mabsūṭa","happy","mabsuut@f"],["بالشنطة","bel-shanta","biš-šanṭa","with the bag","shanta@sg|with bi- (with) and iš- (the)"],["المليانة.","el-malyana","il-malyāna","full","malyaan@f|with il- (the)"]] }
+  ]
+}

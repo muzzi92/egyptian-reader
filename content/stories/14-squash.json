@@ -1,0 +1,24 @@
+{
+  "titleAr": "مصر والإسكواش",
+  "titleEn": "Egypt and squash",
+  "kind": "Explainer",
+  "topic": "Sport",
+  "level": "Intermediate",
+  "order": 14,
+  "sentences": [
+    { "en": "If you ask anyone about sport in Egypt, they’ll say football.",
+      "w": [["لو","law","law","if"],["سألت","sa2alt","saʔalt","you asked","sa2al@past.2m"],["أي","ay","ayy","any"],["حد","7add","ḥadd","one, anyone"],["عن","3an","ʕan","about"],["الرياضة","el-reyada","ir-riyāḍa","sport"],["في","fi","fi","in"],["مصر،","Masr","maṣr","Egypt"],["هيقولك","hay2ollak","hayʔullak","he’ll tell you","2aal@pres.3m|future (ha-) + -lak: to you"],["كورة.","kora","kōra","football (lit. ball)","koora@sg"]] },
+    { "en": "But there’s another sport Egyptians win at a lot: squash.",
+      "w": [["بس","bas","bass","but"],["فيه","fih","fī","there is"],["رياضة","reyada","riyāḍa","a sport"],["تانية","tanya","tanya","another","taani@f"],["المصريين","el-masreyeen","il-maṣriyyīn","Egyptians","masri@pl|with il- (the)"],["بيكسبوا","beyeksabo","biyiksabu","win","kisib@pres.3p"],["فيها","feeha","fīha","at it (lit. in it)"],["كتير","kteer","ktīr","a lot"],["جداً:","gedan","giddan","very"],["الإسكواش.","el-squash","il-iskwāš","squash"]] },
+    { "en": "In recent years, many of the world’s squash champions have been Egyptian, both men and women.",
+      "w": [["في","fi","fi","in"],["السنين","el-seneen","is-sinīn","years","sana@pl|with is- (the)"],["الأخيرة،","el-a5eera","il-axīra","recent (lit. the last)","axiir@f|plural things take the feminine"],["كتير","kteer","ktīr","many"],["من","men","min","of"],["أبطال","abtal","abṭāl","the champions (of)","batal@pl"],["العالم","el-3alam","il-ʕālam","the world"],["في","fi","fi","in"],["الإسكواش","el-squash","il-iskwāš","squash"],["كانوا","kano","kānu","were","kaan@past.3p"],["مصريين،","masreyeen","maṣriyyīn","Egyptian","masri@pl"],["رجالة","regala","riggāla","men","raagil@pl"],["وستات.","w settat","wi sittāt","and women","sitt@pl|with wi- (and)"]] },
+    { "en": "Why? Part of the secret is that there are lots of clubs with squash courts.",
+      "w": [["ليه؟","leh","lēh","why"],["جزء","goz2","guzʔ","part","guz2@sg"],["من","men","min","of"],["السر","el-serr","is-sirr","the secret","sirr@sg|with is- (the)"],["إن","en","inn","(is) that"],["فيه","fih","fī","there are"],["نوادي","nawadi","nawādi","clubs","naadi@pl"],["كتير","kteer","ktīr","many"],["فيها","feeha","fīha","with (lit. in them)"],["ملاعب","mala3eb","malāʕib","courts","mal3ab@pl"],["إسكواش.","squash","iskwāš","squash"]] },
+    { "en": "And children start playing when they’re very young.",
+      "w": [["والولاد","wel-welad","wil-wilād","and children","walad@pl|with wi- (and) and il- (the)"],["بيبتدوا","beyebtedo","biyibtidu","start","ibtada@pres.3p"],["يلعبوا","yel3abo","yilʕabu","playing (lit. to play)","li3ib@pres.3p|without b- (after another verb)"],["وهما","w homma","wi humma","while they (are)"],["صغيرين","sughayyareen","ṣuġayyarīn","young","sughayyar@pl"],["أوي.","awi","ʔawi","very"]] },
+    { "en": "And when an Egyptian champion wins, little kids say: “We want to be like him!”",
+      "w": [["ولما","w lamma","wi lamma","and when"],["بطل","batal","baṭal","a champion","batal@sg"],["مصري","masri","maṣri","Egyptian","masri@m"],["يكسب،","yeksab","yiksab","wins","kisib@pres.3m|without b- (after lamma)"],["الولاد","el-welad","il-wilād","the children","walad@pl|with il- (the)"],["الصغيرين","el-sughayyareen","iṣ-ṣuġayyarīn","little","sughayyar@pl|with iṣ- (the)"],["بيقولوا:","bey2oolo","biyʔūlu","say","2aal@pres.3p"],["«عايزين","3ayzeen","ʕayzīn","we want","3aayiz@pl"],["نبقى","neb2a","nibʔa","to become","bi2i@pres.1p|without b- (after ʕayzīn)"],["زيه!»","zayyo","zayyu","like him"]] },
+    { "en": "And so the dream grows, and new champions come along every year.",
+      "w": [["وكده","w keda","wi kida","and so"],["الحلم","el-7elm","il-ḥilm","the dream","7ilm@sg|with il- (the)"],["بيكبر،","beyekbar","biyikbar","grows","kibir@pres.3m"],["وبييجي","w beyeegi","wi biyīgi","and come along","geh@pres.3m|with wi- (and) · a verb before a plural subject can stay singular"],["أبطال","abtal","abṭāl","champions","batal@pl"],["جداد","godad","gudād","new","gidiid@pl"],["كل","kol","kull","every"],["سنة.","sana","sana","year","sana@sg"]] }
+  ]
+}

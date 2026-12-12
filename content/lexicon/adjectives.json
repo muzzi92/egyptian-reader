@@ -1,26 +1,305 @@
 {
-  "7ilw": { "en": "nice, sweet, pretty", "note": "“nicer / nicest”: aḥla", "m": "حلو|ḥilw", "f": "حلوة|ḥilwa", "pl": "حلوين|ḥilwīn" },
-  "kaamil": { "en": "whole, complete", "m": "كامل|kāmil", "f": "كاملة|kamla", "pl": "كاملين|kamlīn" },
-  "mashhuur": { "en": "famous", "m": "مشهور|mašhūr", "f": "مشهورة|mašhūra", "pl": "مشهورين|mašhurīn" },
-  "haadi": { "en": "calm, quiet; gentle (heat)", "m": "هادي|hādi", "f": "هادية|hadya", "pl": "هاديين|hadyīn" },
-  "suxn": { "en": "hot", "m": "سخن|suxn", "f": "سخنة|suxna", "pl": "سخنين|suxnīn" },
-  "masri": { "en": "Egyptian", "m": "مصري|maṣri", "f": "مصرية|maṣriyya", "pl": "مصريين|maṣriyyīn" },
-  "ma3muul": { "en": "made", "m": "معمول|maʕmūl", "f": "معمولة|maʕmūla", "pl": "معمولين|maʕmulīn" },
-  "rixiis": { "en": "cheap", "note": "“cheaper / cheapest”: arxaṣ", "m": "رخيص|rixīṣ", "f": "رخيصة|rixīṣa", "pl": "رخاص|ruxāṣ" },
-  "mit2axxar": { "en": "late", "m": "متأخّر|mitʔaxxar", "f": "متأخّرة|mitʔaxxara", "pl": "متأخّرين|mitʔaxxarīn" },
-  "sha3bi": { "en": "popular, of the people; traditional", "m": "شعبي|šaʕbi", "f": "شعبية|šaʕbiyya", "pl": "شعبيين|šaʕbiyyīn" },
-  "mi7ammar": { "en": "fried golden, browned", "m": "محمّر|miḥammar", "f": "محمّرة|miḥammara", "pl": "محمّرين|miḥammarīn" },
-  "mi2armish": { "en": "crispy", "m": "مقرمش|miʔarmiš", "f": "مقرمشة|miʔarmiša", "pl": "مقرمشين|miʔarmišīn" },
-  "kibiir": { "en": "big; old (person)", "note": "“bigger / biggest”: akbar", "m": "كبير|kibīr", "f": "كبيرة|kibīra", "pl": "كبار|kubār" },
-  "maktuub": { "en": "written", "m": "مكتوب|maktūb", "f": "مكتوبة|maktūba", "pl": "مكتوبين|maktubīn" },
-  "waadi7": { "en": "clear", "m": "واضح|wāḍiḥ", "f": "واضحة|waḍḥa", "pl": "واضحين|waḍḥīn" },
-  "raayi7": { "en": "going", "note": "from rāḥ (to go): rāyiḥ fēn? = where are you going?", "m": "رايح|rāyiḥ", "f": "رايحة|rayḥa", "pl": "رايحين|rayḥīn" },
-  "3aali": { "en": "high; loud", "note": "“higher / highest”: aʕla", "m": "عالي|ʕāli", "f": "عالية|ʕalya", "pl": "عاليين|ʕalyīn" },
-  "mista3gil": { "en": "in a hurry", "m": "مستعجل|mistaʕgil", "f": "مستعجلة|mistaʕgila", "pl": "مستعجلين|mistaʕgilīn" },
-  "taali3": { "en": "going up, rising", "m": "طالع|ṭāliʕ", "f": "طالعة|ṭalʕa", "pl": "طالعين|ṭalʕīn" },
-  "3aarif": { "en": "knowing (knows)", "note": "from ʕirif (to know): ana ʕārif = I know", "m": "عارف|ʕārif", "f": "عارفة|ʕarfa", "pl": "عارفين|ʕarfīn" },
-  "2adiim": { "en": "old (things), ancient", "m": "قديم|ʔadīm", "f": "قديمة|ʔadīma", "pl": "قدام|ʔudām" },
-  "gidiid": { "en": "new", "m": "جديد|gidīd", "f": "جديدة|gidīda", "pl": "جداد|gudād" },
-  "mashwi": { "en": "grilled", "m": "مشوي|mašwi", "f": "مشوية|mašwiyya", "pl": "مشويين|mašwiyyīn" },
-  "faadi": { "en": "empty, free", "m": "فاضي|fāḍi", "f": "فاضية|faḍya", "pl": "فاضيين|faḍyīn" }
+ "7ilw": {
+  "en": "nice, sweet, pretty",
+  "note": "“nicer / nicest”: aḥla",
+  "m": "حلو|ḥilw",
+  "f": "حلوة|ḥilwa",
+  "pl": "حلوين|ḥilwīn"
+ },
+ "kaamil": {
+  "en": "whole, complete",
+  "m": "كامل|kāmil",
+  "f": "كاملة|kamla",
+  "pl": "كاملين|kamlīn"
+ },
+ "mashhuur": {
+  "en": "famous",
+  "m": "مشهور|mašhūr",
+  "f": "مشهورة|mašhūra",
+  "pl": "مشهورين|mašhurīn"
+ },
+ "haadi": {
+  "en": "calm, quiet; gentle (heat)",
+  "m": "هادي|hādi",
+  "f": "هادية|hadya",
+  "pl": "هاديين|hadyīn"
+ },
+ "suxn": {
+  "en": "hot",
+  "m": "سخن|suxn",
+  "f": "سخنة|suxna",
+  "pl": "سخنين|suxnīn"
+ },
+ "masri": {
+  "en": "Egyptian",
+  "m": "مصري|maṣri",
+  "f": "مصرية|maṣriyya",
+  "pl": "مصريين|maṣriyyīn"
+ },
+ "ma3muul": {
+  "en": "made",
+  "m": "معمول|maʕmūl",
+  "f": "معمولة|maʕmūla",
+  "pl": "معمولين|maʕmulīn"
+ },
+ "rixiis": {
+  "en": "cheap",
+  "note": "“cheaper / cheapest”: arxaṣ",
+  "m": "رخيص|rixīṣ",
+  "f": "رخيصة|rixīṣa",
+  "pl": "رخاص|ruxāṣ"
+ },
+ "mit2axxar": {
+  "en": "late",
+  "m": "متأخّر|mitʔaxxar",
+  "f": "متأخّرة|mitʔaxxara",
+  "pl": "متأخّرين|mitʔaxxarīn"
+ },
+ "sha3bi": {
+  "en": "popular, of the people; traditional",
+  "m": "شعبي|šaʕbi",
+  "f": "شعبية|šaʕbiyya",
+  "pl": "شعبيين|šaʕbiyyīn"
+ },
+ "mi7ammar": {
+  "en": "fried golden, browned",
+  "m": "محمّر|miḥammar",
+  "f": "محمّرة|miḥammara",
+  "pl": "محمّرين|miḥammarīn"
+ },
+ "mi2armish": {
+  "en": "crispy",
+  "m": "مقرمش|miʔarmiš",
+  "f": "مقرمشة|miʔarmiša",
+  "pl": "مقرمشين|miʔarmišīn"
+ },
+ "kibiir": {
+  "en": "big; old (person)",
+  "note": "“bigger / biggest”: akbar",
+  "m": "كبير|kibīr",
+  "f": "كبيرة|kibīra",
+  "pl": "كبار|kubār"
+ },
+ "maktuub": {
+  "en": "written",
+  "m": "مكتوب|maktūb",
+  "f": "مكتوبة|maktūba",
+  "pl": "مكتوبين|maktubīn"
+ },
+ "waadi7": {
+  "en": "clear",
+  "m": "واضح|wāḍiḥ",
+  "f": "واضحة|waḍḥa",
+  "pl": "واضحين|waḍḥīn"
+ },
+ "raayi7": {
+  "en": "going",
+  "note": "from rāḥ (to go): rāyiḥ fēn? = where are you going?",
+  "m": "رايح|rāyiḥ",
+  "f": "رايحة|rayḥa",
+  "pl": "رايحين|rayḥīn"
+ },
+ "3aali": {
+  "en": "high; loud",
+  "note": "“higher / highest”: aʕla",
+  "m": "عالي|ʕāli",
+  "f": "عالية|ʕalya",
+  "pl": "عاليين|ʕalyīn"
+ },
+ "mista3gil": {
+  "en": "in a hurry",
+  "m": "مستعجل|mistaʕgil",
+  "f": "مستعجلة|mistaʕgila",
+  "pl": "مستعجلين|mistaʕgilīn"
+ },
+ "taali3": {
+  "en": "going up, rising",
+  "m": "طالع|ṭāliʕ",
+  "f": "طالعة|ṭalʕa",
+  "pl": "طالعين|ṭalʕīn"
+ },
+ "3aarif": {
+  "en": "knowing (knows)",
+  "note": "from ʕirif (to know): ana ʕārif = I know",
+  "m": "عارف|ʕārif",
+  "f": "عارفة|ʕarfa",
+  "pl": "عارفين|ʕarfīn"
+ },
+ "2adiim": {
+  "en": "old (things), ancient",
+  "m": "قديم|ʔadīm",
+  "f": "قديمة|ʔadīma",
+  "pl": "قدام|ʔudām"
+ },
+ "gidiid": {
+  "en": "new",
+  "m": "جديد|gidīd",
+  "f": "جديدة|gidīda",
+  "pl": "جداد|gudād"
+ },
+ "mashwi": {
+  "en": "grilled",
+  "m": "مشوي|mašwi",
+  "f": "مشوية|mašwiyya",
+  "pl": "مشويين|mašwiyyīn"
+ },
+ "faadi": {
+  "en": "empty, free",
+  "m": "فاضي|fāḍi",
+  "f": "فاضية|faḍya",
+  "pl": "فاضيين|faḍyīn"
+ },
+ "3aayiz": {
+  "en": "wanting (= want)",
+  "m": "عايز|ʕāyiz",
+  "f": "عايزة|ʕayza",
+  "pl": "عايزين|ʕayzīn",
+  "note": "ana ʕāyiz … = I want …"
+ },
+ "ghaali": {
+  "en": "expensive; dear",
+  "m": "غالي|ġāli",
+  "f": "غالية|ġalya",
+  "pl": "غاليين|ġalyīn"
+ },
+ "mabsuut": {
+  "en": "happy, pleased",
+  "m": "مبسوط|mabsūṭ",
+  "f": "مبسوطة|mabsūṭa",
+  "pl": "مبسوطين|mabsuṭīn"
+ },
+ "malyaan": {
+  "en": "full",
+  "m": "مليان|malyān",
+  "f": "مليانة|malyāna",
+  "pl": "مليانين|malyanīn"
+ },
+ "sha2i": {
+  "en": "naughty, mischievous",
+  "m": "شقي|šaʔi",
+  "f": "شقيّة|šaʔiyya",
+  "pl": "شقيّين|šaʔiyyīn"
+ },
+ "zaki": {
+  "en": "clever, smart",
+  "m": "ذكي|zaki",
+  "f": "ذكيّة|zakiyya",
+  "pl": "أذكيا|azkiya",
+  "note": "“cleverer”: azka"
+ },
+ "sughayyar": {
+  "en": "small; young",
+  "m": "صغيّر|ṣuġayyar",
+  "f": "صغيّرة|ṣuġayyara",
+  "pl": "صغيّرين|ṣuġayyarīn",
+  "note": "“smaller”: aṣġar"
+ },
+ "axdar": {
+  "en": "green",
+  "m": "أخضر|axḍar",
+  "f": "خضرا|xaḍra",
+  "pl": "خضر|xuḍr"
+ },
+ "naa3im": {
+  "en": "soft, smooth; fine",
+  "m": "ناعم|nāʕim",
+  "f": "ناعمة|naʕma",
+  "pl": "ناعمين|naʕmīn"
+ },
+ "mistanni": {
+  "en": "waiting; expecting",
+  "m": "مستنّي|mistanni",
+  "f": "مستنّية|mistanniyya",
+  "pl": "مستنّيين|mistanniyyīn",
+  "note": "from istanna (to wait)"
+ },
+ "3aagib": {
+  "en": "pleasing (= liked)",
+  "m": "عاجب|ʕāgib",
+  "f": "عاجبة|ʕagba",
+  "pl": "عاجبين|ʕagbīn",
+  "note": "miš ʕāgbak? = don’t you like it?"
+ },
+ "tawiil": {
+  "en": "long; tall",
+  "m": "طويل|ṭawīl",
+  "f": "طويلة|ṭawīla",
+  "pl": "طوال|ṭuwāl"
+ },
+ "tayyib": {
+  "en": "kind, good-hearted; OK",
+  "m": "طيّب|ṭayyib",
+  "f": "طيّبة|ṭayyiba",
+  "pl": "طيّبين|ṭayyibīn",
+  "note": "on its own, ṭayyib = OK"
+ },
+ "nuubi": {
+  "en": "Nubian",
+  "m": "نوبي|nūbi",
+  "f": "نوبيّة|nubiyya",
+  "pl": "نوبيّين|nubiyyīn"
+ },
+ "mlawwin": {
+  "en": "coloured, colourful",
+  "m": "ملوّن|mlawwin",
+  "f": "ملوّنة|mlawwina",
+  "pl": "ملوّنين|mlawwinīn"
+ },
+ "mubhig": {
+  "en": "cheerful, bright",
+  "m": "مبهج|mubhig",
+  "f": "مبهجة|mubhiga",
+  "pl": "مبهجين|mubhigīn"
+ },
+ "taani": {
+  "en": "other; second; different",
+  "m": "تاني|tāni",
+  "f": "تانية|tanya",
+  "pl": "تانيين|tanyīn",
+  "note": "on its own, tāni = again"
+ },
+ "axiir": {
+  "en": "last; recent",
+  "m": "أخير|axīr",
+  "f": "أخيرة|axīra",
+  "pl": "أخيرين|axirīn"
+ },
+ "gaay": {
+  "en": "coming; next",
+  "m": "جاي|gayy",
+  "f": "جاية|gayya",
+  "pl": "جايين|gayyīn",
+  "note": "from geh (to come)"
+ },
+ "gaamid": {
+  "en": "hard, strong; heavy (rain)",
+  "m": "جامد|gāmid",
+  "f": "جامدة|gamda",
+  "pl": "جامدين|gamdīn",
+  "note": "slang: gāmid! = great!"
+ },
+ "azra2": {
+  "en": "blue",
+  "m": "أزرق|azraʔ",
+  "f": "زرقا|zarʔa",
+  "pl": "زرق|zurʔ"
+ },
+ "iswid": {
+  "en": "black",
+  "m": "أسود|iswid",
+  "f": "سودا|sōda",
+  "pl": "سود|sūd"
+ },
+ "wi7ish": {
+  "en": "bad; ugly",
+  "m": "وحش|wiḥiš",
+  "f": "وحشة|wiḥša",
+  "pl": "وحشين|wiḥšīn"
+ },
+ "3arabi": {
+  "en": "Arab; Arabic",
+  "m": "عربي|ʕarabi",
+  "f": "عربيّة|ʕarabiyya",
+  "pl": "عرب|ʕarab"
+ }
 }

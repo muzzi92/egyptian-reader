@@ -1,53 +1,2452 @@
 {
-  "raah": { "en": "to go", "past": ["رحت|ruḥt","رحت|ruḥt","رحتي|ruḥti","راح|rāḥ","راحت|rāḥit","رحنا|ruḥna","رحتوا|ruḥtu","راحوا|rāḥu"], "pres": ["بروح|barūḥ","بتروح|bitrūḥ","بتروحي|bitrūḥi","بيروح|biyrūḥ","بتروح|bitrūḥ","بنروح|binrūḥ","بتروحوا|bitrūḥu","بيروحوا|biyrūḥu"], "imp": ["روح|rūḥ","روحي|rūḥi","روحوا|rūḥu"] },
-  "talab": { "en": "to order, to ask for", "past": ["طلبت|ṭalabt","طلبت|ṭalabt","طلبتي|ṭalabti","طلب|ṭalab","طلبت|ṭalabit","طلبنا|ṭalabna","طلبتوا|ṭalabtu","طلبوا|ṭalabu"], "pres": ["بطلب|baṭlub","بتطلب|bituṭlub","بتطلبي|bituṭlubi","بيطلب|biyuṭlub","بتطلب|bituṭlub","بنطلب|binuṭlub","بتطلبوا|bituṭlubu","بيطلبوا|biyuṭlubu"], "imp": ["اطلب|uṭlub","اطلبي|uṭlubi","اطلبوا|uṭlubu"] },
-  "2a3ad": { "en": "to sit; to stay", "past": ["قعدت|ʔaʕadt","قعدت|ʔaʕadt","قعدتي|ʔaʕadti","قعد|ʔaʕad","قعدت|ʔaʕadit","قعدنا|ʔaʕadna","قعدتوا|ʔaʕadtu","قعدوا|ʔaʕadu"], "pres": ["بقعد|baʔʕud","بتقعد|bituʔʕud","بتقعدي|bituʔʕudi","بيقعد|biyuʔʕud","بتقعد|bituʔʕud","بنقعد|binuʔʕud","بتقعدوا|bituʔʕudu","بيقعدوا|biyuʔʕudu"], "imp": ["اقعد|uʔʕud","اقعدي|uʔʕudi","اقعدوا|uʔʕudu"] },
-  "2arrar": { "en": "to decide", "past": ["قرّرت|ʔarrart","قرّرت|ʔarrart","قرّرتي|ʔarrarti","قرّر|ʔarrar","قرّرت|ʔarrarit","قرّرنا|ʔarrarna","قرّرتوا|ʔarrartu","قرّروا|ʔarraru"], "pres": ["بقرّر|baʔarrar","بتقرّر|bitʔarrar","بتقرّري|bitʔarrari","بيقرّر|biyʔarrar","بتقرّر|bitʔarrar","بنقرّر|binʔarrar","بتقرّروا|bitʔarraru","بيقرّروا|biyʔarraru"], "imp": ["قرّر|ʔarrar","قرّري|ʔarrari","قرّروا|ʔarraru"] },
-  "itmashsha": { "en": "to take a walk", "past": ["اتمشّيت|itmaššēt","اتمشّيت|itmaššēt","اتمشّيتي|itmaššēti","اتمشّى|itmašša","اتمشّت|itmaššit","اتمشّينا|itmaššēna","اتمشّيتوا|itmaššētu","اتمشّوا|itmaššu"], "pres": ["باتمشّى|batmašša","بتتمشّى|bititmašša","بتتمشّي|bititmašši","بيتمشّى|biyitmašša","بتتمشّى|bititmašša","بنتمشّى|binitmašša","بتتمشّوا|bititmaššu","بيتمشّوا|biyitmaššu"], "imp": ["اتمشّى|itmašša","اتمشّي|itmašši","اتمشّوا|itmaššu"] },
-  "2aal": { "en": "to say", "past": ["قلت|ʔult","قلت|ʔult","قلتي|ʔulti","قال|ʔāl","قالت|ʔālit","قلنا|ʔulna","قلتوا|ʔultu","قالوا|ʔālu"], "pres": ["بقول|baʔūl","بتقول|bitʔūl","بتقولي|bitʔūli","بيقول|biyʔūl","بتقول|bitʔūl","بنقول|binʔūl","بتقولوا|bitʔūlu","بيقولوا|biyʔūlu"], "imp": ["قول|ʔūl","قولي|ʔūli","قولوا|ʔūlu"] },
-  "sixin": { "en": "to get hot", "past": ["سخنت|sixint","سخنت|sixint","سخنتي|sixinti","سخن|sixin","سخنت|sixnit","سخنّا|sixinna","سخنتوا|sixintu","سخنوا|sixnu"], "pres": ["بسخن|basxan","بتسخن|bitisxan","بتسخني|bitisxani","بيسخن|biyisxan","بتسخن|bitisxan","بنسخن|binisxan","بتسخنوا|bitisxanu","بيسخنوا|biyisxanu"] },
-  "mishi": { "en": "to walk; to leave", "past": ["مشيت|mišīt","مشيت|mišīt","مشيتي|mišīti","مشي|miši","مشيت|mišyit","مشينا|mišīna","مشيتوا|mišītu","مشيوا|mišyu"], "pres": ["بمشي|bamši","بتمشي|bitimši","بتمشي|bitimši","بيمشي|biyimši","بتمشي|bitimši","بنمشي|binimši","بتمشوا|bitimšu","بيمشوا|biyimšu"], "imp": ["امشي|imši","امشي|imši","امشوا|imšu"] },
-  "rigi3": { "en": "to come back, to return", "past": ["رجعت|rigiʕt","رجعت|rigiʕt","رجعتي|rigiʕti","رجع|rigiʕ","رجعت|rigʕit","رجعنا|rigiʕna","رجعتوا|rigiʕtu","رجعوا|rigʕu"], "pres": ["برجع|bargaʕ","بترجع|bitirgaʕ","بترجعي|bitirgaʕi","بيرجع|biyirgaʕ","بترجع|bitirgaʕ","بنرجع|binirgaʕ","بترجعوا|bitirgaʕu","بيرجعوا|biyirgaʕu"], "imp": ["ارجع|irgaʕ","ارجعي|irgaʕi","ارجعوا|irgaʕu"] },
-  "di7ik": { "en": "to laugh", "past": ["ضحكت|ḍiḥikt","ضحكت|ḍiḥikt","ضحكتي|ḍiḥikti","ضحك|ḍiḥik","ضحكت|ḍiḥkit","ضحكنا|ḍiḥikna","ضحكتوا|ḍiḥiktu","ضحكوا|ḍiḥku"], "pres": ["بضحك|baḍḥak","بتضحك|bitiḍḥak","بتضحكي|bitiḍḥaki","بيضحك|biyiḍḥak","بتضحك|bitiḍḥak","بنضحك|biniḍḥak","بتضحكوا|bitiḍḥaku","بيضحكوا|biyiḍḥaku"], "imp": ["اضحك|iḍḥak","اضحكي|iḍḥaki","اضحكوا|iḍḥaku"] },
-  "istiwa": { "en": "to get cooked; to ripen", "past": ["استويت|istawēt","استويت|istawēt","استويتي|istawēti","استوى|istiwa","استوت|istiwit","استوينا|istawēna","استويتوا|istawētu","استووا|istiwu"], "pres": ["بستوي|bastiwi","بتستوي|bitistiwi","بتستوي|bitistiwi","بيستوي|biyistiwi","بتستوي|bitistiwi","بنستوي|binistiwi","بتستووا|bitistiwu","بيستووا|biyistiwu"] },
-  "wi2if": { "en": "to stand; to stop", "past": ["وقفت|wiʔift","وقفت|wiʔift","وقفتي|wiʔifti","وقف|wiʔif","وقفت|wiʔfit","وقفنا|wiʔifna","وقفتوا|wiʔiftu","وقفوا|wiʔfu"], "pres": ["بقف|baʔaf","بتقف|bitʔaf","بتقفي|bitʔafi","بيقف|biyʔaf","بتقف|bitʔaf","بنقف|binʔaf","بتقفوا|bitʔafu","بيقفوا|biyʔafu"], "imp": ["اقف|uʔaf","اقفي|uʔafi","اقفوا|uʔafu"] },
-  "akal": { "en": "to eat", "past": ["أكلت|akalt","أكلت|akalt","أكلتي|akalti","أكل|akal","أكلت|akalit","أكلنا|akalna","أكلتوا|akaltu","أكلوا|akalu"], "pres": ["باكل|bākul","بتاكل|bitākul","بتاكلي|bitakli","بياكل|biyākul","بتاكل|bitākul","بناكل|binākul","بتاكلوا|bitaklu","بياكلوا|biyaklu"], "imp": ["كُل|kul","كُلي|kuli","كُلوا|kulu"] },
-  "shabba3": { "en": "to fill (someone) up", "past": ["شبّعت|šabbaʕt","شبّعت|šabbaʕt","شبّعتي|šabbaʕti","شبّع|šabbaʕ","شبّعت|šabbaʕit","شبّعنا|šabbaʕna","شبّعتوا|šabbaʕtu","شبّعوا|šabbaʕu"], "pres": ["بشبّع|bašabbaʕ","بتشبّع|bitšabbaʕ","بتشبّعي|bitšabbaʕi","بيشبّع|biyšabbaʕ","بتشبّع|bitšabbaʕ","بنشبّع|binšabbaʕ","بتشبّعوا|bitšabbaʕu","بيشبّعوا|biyšabbaʕu"], "imp": ["شبّع|šabbaʕ","شبّعي|šabbaʕi","شبّعوا|šabbaʕu"] },
-  "sa2al": { "en": "to ask", "past": ["سألت|saʔalt","سألت|saʔalt","سألتي|saʔalti","سأل|saʔal","سألت|saʔalit","سألنا|saʔalna","سألتوا|saʔaltu","سألوا|saʔalu"], "pres": ["بسأل|basʔal","بتسأل|bitisʔal","بتسألي|bitisʔali","بيسأل|biyisʔal","بتسأل|bitisʔal","بنسأل|binisʔal","بتسألوا|bitisʔalu","بيسألوا|biyisʔalu"], "imp": ["اسأل|isʔal","اسألي|isʔali","اسألوا|isʔalu"] },
-  "7att": { "en": "to put", "past": ["حطّيت|ḥaṭṭēt","حطّيت|ḥaṭṭēt","حطّيتي|ḥaṭṭēti","حطّ|ḥaṭṭ","حطّت|ḥaṭṭit","حطّينا|ḥaṭṭēna","حطّيتوا|ḥaṭṭētu","حطّوا|ḥaṭṭu"], "pres": ["بحطّ|baḥuṭṭ","بتحطّ|bitḥuṭṭ","بتحطّي|bitḥuṭṭi","بيحطّ|biyḥuṭṭ","بتحطّ|bitḥuṭṭ","بنحطّ|binḥuṭṭ","بتحطّوا|bitḥuṭṭu","بيحطّوا|biyḥuṭṭu"], "imp": ["حطّ|ḥuṭṭ","حطّي|ḥuṭṭi","حطّوا|ḥuṭṭu"] },
-  "zawwid": { "en": "to add (more), to increase", "past": ["زوّدت|zawwidt","زوّدت|zawwidt","زوّدتي|zawwidti","زوّد|zawwid","زوّدت|zawwidit","زوّدنا|zawwidna","زوّدتوا|zawwidtu","زوّدوا|zawwidu"], "pres": ["بزوّد|bazawwid","بتزوّد|bitzawwid","بتزوّدي|bitzawwidi","بيزوّد|biyzawwid","بتزوّد|bitzawwid","بنزوّد|binzawwid","بتزوّدوا|bitzawwidu","بيزوّدوا|biyzawwidu"], "imp": ["زوّد|zawwid","زوّدي|zawwidi","زوّدوا|zawwidu"] },
-  "7abb": { "en": "to love, to like", "past": ["حبّيت|ḥabbēt","حبّيت|ḥabbēt","حبّيتي|ḥabbēti","حبّ|ḥabb","حبّت|ḥabbit","حبّينا|ḥabbēna","حبّيتوا|ḥabbētu","حبّوا|ḥabbu"], "pres": ["بحبّ|baḥibb","بتحبّ|bitḥibb","بتحبّي|bitḥibbi","بيحبّ|biyḥibb","بتحبّ|bitḥibb","بنحبّ|binḥibb","بتحبّوا|bitḥibbu","بيحبّوا|biyḥibbu"], "imp": ["حبّ|ḥibb","حبّي|ḥibbi","حبّوا|ḥibbu"] },
-  "itwalad": { "en": "to be born", "past": ["اتولدت|itwaladt","اتولدت|itwaladt","اتولدتي|itwaladti","اتولد|itwalad","اتولدت|itwaladit","اتولدنا|itwaladna","اتولدتوا|itwaladtu","اتولدوا|itwaladu"], "pres": ["باتولد|batwilid","بتتولد|bititwilid","بتتولدي|bititwildi","بيتولد|biyitwilid","بتتولد|bititwilid","بنتولد|binitwilid","بتتولدوا|bititwildu","بيتولدوا|biyitwildu"] },
-  "geh": { "en": "to come", "note": "irregular; the command form is a different word (taʕāla)", "past": ["جيت|gēt","جيت|gēt","جيتي|gēti","جه|gih","جت|gat","جينا|gēna","جيتوا|gētu","جم|gum"], "pres": ["باجي|bāgi","بتيجي|bitīgi","بتيجي|bitīgi","بييجي|biyīgi","بتيجي|bitīgi","بنيجي|binīgi","بتيجوا|bitīgu","بييجوا|biyīgu"], "imp": ["تعالى|taʕāla","تعالي|taʕāli","تعالوا|taʕālu"] },
-  "xalla": { "en": "to let; to make (someone/something)", "past": ["خلّيت|xallēt","خلّيت|xallēt","خلّيتي|xallēti","خلّى|xalla","خلّت|xallit","خلّينا|xallēna","خلّيتوا|xallētu","خلّوا|xallu"], "pres": ["بخلّي|baxalli","بتخلّي|bitxalli","بتخلّي|bitxalli","بيخلّي|biyxalli","بتخلّي|bitxalli","بنخلّي|binxalli","بتخلّوا|bitxallu","بيخلّوا|biyxallu"], "imp": ["خلّي|xalli","خلّي|xalli","خلّوا|xallu"] },
-  "nisi": { "en": "to forget", "past": ["نسيت|nisīt","نسيت|nisīt","نسيتي|nisīti","نسي|nisi","نسيت|nisyit","نسينا|nisīna","نسيتوا|nisītu","نسيوا|nisyu"], "pres": ["بنسى|bansa","بتنسى|bitinsa","بتنسي|bitinsi","بينسى|biyinsa","بتنسى|bitinsa","بننسى|bininsa","بتنسوا|bitinsu","بينسوا|biyinsu"], "imp": ["انسى|insa","انسي|insi","انسوا|insu"] },
-  "rikib": { "en": "to ride, to get on (a vehicle)", "past": ["ركبت|rikibt","ركبت|rikibt","ركبتي|rikibti","ركب|rikib","ركبت|rikbit","ركبنا|rikibna","ركبتوا|rikibtu","ركبوا|rikbu"], "pres": ["بركب|barkab","بتركب|bitirkab","بتركبي|bitirkabi","بيركب|biyirkab","بتركب|bitirkab","بنركب|binirkab","بتركبوا|bitirkabu","بيركبوا|biyirkabu"], "imp": ["اركب|irkab","اركبي|irkabi","اركبوا|irkabu"] },
-  "idda": { "en": "to give", "past": ["ادّيت|iddēt","ادّيت|iddēt","ادّيتي|iddēti","ادّى|idda","ادّت|iddit","ادّينا|iddēna","ادّيتوا|iddētu","ادّوا|iddu"], "pres": ["بدّي|baddi","بتدّي|bitiddi","بتدّي|bitiddi","بيدّي|biyiddi","بتدّي|bitiddi","بندّي|biniddi","بتدّوا|bitiddu","بيدّوا|biyiddu"], "imp": ["ادّي|iddi","ادّي|iddi","ادّوا|iddu"] },
-  "wisil": { "en": "to arrive, to reach", "past": ["وصلت|wiṣilt","وصلت|wiṣilt","وصلتي|wiṣilti","وصل|wiṣil","وصلت|wiṣlit","وصلنا|wiṣilna","وصلتوا|wiṣiltu","وصلوا|wiṣlu"], "pres": ["بوصل|bawṣal","بتوصل|bitiwṣal","بتوصلي|bitiwṣali","بيوصل|biyiwṣal","بتوصل|bitiwṣal","بنوصل|biniwṣal","بتوصلوا|bitiwṣalu","بيوصلوا|biyiwṣalu"], "imp": ["اوصل|iwṣal","اوصلي|iwṣali","اوصلوا|iwṣalu"] },
-  "nizil": { "en": "to go down; to get off", "past": ["نزلت|nizilt","نزلت|nizilt","نزلتي|nizilti","نزل|nizil","نزلت|nizlit","نزلنا|nizilna","نزلتوا|niziltu","نزلوا|nizlu"], "pres": ["بنزل|banzil","بتنزل|bitinzil","بتنزلي|bitinzili","بينزل|biyinzil","بتنزل|bitinzil","بننزل|bininzil","بتنزلوا|bitinzilu","بينزلوا|biyinzilu"], "imp": ["انزل|inzil","انزلي|inzili","انزلوا|inzilu"] },
-  "3amal": { "en": "to do, to make", "note": "the past is also said ʕimil", "past": ["عملت|ʕamalt","عملت|ʕamalt","عملتي|ʕamalti","عمل|ʕamal","عملت|ʕamalit","عملنا|ʕamalna","عملتوا|ʕamaltu","عملوا|ʕamalu"], "pres": ["بعمل|baʕmil","بتعمل|bitiʕmil","بتعملي|bitiʕmili","بيعمل|biyiʕmil","بتعمل|bitiʕmil","بنعمل|biniʕmil","بتعملوا|bitiʕmilu","بيعملوا|biyiʕmilu"], "imp": ["اعمل|iʕmil","اعملي|iʕmili","اعملوا|iʕmilu"] },
-  "dawwar": { "en": "to look for", "note": "dawwar ʕala = look for", "past": ["دوّرت|dawwart","دوّرت|dawwart","دوّرتي|dawwarti","دوّر|dawwar","دوّرت|dawwarit","دوّرنا|dawwarna","دوّرتوا|dawwartu","دوّروا|dawwaru"], "pres": ["بدوّر|badawwar","بتدوّر|bitdawwar","بتدوّري|bitdawwari","بيدوّر|biydawwar","بتدوّر|bitdawwar","بندوّر|bindawwar","بتدوّروا|bitdawwaru","بيدوّروا|biydawwaru"], "imp": ["دوّر|dawwar","دوّري|dawwari","دوّروا|dawwaru"] },
-  "li2i": { "en": "to find", "note": "the past is also often said laʔēt, laʔu …", "past": ["لقيت|liʔīt","لقيت|liʔīt","لقيتي|liʔīti","لقي|liʔi","لقيت|liʔyit","لقينا|liʔīna","لقيتوا|liʔītu","لقيوا|liʔyu"], "pres": ["بلاقي|balāʔi","بتلاقي|bitlāʔi","بتلاقي|bitlāʔi","بيلاقي|biylāʔi","بتلاقي|bitlāʔi","بنلاقي|binlāʔi","بتلاقوا|bitlāʔu","بيلاقوا|biylāʔu"] },
-  "xabat": { "en": "to knock; to hit", "past": ["خبطت|xabaṭt","خبطت|xabaṭt","خبطتي|xabaṭti","خبط|xabaṭ","خبطت|xabaṭit","خبطنا|xabaṭna","خبطتوا|xabaṭtu","خبطوا|xabaṭu"], "pres": ["بخبط|baxbaṭ","بتخبط|bitixbaṭ","بتخبطي|bitixbaṭi","بيخبط|biyixbaṭ","بتخبط|bitixbaṭ","بنخبط|binixbaṭ","بتخبطوا|bitixbaṭu","بيخبطوا|biyixbaṭu"], "imp": ["اخبط|ixbaṭ","اخبطي|ixbaṭi","اخبطوا|ixbaṭu"] },
-  "fata7": { "en": "to open", "past": ["فتحت|fataḥt","فتحت|fataḥt","فتحتي|fataḥti","فتح|fataḥ","فتحت|fataḥit","فتحنا|fataḥna","فتحتوا|fataḥtu","فتحوا|fataḥu"], "pres": ["بفتح|baftaḥ","بتفتح|bitiftaḥ","بتفتحي|bitiftaḥi","بيفتح|biyiftaḥ","بتفتح|bitiftaḥ","بنفتح|biniftaḥ","بتفتحوا|bitiftaḥu","بيفتحوا|biyiftaḥu"], "imp": ["افتح|iftaḥ","افتحي|iftaḥi","افتحوا|iftaḥu"] },
-  "daa3": { "en": "to get lost", "past": ["ضعت|ḍiʕt","ضعت|ḍiʕt","ضعتي|ḍiʕti","ضاع|ḍāʕ","ضاعت|ḍāʕit","ضعنا|ḍiʕna","ضعتوا|ḍiʕtu","ضاعوا|ḍāʕu"], "pres": ["بضيع|baḍīʕ","بتضيع|bitḍīʕ","بتضيعي|bitḍīʕi","بيضيع|biyḍīʕ","بتضيع|bitḍīʕ","بنضيع|binḍīʕ","بتضيعوا|bitḍīʕu","بيضيعوا|biyḍīʕu"] },
-  "shaawir": { "en": "to point", "note": "šāwir ʕala = point at", "past": ["شاورت|šāwirt","شاورت|šāwirt","شاورتي|šāwirti","شاور|šāwir","شاورت|šāwrit","شاورنا|šāwirna","شاورتوا|šāwirtu","شاوروا|šāwru"], "pres": ["بشاور|bašāwir","بتشاور|bitšāwir","بتشاوري|bitšawri","بيشاور|biyšāwir","بتشاور|bitšāwir","بنشاور|binšāwir","بتشاوروا|bitšawru","بيشاوروا|biyšawru"], "imp": ["شاور|šāwir","شاوري|šawri","شاوروا|šawru"] },
-  "kaan": { "en": "to be (was)", "note": "mostly used for the past: kān = was", "past": ["كنت|kunt","كنت|kunt","كنتي|kunti","كان|kān","كانت|kānit","كنّا|kunna","كنتوا|kuntu","كانوا|kānu"], "pres": ["بكون|bakūn","بتكون|bitkūn","بتكوني|bitkūni","بيكون|biykūn","بتكون|bitkūn","بنكون|binkūn","بتكونوا|bitkūnu","بيكونوا|biykūnu"], "imp": ["كون|kūn","كوني|kūni","كونوا|kūnu"] },
-  "itbana": { "en": "to be built", "note": "passive of bana (to build)", "past": ["اتبنيت|itbanēt","اتبنيت|itbanēt","اتبنيتي|itbanēti","اتبنى|itbana","اتبنت|itbanit","اتبنينا|itbanēna","اتبنيتوا|itbanētu","اتبنوا|itbanu"], "pres": ["باتبني|batbini","بتتبني|bititbini","بتتبني|bititbini","بيتبني|biyitbini","بتتبني|bititbini","بنتبني|binitbini","بتتبنوا|bititbinu","بيتبنوا|biyitbinu"] },
-  "bana": { "en": "to build", "past": ["بنيت|banēt","بنيت|banēt","بنيتي|banēti","بنى|bana","بنت|banit","بنينا|banēna","بنيتوا|banētu","بنوا|banu"], "pres": ["ببني|babni","بتبني|bitibni","بتبني|bitibni","بيبني|biyibni","بتبني|bitibni","بنبني|binibni","بتبنوا|bitibnu","بيبنوا|biyibnu"], "imp": ["ابني|ibni","ابني|ibni","ابنوا|ibnu"] },
-  "iftakar": { "en": "to think (that); to remember", "past": ["افتكرت|iftakart","افتكرت|iftakart","افتكرتي|iftakarti","افتكر|iftakar","افتكرت|iftakarit","افتكرنا|iftakarna","افتكرتوا|iftakartu","افتكروا|iftakaru"], "pres": ["بفتكر|baftikir","بتفتكر|bitiftikir","بتفتكري|bitiftikri","بيفتكر|biyiftikir","بتفتكر|bitiftikir","بنفتكر|biniftikir","بتفتكروا|bitiftikru","بيفتكروا|biyiftikru"], "imp": ["افتكر|iftikir","افتكري|iftikri","افتكروا|iftikru"] },
-  "3aash": { "en": "to live", "past": ["عشت|ʕišt","عشت|ʕišt","عشتي|ʕišti","عاش|ʕāš","عاشت|ʕāšit","عشنا|ʕišna","عشتوا|ʕištu","عاشوا|ʕāšu"], "pres": ["بعيش|baʕīš","بتعيش|bitʕīš","بتعيشي|bitʕīši","بيعيش|biyʕīš","بتعيش|bitʕīš","بنعيش|binʕīš","بتعيشوا|bitʕīšu","بيعيشوا|biyʕīšu"], "imp": ["عيش|ʕīš","عيشي|ʕīši","عيشوا|ʕīšu"] },
-  "axad": { "en": "to take; to get", "past": ["أخدت|axadt","أخدت|axadt","أخدتي|axadti","أخد|axad","أخدت|axadit","أخدنا|axadna","أخدتوا|axadtu","أخدوا|axadu"], "pres": ["باخد|bāxud","بتاخد|bitāxud","بتاخدي|bitaxdi","بياخد|biyāxud","بتاخد|bitāxud","بناخد|bināxud","بتاخدوا|bitaxdu","بياخدوا|biyaxdu"], "imp": ["خد|xud","خدي|xudi","خدوا|xudu"] },
-  "sa7ab": { "en": "to pull, to drag", "past": ["سحبت|saḥabt","سحبت|saḥabt","سحبتي|saḥabti","سحب|saḥab","سحبت|saḥabit","سحبنا|saḥabna","سحبتوا|saḥabtu","سحبوا|saḥabu"], "pres": ["بسحب|basḥab","بتسحب|bitisḥab","بتسحبي|bitisḥabi","بيسحب|biyisḥab","بتسحب|bitisḥab","بنسحب|binisḥab","بتسحبوا|bitisḥabu","بيسحبوا|biyisḥabu"], "imp": ["اسحب|isḥab","اسحبي|isḥabi","اسحبوا|isḥabu"] },
-  "it2assis": { "en": "to be founded", "note": "mostly used as “it was founded”", "past": ["اتأسّست|itʔassist","اتأسّست|itʔassist","اتأسّستي|itʔassisti","اتأسّس|itʔassis","اتأسّست|itʔassisit","اتأسّسنا|itʔassisna","اتأسّستوا|itʔassistu","اتأسّسوا|itʔassisu"], "pres": ["باتأسّس|batʔassis","بتتأسّس|bititʔassis","بتتأسّسي|bititʔassisi","بيتأسّس|biyitʔassis","بتتأسّس|bititʔassis","بنتأسّس|binitʔassis","بتتأسّسوا|bititʔassisu","بيتأسّسوا|biyitʔassisu"] },
-  "shamm": { "en": "to smell", "past": ["شمّيت|šammēt","شمّيت|šammēt","شمّيتي|šammēti","شمّ|šamm","شمّت|šammit","شمّينا|šammēna","شمّيتوا|šammētu","شمّوا|šammu"], "pres": ["بشمّ|bašimm","بتشمّ|bitšimm","بتشمّي|bitšimmi","بيشمّ|biyšimm","بتشمّ|bitšimm","بنشمّ|binšimm","بتشمّوا|bitšimmu","بيشمّوا|biyšimmu"], "imp": ["شمّ|šimm","شمّي|šimmi","شمّوا|šimmu"] },
-  "faat": { "en": "to pass; to miss", "past": ["فتّ|futt","فتّ|futt","فتّي|futti","فات|fāt","فاتت|fātit","فتنا|futna","فتّوا|futtu","فاتوا|fātu"], "pres": ["بفوت|bafūt","بتفوت|bitfūt","بتفوتي|bitfūti","بيفوت|biyfūt","بتفوت|bitfūt","بنفوت|binfūt","بتفوتوا|bitfūtu","بيفوتوا|biyfūtu"], "imp": ["فوت|fūt","فوتي|fūti","فوتوا|fūtu"] },
-  "xallas": { "en": "to finish", "past": ["خلّصت|xallaṣt","خلّصت|xallaṣt","خلّصتي|xallaṣti","خلّص|xallaṣ","خلّصت|xallaṣit","خلّصنا|xallaṣna","خلّصتوا|xallaṣtu","خلّصوا|xallaṣu"], "pres": ["بخلّص|baxallaṣ","بتخلّص|bitxallaṣ","بتخلّصي|bitxallaṣi","بيخلّص|biyxallaṣ","بتخلّص|bitxallaṣ","بنخلّص|binxallaṣ","بتخلّصوا|bitxallaṣu","بيخلّصوا|biyxallaṣu"], "imp": ["خلّص|xallaṣ","خلّصي|xallaṣi","خلّصوا|xallaṣu"] },
-  "itfarrag": { "en": "to watch", "note": "itfarrag ʕala = watch (something)", "past": ["اتفرّجت|itfarragt","اتفرّجت|itfarragt","اتفرّجتي|itfarragti","اتفرّج|itfarrag","اتفرّجت|itfarragit","اتفرّجنا|itfarragna","اتفرّجتوا|itfarragtu","اتفرّجوا|itfarragu"], "pres": ["باتفرّج|batfarrag","بتتفرّج|bititfarrag","بتتفرّجي|bititfarragi","بيتفرّج|biyitfarrag","بتتفرّج|bititfarrag","بنتفرّج|binitfarrag","بتتفرّجوا|bititfarragu","بيتفرّجوا|biyitfarragu"], "imp": ["اتفرّج|itfarrag","اتفرّجي|itfarragi","اتفرّجوا|itfarragu"] },
-  "samma": { "en": "to name, to call", "past": ["سمّيت|sammēt","سمّيت|sammēt","سمّيتي|sammēti","سمّى|samma","سمّت|sammit","سمّينا|sammēna","سمّيتوا|sammētu","سمّوا|sammu"], "pres": ["بسمّي|basammi","بتسمّي|bitsammi","بتسمّي|bitsammi","بيسمّي|biysammi","بتسمّي|bitsammi","بنسمّي|binsammi","بتسمّوا|bitsammu","بيسمّوا|biysammu"], "imp": ["سمّي|sammi","سمّي|sammi","سمّوا|sammu"] },
-  "fidi": { "en": "to become empty; to be free", "past": ["فضيت|fiḍīt","فضيت|fiḍīt","فضيتي|fiḍīti","فضي|fiḍi","فضيت|fiḍyit","فضينا|fiḍīna","فضيتوا|fiḍītu","فضيوا|fiḍyu"], "pres": ["بفضى|bafḍa","بتفضى|bitifḍa","بتفضي|bitifḍi","بيفضى|biyifḍa","بتفضى|bitifḍa","بنفضى|binifḍa","بتفضوا|bitifḍu","بيفضوا|biyifḍu"] },
-  "itxaani2": { "en": "to argue, to fight (with words)", "past": ["اتخانقت|itxaniʔt","اتخانقت|itxaniʔt","اتخانقتي|itxaniʔti","اتخانق|itxāniʔ","اتخانقت|itxanʔit","اتخانقنا|itxaniʔna","اتخانقتوا|itxaniʔtu","اتخانقوا|itxanʔu"], "pres": ["باتخانق|batxāniʔ","بتتخانق|bititxāniʔ","بتتخانقي|bititxanʔi","بيتخانق|biyitxāniʔ","بتتخانق|bititxāniʔ","بنتخانق|binitxāniʔ","بتتخانقوا|bititxanʔu","بيتخانقوا|biyitxanʔu"], "imp": ["اتخانق|itxāniʔ","اتخانقي|itxanʔi","اتخانقوا|itxanʔu"] },
-  "gaab": { "en": "to bring; to get", "note": "the command form is a different word (hāt)", "past": ["جبت|gibt","جبت|gibt","جبتي|gibti","جاب|gāb","جابت|gābit","جبنا|gibna","جبتوا|gibtu","جابوا|gābu"], "pres": ["بجيب|bagīb","بتجيب|bitgīb","بتجيبي|bitgībi","بيجيب|biygīb","بتجيب|bitgīb","بنجيب|bingīb","بتجيبوا|bitgību","بيجيبوا|biygību"], "imp": ["هات|hāt","هاتي|hāti","هاتوا|hātu"] },
-  "natt": { "en": "to jump", "past": ["نطّيت|naṭṭēt","نطّيت|naṭṭēt","نطّيتي|naṭṭēti","نطّ|naṭṭ","نطّت|naṭṭit","نطّينا|naṭṭēna","نطّيتوا|naṭṭētu","نطّوا|naṭṭu"], "pres": ["بنطّ|banuṭṭ","بتنطّ|bitnuṭṭ","بتنطّي|bitnuṭṭi","بينطّ|biynuṭṭ","بتنطّ|bitnuṭṭ","بننطّ|binnuṭṭ","بتنطّوا|bitnuṭṭu","بينطّوا|biynuṭṭu"], "imp": ["نطّ|nuṭṭ","نطّي|nuṭṭi","نطّوا|nuṭṭu"] },
-  "sikit": { "en": "to go quiet, to stay silent", "past": ["سكتّ|sikitt","سكتّ|sikitt","سكتّي|sikitti","سكت|sikit","سكتت|siktit","سكتنا|sikitna","سكتّوا|sikittu","سكتوا|siktu"], "pres": ["بسكت|baskut","بتسكت|bitiskut","بتسكتي|bitiskuti","بيسكت|biyiskut","بتسكت|bitiskut","بنسكت|biniskut","بتسكتوا|bitiskutu","بيسكتوا|biyiskutu"], "imp": ["اسكت|uskut","اسكتي|uskuti","اسكتوا|uskutu"] }
+ "raah": {
+  "en": "to go",
+  "past": [
+   "رحت|ruḥt",
+   "رحت|ruḥt",
+   "رحتي|ruḥti",
+   "راح|rāḥ",
+   "راحت|rāḥit",
+   "رحنا|ruḥna",
+   "رحتوا|ruḥtu",
+   "راحوا|rāḥu"
+  ],
+  "pres": [
+   "بروح|barūḥ",
+   "بتروح|bitrūḥ",
+   "بتروحي|bitrūḥi",
+   "بيروح|biyrūḥ",
+   "بتروح|bitrūḥ",
+   "بنروح|binrūḥ",
+   "بتروحوا|bitrūḥu",
+   "بيروحوا|biyrūḥu"
+  ],
+  "imp": [
+   "روح|rūḥ",
+   "روحي|rūḥi",
+   "روحوا|rūḥu"
+  ]
+ },
+ "talab": {
+  "en": "to order, to ask for",
+  "past": [
+   "طلبت|ṭalabt",
+   "طلبت|ṭalabt",
+   "طلبتي|ṭalabti",
+   "طلب|ṭalab",
+   "طلبت|ṭalabit",
+   "طلبنا|ṭalabna",
+   "طلبتوا|ṭalabtu",
+   "طلبوا|ṭalabu"
+  ],
+  "pres": [
+   "بطلب|baṭlub",
+   "بتطلب|bituṭlub",
+   "بتطلبي|bituṭlubi",
+   "بيطلب|biyuṭlub",
+   "بتطلب|bituṭlub",
+   "بنطلب|binuṭlub",
+   "بتطلبوا|bituṭlubu",
+   "بيطلبوا|biyuṭlubu"
+  ],
+  "imp": [
+   "اطلب|uṭlub",
+   "اطلبي|uṭlubi",
+   "اطلبوا|uṭlubu"
+  ]
+ },
+ "2a3ad": {
+  "en": "to sit; to stay",
+  "past": [
+   "قعدت|ʔaʕadt",
+   "قعدت|ʔaʕadt",
+   "قعدتي|ʔaʕadti",
+   "قعد|ʔaʕad",
+   "قعدت|ʔaʕadit",
+   "قعدنا|ʔaʕadna",
+   "قعدتوا|ʔaʕadtu",
+   "قعدوا|ʔaʕadu"
+  ],
+  "pres": [
+   "بقعد|baʔʕud",
+   "بتقعد|bituʔʕud",
+   "بتقعدي|bituʔʕudi",
+   "بيقعد|biyuʔʕud",
+   "بتقعد|bituʔʕud",
+   "بنقعد|binuʔʕud",
+   "بتقعدوا|bituʔʕudu",
+   "بيقعدوا|biyuʔʕudu"
+  ],
+  "imp": [
+   "اقعد|uʔʕud",
+   "اقعدي|uʔʕudi",
+   "اقعدوا|uʔʕudu"
+  ]
+ },
+ "2arrar": {
+  "en": "to decide",
+  "past": [
+   "قرّرت|ʔarrart",
+   "قرّرت|ʔarrart",
+   "قرّرتي|ʔarrarti",
+   "قرّر|ʔarrar",
+   "قرّرت|ʔarrarit",
+   "قرّرنا|ʔarrarna",
+   "قرّرتوا|ʔarrartu",
+   "قرّروا|ʔarraru"
+  ],
+  "pres": [
+   "بقرّر|baʔarrar",
+   "بتقرّر|bitʔarrar",
+   "بتقرّري|bitʔarrari",
+   "بيقرّر|biyʔarrar",
+   "بتقرّر|bitʔarrar",
+   "بنقرّر|binʔarrar",
+   "بتقرّروا|bitʔarraru",
+   "بيقرّروا|biyʔarraru"
+  ],
+  "imp": [
+   "قرّر|ʔarrar",
+   "قرّري|ʔarrari",
+   "قرّروا|ʔarraru"
+  ]
+ },
+ "itmashsha": {
+  "en": "to take a walk",
+  "past": [
+   "اتمشّيت|itmaššēt",
+   "اتمشّيت|itmaššēt",
+   "اتمشّيتي|itmaššēti",
+   "اتمشّى|itmašša",
+   "اتمشّت|itmaššit",
+   "اتمشّينا|itmaššēna",
+   "اتمشّيتوا|itmaššētu",
+   "اتمشّوا|itmaššu"
+  ],
+  "pres": [
+   "باتمشّى|batmašša",
+   "بتتمشّى|bititmašša",
+   "بتتمشّي|bititmašši",
+   "بيتمشّى|biyitmašša",
+   "بتتمشّى|bititmašša",
+   "بنتمشّى|binitmašša",
+   "بتتمشّوا|bititmaššu",
+   "بيتمشّوا|biyitmaššu"
+  ],
+  "imp": [
+   "اتمشّى|itmašša",
+   "اتمشّي|itmašši",
+   "اتمشّوا|itmaššu"
+  ]
+ },
+ "2aal": {
+  "en": "to say",
+  "past": [
+   "قلت|ʔult",
+   "قلت|ʔult",
+   "قلتي|ʔulti",
+   "قال|ʔāl",
+   "قالت|ʔālit",
+   "قلنا|ʔulna",
+   "قلتوا|ʔultu",
+   "قالوا|ʔālu"
+  ],
+  "pres": [
+   "بقول|baʔūl",
+   "بتقول|bitʔūl",
+   "بتقولي|bitʔūli",
+   "بيقول|biyʔūl",
+   "بتقول|bitʔūl",
+   "بنقول|binʔūl",
+   "بتقولوا|bitʔūlu",
+   "بيقولوا|biyʔūlu"
+  ],
+  "imp": [
+   "قول|ʔūl",
+   "قولي|ʔūli",
+   "قولوا|ʔūlu"
+  ]
+ },
+ "sixin": {
+  "en": "to get hot",
+  "past": [
+   "سخنت|sixint",
+   "سخنت|sixint",
+   "سخنتي|sixinti",
+   "سخن|sixin",
+   "سخنت|sixnit",
+   "سخنّا|sixinna",
+   "سخنتوا|sixintu",
+   "سخنوا|sixnu"
+  ],
+  "pres": [
+   "بسخن|basxan",
+   "بتسخن|bitisxan",
+   "بتسخني|bitisxani",
+   "بيسخن|biyisxan",
+   "بتسخن|bitisxan",
+   "بنسخن|binisxan",
+   "بتسخنوا|bitisxanu",
+   "بيسخنوا|biyisxanu"
+  ]
+ },
+ "mishi": {
+  "en": "to walk; to leave",
+  "past": [
+   "مشيت|mišīt",
+   "مشيت|mišīt",
+   "مشيتي|mišīti",
+   "مشي|miši",
+   "مشيت|mišyit",
+   "مشينا|mišīna",
+   "مشيتوا|mišītu",
+   "مشيوا|mišyu"
+  ],
+  "pres": [
+   "بمشي|bamši",
+   "بتمشي|bitimši",
+   "بتمشي|bitimši",
+   "بيمشي|biyimši",
+   "بتمشي|bitimši",
+   "بنمشي|binimši",
+   "بتمشوا|bitimšu",
+   "بيمشوا|biyimšu"
+  ],
+  "imp": [
+   "امشي|imši",
+   "امشي|imši",
+   "امشوا|imšu"
+  ]
+ },
+ "rigi3": {
+  "en": "to come back, to return",
+  "past": [
+   "رجعت|rigiʕt",
+   "رجعت|rigiʕt",
+   "رجعتي|rigiʕti",
+   "رجع|rigiʕ",
+   "رجعت|rigʕit",
+   "رجعنا|rigiʕna",
+   "رجعتوا|rigiʕtu",
+   "رجعوا|rigʕu"
+  ],
+  "pres": [
+   "برجع|bargaʕ",
+   "بترجع|bitirgaʕ",
+   "بترجعي|bitirgaʕi",
+   "بيرجع|biyirgaʕ",
+   "بترجع|bitirgaʕ",
+   "بنرجع|binirgaʕ",
+   "بترجعوا|bitirgaʕu",
+   "بيرجعوا|biyirgaʕu"
+  ],
+  "imp": [
+   "ارجع|irgaʕ",
+   "ارجعي|irgaʕi",
+   "ارجعوا|irgaʕu"
+  ]
+ },
+ "di7ik": {
+  "en": "to laugh",
+  "past": [
+   "ضحكت|ḍiḥikt",
+   "ضحكت|ḍiḥikt",
+   "ضحكتي|ḍiḥikti",
+   "ضحك|ḍiḥik",
+   "ضحكت|ḍiḥkit",
+   "ضحكنا|ḍiḥikna",
+   "ضحكتوا|ḍiḥiktu",
+   "ضحكوا|ḍiḥku"
+  ],
+  "pres": [
+   "بضحك|baḍḥak",
+   "بتضحك|bitiḍḥak",
+   "بتضحكي|bitiḍḥaki",
+   "بيضحك|biyiḍḥak",
+   "بتضحك|bitiḍḥak",
+   "بنضحك|biniḍḥak",
+   "بتضحكوا|bitiḍḥaku",
+   "بيضحكوا|biyiḍḥaku"
+  ],
+  "imp": [
+   "اضحك|iḍḥak",
+   "اضحكي|iḍḥaki",
+   "اضحكوا|iḍḥaku"
+  ]
+ },
+ "istiwa": {
+  "en": "to get cooked; to ripen",
+  "past": [
+   "استويت|istawēt",
+   "استويت|istawēt",
+   "استويتي|istawēti",
+   "استوى|istiwa",
+   "استوت|istiwit",
+   "استوينا|istawēna",
+   "استويتوا|istawētu",
+   "استووا|istiwu"
+  ],
+  "pres": [
+   "بستوي|bastiwi",
+   "بتستوي|bitistiwi",
+   "بتستوي|bitistiwi",
+   "بيستوي|biyistiwi",
+   "بتستوي|bitistiwi",
+   "بنستوي|binistiwi",
+   "بتستووا|bitistiwu",
+   "بيستووا|biyistiwu"
+  ]
+ },
+ "wi2if": {
+  "en": "to stand; to stop",
+  "past": [
+   "وقفت|wiʔift",
+   "وقفت|wiʔift",
+   "وقفتي|wiʔifti",
+   "وقف|wiʔif",
+   "وقفت|wiʔfit",
+   "وقفنا|wiʔifna",
+   "وقفتوا|wiʔiftu",
+   "وقفوا|wiʔfu"
+  ],
+  "pres": [
+   "بقف|baʔaf",
+   "بتقف|bitʔaf",
+   "بتقفي|bitʔafi",
+   "بيقف|biyʔaf",
+   "بتقف|bitʔaf",
+   "بنقف|binʔaf",
+   "بتقفوا|bitʔafu",
+   "بيقفوا|biyʔafu"
+  ],
+  "imp": [
+   "اقف|uʔaf",
+   "اقفي|uʔafi",
+   "اقفوا|uʔafu"
+  ]
+ },
+ "akal": {
+  "en": "to eat",
+  "past": [
+   "أكلت|akalt",
+   "أكلت|akalt",
+   "أكلتي|akalti",
+   "أكل|akal",
+   "أكلت|akalit",
+   "أكلنا|akalna",
+   "أكلتوا|akaltu",
+   "أكلوا|akalu"
+  ],
+  "pres": [
+   "باكل|bākul",
+   "بتاكل|bitākul",
+   "بتاكلي|bitakli",
+   "بياكل|biyākul",
+   "بتاكل|bitākul",
+   "بناكل|binākul",
+   "بتاكلوا|bitaklu",
+   "بياكلوا|biyaklu"
+  ],
+  "imp": [
+   "كُل|kul",
+   "كُلي|kuli",
+   "كُلوا|kulu"
+  ]
+ },
+ "shabba3": {
+  "en": "to fill (someone) up",
+  "past": [
+   "شبّعت|šabbaʕt",
+   "شبّعت|šabbaʕt",
+   "شبّعتي|šabbaʕti",
+   "شبّع|šabbaʕ",
+   "شبّعت|šabbaʕit",
+   "شبّعنا|šabbaʕna",
+   "شبّعتوا|šabbaʕtu",
+   "شبّعوا|šabbaʕu"
+  ],
+  "pres": [
+   "بشبّع|bašabbaʕ",
+   "بتشبّع|bitšabbaʕ",
+   "بتشبّعي|bitšabbaʕi",
+   "بيشبّع|biyšabbaʕ",
+   "بتشبّع|bitšabbaʕ",
+   "بنشبّع|binšabbaʕ",
+   "بتشبّعوا|bitšabbaʕu",
+   "بيشبّعوا|biyšabbaʕu"
+  ],
+  "imp": [
+   "شبّع|šabbaʕ",
+   "شبّعي|šabbaʕi",
+   "شبّعوا|šabbaʕu"
+  ]
+ },
+ "sa2al": {
+  "en": "to ask",
+  "past": [
+   "سألت|saʔalt",
+   "سألت|saʔalt",
+   "سألتي|saʔalti",
+   "سأل|saʔal",
+   "سألت|saʔalit",
+   "سألنا|saʔalna",
+   "سألتوا|saʔaltu",
+   "سألوا|saʔalu"
+  ],
+  "pres": [
+   "بسأل|basʔal",
+   "بتسأل|bitisʔal",
+   "بتسألي|bitisʔali",
+   "بيسأل|biyisʔal",
+   "بتسأل|bitisʔal",
+   "بنسأل|binisʔal",
+   "بتسألوا|bitisʔalu",
+   "بيسألوا|biyisʔalu"
+  ],
+  "imp": [
+   "اسأل|isʔal",
+   "اسألي|isʔali",
+   "اسألوا|isʔalu"
+  ]
+ },
+ "7att": {
+  "en": "to put",
+  "past": [
+   "حطّيت|ḥaṭṭēt",
+   "حطّيت|ḥaṭṭēt",
+   "حطّيتي|ḥaṭṭēti",
+   "حطّ|ḥaṭṭ",
+   "حطّت|ḥaṭṭit",
+   "حطّينا|ḥaṭṭēna",
+   "حطّيتوا|ḥaṭṭētu",
+   "حطّوا|ḥaṭṭu"
+  ],
+  "pres": [
+   "بحطّ|baḥuṭṭ",
+   "بتحطّ|bitḥuṭṭ",
+   "بتحطّي|bitḥuṭṭi",
+   "بيحطّ|biyḥuṭṭ",
+   "بتحطّ|bitḥuṭṭ",
+   "بنحطّ|binḥuṭṭ",
+   "بتحطّوا|bitḥuṭṭu",
+   "بيحطّوا|biyḥuṭṭu"
+  ],
+  "imp": [
+   "حطّ|ḥuṭṭ",
+   "حطّي|ḥuṭṭi",
+   "حطّوا|ḥuṭṭu"
+  ]
+ },
+ "zawwid": {
+  "en": "to add (more), to increase",
+  "past": [
+   "زوّدت|zawwidt",
+   "زوّدت|zawwidt",
+   "زوّدتي|zawwidti",
+   "زوّد|zawwid",
+   "زوّدت|zawwidit",
+   "زوّدنا|zawwidna",
+   "زوّدتوا|zawwidtu",
+   "زوّدوا|zawwidu"
+  ],
+  "pres": [
+   "بزوّد|bazawwid",
+   "بتزوّد|bitzawwid",
+   "بتزوّدي|bitzawwidi",
+   "بيزوّد|biyzawwid",
+   "بتزوّد|bitzawwid",
+   "بنزوّد|binzawwid",
+   "بتزوّدوا|bitzawwidu",
+   "بيزوّدوا|biyzawwidu"
+  ],
+  "imp": [
+   "زوّد|zawwid",
+   "زوّدي|zawwidi",
+   "زوّدوا|zawwidu"
+  ]
+ },
+ "7abb": {
+  "en": "to love, to like",
+  "past": [
+   "حبّيت|ḥabbēt",
+   "حبّيت|ḥabbēt",
+   "حبّيتي|ḥabbēti",
+   "حبّ|ḥabb",
+   "حبّت|ḥabbit",
+   "حبّينا|ḥabbēna",
+   "حبّيتوا|ḥabbētu",
+   "حبّوا|ḥabbu"
+  ],
+  "pres": [
+   "بحبّ|baḥibb",
+   "بتحبّ|bitḥibb",
+   "بتحبّي|bitḥibbi",
+   "بيحبّ|biyḥibb",
+   "بتحبّ|bitḥibb",
+   "بنحبّ|binḥibb",
+   "بتحبّوا|bitḥibbu",
+   "بيحبّوا|biyḥibbu"
+  ],
+  "imp": [
+   "حبّ|ḥibb",
+   "حبّي|ḥibbi",
+   "حبّوا|ḥibbu"
+  ]
+ },
+ "itwalad": {
+  "en": "to be born",
+  "past": [
+   "اتولدت|itwaladt",
+   "اتولدت|itwaladt",
+   "اتولدتي|itwaladti",
+   "اتولد|itwalad",
+   "اتولدت|itwaladit",
+   "اتولدنا|itwaladna",
+   "اتولدتوا|itwaladtu",
+   "اتولدوا|itwaladu"
+  ],
+  "pres": [
+   "باتولد|batwilid",
+   "بتتولد|bititwilid",
+   "بتتولدي|bititwildi",
+   "بيتولد|biyitwilid",
+   "بتتولد|bititwilid",
+   "بنتولد|binitwilid",
+   "بتتولدوا|bititwildu",
+   "بيتولدوا|biyitwildu"
+  ]
+ },
+ "geh": {
+  "en": "to come",
+  "note": "irregular; the command form is a different word (taʕāla)",
+  "past": [
+   "جيت|gēt",
+   "جيت|gēt",
+   "جيتي|gēti",
+   "جه|gih",
+   "جت|gat",
+   "جينا|gēna",
+   "جيتوا|gētu",
+   "جم|gum"
+  ],
+  "pres": [
+   "باجي|bāgi",
+   "بتيجي|bitīgi",
+   "بتيجي|bitīgi",
+   "بييجي|biyīgi",
+   "بتيجي|bitīgi",
+   "بنيجي|binīgi",
+   "بتيجوا|bitīgu",
+   "بييجوا|biyīgu"
+  ],
+  "imp": [
+   "تعالى|taʕāla",
+   "تعالي|taʕāli",
+   "تعالوا|taʕālu"
+  ]
+ },
+ "xalla": {
+  "en": "to let; to make (someone/something)",
+  "past": [
+   "خلّيت|xallēt",
+   "خلّيت|xallēt",
+   "خلّيتي|xallēti",
+   "خلّى|xalla",
+   "خلّت|xallit",
+   "خلّينا|xallēna",
+   "خلّيتوا|xallētu",
+   "خلّوا|xallu"
+  ],
+  "pres": [
+   "بخلّي|baxalli",
+   "بتخلّي|bitxalli",
+   "بتخلّي|bitxalli",
+   "بيخلّي|biyxalli",
+   "بتخلّي|bitxalli",
+   "بنخلّي|binxalli",
+   "بتخلّوا|bitxallu",
+   "بيخلّوا|biyxallu"
+  ],
+  "imp": [
+   "خلّي|xalli",
+   "خلّي|xalli",
+   "خلّوا|xallu"
+  ]
+ },
+ "nisi": {
+  "en": "to forget",
+  "past": [
+   "نسيت|nisīt",
+   "نسيت|nisīt",
+   "نسيتي|nisīti",
+   "نسي|nisi",
+   "نسيت|nisyit",
+   "نسينا|nisīna",
+   "نسيتوا|nisītu",
+   "نسيوا|nisyu"
+  ],
+  "pres": [
+   "بنسى|bansa",
+   "بتنسى|bitinsa",
+   "بتنسي|bitinsi",
+   "بينسى|biyinsa",
+   "بتنسى|bitinsa",
+   "بننسى|bininsa",
+   "بتنسوا|bitinsu",
+   "بينسوا|biyinsu"
+  ],
+  "imp": [
+   "انسى|insa",
+   "انسي|insi",
+   "انسوا|insu"
+  ]
+ },
+ "rikib": {
+  "en": "to ride, to get on (a vehicle)",
+  "past": [
+   "ركبت|rikibt",
+   "ركبت|rikibt",
+   "ركبتي|rikibti",
+   "ركب|rikib",
+   "ركبت|rikbit",
+   "ركبنا|rikibna",
+   "ركبتوا|rikibtu",
+   "ركبوا|rikbu"
+  ],
+  "pres": [
+   "بركب|barkab",
+   "بتركب|bitirkab",
+   "بتركبي|bitirkabi",
+   "بيركب|biyirkab",
+   "بتركب|bitirkab",
+   "بنركب|binirkab",
+   "بتركبوا|bitirkabu",
+   "بيركبوا|biyirkabu"
+  ],
+  "imp": [
+   "اركب|irkab",
+   "اركبي|irkabi",
+   "اركبوا|irkabu"
+  ]
+ },
+ "idda": {
+  "en": "to give",
+  "past": [
+   "ادّيت|iddēt",
+   "ادّيت|iddēt",
+   "ادّيتي|iddēti",
+   "ادّى|idda",
+   "ادّت|iddit",
+   "ادّينا|iddēna",
+   "ادّيتوا|iddētu",
+   "ادّوا|iddu"
+  ],
+  "pres": [
+   "بدّي|baddi",
+   "بتدّي|bitiddi",
+   "بتدّي|bitiddi",
+   "بيدّي|biyiddi",
+   "بتدّي|bitiddi",
+   "بندّي|biniddi",
+   "بتدّوا|bitiddu",
+   "بيدّوا|biyiddu"
+  ],
+  "imp": [
+   "ادّي|iddi",
+   "ادّي|iddi",
+   "ادّوا|iddu"
+  ]
+ },
+ "wisil": {
+  "en": "to arrive, to reach",
+  "past": [
+   "وصلت|wiṣilt",
+   "وصلت|wiṣilt",
+   "وصلتي|wiṣilti",
+   "وصل|wiṣil",
+   "وصلت|wiṣlit",
+   "وصلنا|wiṣilna",
+   "وصلتوا|wiṣiltu",
+   "وصلوا|wiṣlu"
+  ],
+  "pres": [
+   "بوصل|bawṣal",
+   "بتوصل|bitiwṣal",
+   "بتوصلي|bitiwṣali",
+   "بيوصل|biyiwṣal",
+   "بتوصل|bitiwṣal",
+   "بنوصل|biniwṣal",
+   "بتوصلوا|bitiwṣalu",
+   "بيوصلوا|biyiwṣalu"
+  ],
+  "imp": [
+   "اوصل|iwṣal",
+   "اوصلي|iwṣali",
+   "اوصلوا|iwṣalu"
+  ]
+ },
+ "nizil": {
+  "en": "to go down; to get off",
+  "past": [
+   "نزلت|nizilt",
+   "نزلت|nizilt",
+   "نزلتي|nizilti",
+   "نزل|nizil",
+   "نزلت|nizlit",
+   "نزلنا|nizilna",
+   "نزلتوا|niziltu",
+   "نزلوا|nizlu"
+  ],
+  "pres": [
+   "بنزل|banzil",
+   "بتنزل|bitinzil",
+   "بتنزلي|bitinzili",
+   "بينزل|biyinzil",
+   "بتنزل|bitinzil",
+   "بننزل|bininzil",
+   "بتنزلوا|bitinzilu",
+   "بينزلوا|biyinzilu"
+  ],
+  "imp": [
+   "انزل|inzil",
+   "انزلي|inzili",
+   "انزلوا|inzilu"
+  ]
+ },
+ "3amal": {
+  "en": "to do, to make",
+  "note": "the past is also said ʕimil",
+  "past": [
+   "عملت|ʕamalt",
+   "عملت|ʕamalt",
+   "عملتي|ʕamalti",
+   "عمل|ʕamal",
+   "عملت|ʕamalit",
+   "عملنا|ʕamalna",
+   "عملتوا|ʕamaltu",
+   "عملوا|ʕamalu"
+  ],
+  "pres": [
+   "بعمل|baʕmil",
+   "بتعمل|bitiʕmil",
+   "بتعملي|bitiʕmili",
+   "بيعمل|biyiʕmil",
+   "بتعمل|bitiʕmil",
+   "بنعمل|biniʕmil",
+   "بتعملوا|bitiʕmilu",
+   "بيعملوا|biyiʕmilu"
+  ],
+  "imp": [
+   "اعمل|iʕmil",
+   "اعملي|iʕmili",
+   "اعملوا|iʕmilu"
+  ]
+ },
+ "dawwar": {
+  "en": "to look for",
+  "note": "dawwar ʕala = look for",
+  "past": [
+   "دوّرت|dawwart",
+   "دوّرت|dawwart",
+   "دوّرتي|dawwarti",
+   "دوّر|dawwar",
+   "دوّرت|dawwarit",
+   "دوّرنا|dawwarna",
+   "دوّرتوا|dawwartu",
+   "دوّروا|dawwaru"
+  ],
+  "pres": [
+   "بدوّر|badawwar",
+   "بتدوّر|bitdawwar",
+   "بتدوّري|bitdawwari",
+   "بيدوّر|biydawwar",
+   "بتدوّر|bitdawwar",
+   "بندوّر|bindawwar",
+   "بتدوّروا|bitdawwaru",
+   "بيدوّروا|biydawwaru"
+  ],
+  "imp": [
+   "دوّر|dawwar",
+   "دوّري|dawwari",
+   "دوّروا|dawwaru"
+  ]
+ },
+ "li2i": {
+  "en": "to find",
+  "note": "the past is also often said laʔēt, laʔu …",
+  "past": [
+   "لقيت|liʔīt",
+   "لقيت|liʔīt",
+   "لقيتي|liʔīti",
+   "لقي|liʔi",
+   "لقيت|liʔyit",
+   "لقينا|liʔīna",
+   "لقيتوا|liʔītu",
+   "لقيوا|liʔyu"
+  ],
+  "pres": [
+   "بلاقي|balāʔi",
+   "بتلاقي|bitlāʔi",
+   "بتلاقي|bitlāʔi",
+   "بيلاقي|biylāʔi",
+   "بتلاقي|bitlāʔi",
+   "بنلاقي|binlāʔi",
+   "بتلاقوا|bitlāʔu",
+   "بيلاقوا|biylāʔu"
+  ]
+ },
+ "xabat": {
+  "en": "to knock; to hit",
+  "past": [
+   "خبطت|xabaṭt",
+   "خبطت|xabaṭt",
+   "خبطتي|xabaṭti",
+   "خبط|xabaṭ",
+   "خبطت|xabaṭit",
+   "خبطنا|xabaṭna",
+   "خبطتوا|xabaṭtu",
+   "خبطوا|xabaṭu"
+  ],
+  "pres": [
+   "بخبط|baxbaṭ",
+   "بتخبط|bitixbaṭ",
+   "بتخبطي|bitixbaṭi",
+   "بيخبط|biyixbaṭ",
+   "بتخبط|bitixbaṭ",
+   "بنخبط|binixbaṭ",
+   "بتخبطوا|bitixbaṭu",
+   "بيخبطوا|biyixbaṭu"
+  ],
+  "imp": [
+   "اخبط|ixbaṭ",
+   "اخبطي|ixbaṭi",
+   "اخبطوا|ixbaṭu"
+  ]
+ },
+ "fata7": {
+  "en": "to open",
+  "past": [
+   "فتحت|fataḥt",
+   "فتحت|fataḥt",
+   "فتحتي|fataḥti",
+   "فتح|fataḥ",
+   "فتحت|fataḥit",
+   "فتحنا|fataḥna",
+   "فتحتوا|fataḥtu",
+   "فتحوا|fataḥu"
+  ],
+  "pres": [
+   "بفتح|baftaḥ",
+   "بتفتح|bitiftaḥ",
+   "بتفتحي|bitiftaḥi",
+   "بيفتح|biyiftaḥ",
+   "بتفتح|bitiftaḥ",
+   "بنفتح|biniftaḥ",
+   "بتفتحوا|bitiftaḥu",
+   "بيفتحوا|biyiftaḥu"
+  ],
+  "imp": [
+   "افتح|iftaḥ",
+   "افتحي|iftaḥi",
+   "افتحوا|iftaḥu"
+  ]
+ },
+ "daa3": {
+  "en": "to get lost",
+  "past": [
+   "ضعت|ḍiʕt",
+   "ضعت|ḍiʕt",
+   "ضعتي|ḍiʕti",
+   "ضاع|ḍāʕ",
+   "ضاعت|ḍāʕit",
+   "ضعنا|ḍiʕna",
+   "ضعتوا|ḍiʕtu",
+   "ضاعوا|ḍāʕu"
+  ],
+  "pres": [
+   "بضيع|baḍīʕ",
+   "بتضيع|bitḍīʕ",
+   "بتضيعي|bitḍīʕi",
+   "بيضيع|biyḍīʕ",
+   "بتضيع|bitḍīʕ",
+   "بنضيع|binḍīʕ",
+   "بتضيعوا|bitḍīʕu",
+   "بيضيعوا|biyḍīʕu"
+  ]
+ },
+ "shaawir": {
+  "en": "to point",
+  "note": "šāwir ʕala = point at",
+  "past": [
+   "شاورت|šāwirt",
+   "شاورت|šāwirt",
+   "شاورتي|šāwirti",
+   "شاور|šāwir",
+   "شاورت|šāwrit",
+   "شاورنا|šāwirna",
+   "شاورتوا|šāwirtu",
+   "شاوروا|šāwru"
+  ],
+  "pres": [
+   "بشاور|bašāwir",
+   "بتشاور|bitšāwir",
+   "بتشاوري|bitšawri",
+   "بيشاور|biyšāwir",
+   "بتشاور|bitšāwir",
+   "بنشاور|binšāwir",
+   "بتشاوروا|bitšawru",
+   "بيشاوروا|biyšawru"
+  ],
+  "imp": [
+   "شاور|šāwir",
+   "شاوري|šawri",
+   "شاوروا|šawru"
+  ]
+ },
+ "kaan": {
+  "en": "to be (was)",
+  "note": "mostly used for the past: kān = was",
+  "past": [
+   "كنت|kunt",
+   "كنت|kunt",
+   "كنتي|kunti",
+   "كان|kān",
+   "كانت|kānit",
+   "كنّا|kunna",
+   "كنتوا|kuntu",
+   "كانوا|kānu"
+  ],
+  "pres": [
+   "بكون|bakūn",
+   "بتكون|bitkūn",
+   "بتكوني|bitkūni",
+   "بيكون|biykūn",
+   "بتكون|bitkūn",
+   "بنكون|binkūn",
+   "بتكونوا|bitkūnu",
+   "بيكونوا|biykūnu"
+  ],
+  "imp": [
+   "كون|kūn",
+   "كوني|kūni",
+   "كونوا|kūnu"
+  ]
+ },
+ "itbana": {
+  "en": "to be built",
+  "note": "passive of bana (to build)",
+  "past": [
+   "اتبنيت|itbanēt",
+   "اتبنيت|itbanēt",
+   "اتبنيتي|itbanēti",
+   "اتبنى|itbana",
+   "اتبنت|itbanit",
+   "اتبنينا|itbanēna",
+   "اتبنيتوا|itbanētu",
+   "اتبنوا|itbanu"
+  ],
+  "pres": [
+   "باتبني|batbini",
+   "بتتبني|bititbini",
+   "بتتبني|bititbini",
+   "بيتبني|biyitbini",
+   "بتتبني|bititbini",
+   "بنتبني|binitbini",
+   "بتتبنوا|bititbinu",
+   "بيتبنوا|biyitbinu"
+  ]
+ },
+ "bana": {
+  "en": "to build",
+  "past": [
+   "بنيت|banēt",
+   "بنيت|banēt",
+   "بنيتي|banēti",
+   "بنى|bana",
+   "بنت|banit",
+   "بنينا|banēna",
+   "بنيتوا|banētu",
+   "بنوا|banu"
+  ],
+  "pres": [
+   "ببني|babni",
+   "بتبني|bitibni",
+   "بتبني|bitibni",
+   "بيبني|biyibni",
+   "بتبني|bitibni",
+   "بنبني|binibni",
+   "بتبنوا|bitibnu",
+   "بيبنوا|biyibnu"
+  ],
+  "imp": [
+   "ابني|ibni",
+   "ابني|ibni",
+   "ابنوا|ibnu"
+  ]
+ },
+ "iftakar": {
+  "en": "to think (that); to remember",
+  "past": [
+   "افتكرت|iftakart",
+   "افتكرت|iftakart",
+   "افتكرتي|iftakarti",
+   "افتكر|iftakar",
+   "افتكرت|iftakarit",
+   "افتكرنا|iftakarna",
+   "افتكرتوا|iftakartu",
+   "افتكروا|iftakaru"
+  ],
+  "pres": [
+   "بفتكر|baftikir",
+   "بتفتكر|bitiftikir",
+   "بتفتكري|bitiftikri",
+   "بيفتكر|biyiftikir",
+   "بتفتكر|bitiftikir",
+   "بنفتكر|biniftikir",
+   "بتفتكروا|bitiftikru",
+   "بيفتكروا|biyiftikru"
+  ],
+  "imp": [
+   "افتكر|iftikir",
+   "افتكري|iftikri",
+   "افتكروا|iftikru"
+  ]
+ },
+ "3aash": {
+  "en": "to live",
+  "past": [
+   "عشت|ʕišt",
+   "عشت|ʕišt",
+   "عشتي|ʕišti",
+   "عاش|ʕāš",
+   "عاشت|ʕāšit",
+   "عشنا|ʕišna",
+   "عشتوا|ʕištu",
+   "عاشوا|ʕāšu"
+  ],
+  "pres": [
+   "بعيش|baʕīš",
+   "بتعيش|bitʕīš",
+   "بتعيشي|bitʕīši",
+   "بيعيش|biyʕīš",
+   "بتعيش|bitʕīš",
+   "بنعيش|binʕīš",
+   "بتعيشوا|bitʕīšu",
+   "بيعيشوا|biyʕīšu"
+  ],
+  "imp": [
+   "عيش|ʕīš",
+   "عيشي|ʕīši",
+   "عيشوا|ʕīšu"
+  ]
+ },
+ "axad": {
+  "en": "to take; to get",
+  "past": [
+   "أخدت|axadt",
+   "أخدت|axadt",
+   "أخدتي|axadti",
+   "أخد|axad",
+   "أخدت|axadit",
+   "أخدنا|axadna",
+   "أخدتوا|axadtu",
+   "أخدوا|axadu"
+  ],
+  "pres": [
+   "باخد|bāxud",
+   "بتاخد|bitāxud",
+   "بتاخدي|bitaxdi",
+   "بياخد|biyāxud",
+   "بتاخد|bitāxud",
+   "بناخد|bināxud",
+   "بتاخدوا|bitaxdu",
+   "بياخدوا|biyaxdu"
+  ],
+  "imp": [
+   "خد|xud",
+   "خدي|xudi",
+   "خدوا|xudu"
+  ]
+ },
+ "sa7ab": {
+  "en": "to pull, to drag",
+  "past": [
+   "سحبت|saḥabt",
+   "سحبت|saḥabt",
+   "سحبتي|saḥabti",
+   "سحب|saḥab",
+   "سحبت|saḥabit",
+   "سحبنا|saḥabna",
+   "سحبتوا|saḥabtu",
+   "سحبوا|saḥabu"
+  ],
+  "pres": [
+   "بسحب|basḥab",
+   "بتسحب|bitisḥab",
+   "بتسحبي|bitisḥabi",
+   "بيسحب|biyisḥab",
+   "بتسحب|bitisḥab",
+   "بنسحب|binisḥab",
+   "بتسحبوا|bitisḥabu",
+   "بيسحبوا|biyisḥabu"
+  ],
+  "imp": [
+   "اسحب|isḥab",
+   "اسحبي|isḥabi",
+   "اسحبوا|isḥabu"
+  ]
+ },
+ "it2assis": {
+  "en": "to be founded",
+  "note": "mostly used as “it was founded”",
+  "past": [
+   "اتأسّست|itʔassist",
+   "اتأسّست|itʔassist",
+   "اتأسّستي|itʔassisti",
+   "اتأسّس|itʔassis",
+   "اتأسّست|itʔassisit",
+   "اتأسّسنا|itʔassisna",
+   "اتأسّستوا|itʔassistu",
+   "اتأسّسوا|itʔassisu"
+  ],
+  "pres": [
+   "باتأسّس|batʔassis",
+   "بتتأسّس|bititʔassis",
+   "بتتأسّسي|bititʔassisi",
+   "بيتأسّس|biyitʔassis",
+   "بتتأسّس|bititʔassis",
+   "بنتأسّس|binitʔassis",
+   "بتتأسّسوا|bititʔassisu",
+   "بيتأسّسوا|biyitʔassisu"
+  ]
+ },
+ "shamm": {
+  "en": "to smell",
+  "past": [
+   "شمّيت|šammēt",
+   "شمّيت|šammēt",
+   "شمّيتي|šammēti",
+   "شمّ|šamm",
+   "شمّت|šammit",
+   "شمّينا|šammēna",
+   "شمّيتوا|šammētu",
+   "شمّوا|šammu"
+  ],
+  "pres": [
+   "بشمّ|bašimm",
+   "بتشمّ|bitšimm",
+   "بتشمّي|bitšimmi",
+   "بيشمّ|biyšimm",
+   "بتشمّ|bitšimm",
+   "بنشمّ|binšimm",
+   "بتشمّوا|bitšimmu",
+   "بيشمّوا|biyšimmu"
+  ],
+  "imp": [
+   "شمّ|šimm",
+   "شمّي|šimmi",
+   "شمّوا|šimmu"
+  ]
+ },
+ "faat": {
+  "en": "to pass; to miss",
+  "past": [
+   "فتّ|futt",
+   "فتّ|futt",
+   "فتّي|futti",
+   "فات|fāt",
+   "فاتت|fātit",
+   "فتنا|futna",
+   "فتّوا|futtu",
+   "فاتوا|fātu"
+  ],
+  "pres": [
+   "بفوت|bafūt",
+   "بتفوت|bitfūt",
+   "بتفوتي|bitfūti",
+   "بيفوت|biyfūt",
+   "بتفوت|bitfūt",
+   "بنفوت|binfūt",
+   "بتفوتوا|bitfūtu",
+   "بيفوتوا|biyfūtu"
+  ],
+  "imp": [
+   "فوت|fūt",
+   "فوتي|fūti",
+   "فوتوا|fūtu"
+  ]
+ },
+ "xallas": {
+  "en": "to finish",
+  "past": [
+   "خلّصت|xallaṣt",
+   "خلّصت|xallaṣt",
+   "خلّصتي|xallaṣti",
+   "خلّص|xallaṣ",
+   "خلّصت|xallaṣit",
+   "خلّصنا|xallaṣna",
+   "خلّصتوا|xallaṣtu",
+   "خلّصوا|xallaṣu"
+  ],
+  "pres": [
+   "بخلّص|baxallaṣ",
+   "بتخلّص|bitxallaṣ",
+   "بتخلّصي|bitxallaṣi",
+   "بيخلّص|biyxallaṣ",
+   "بتخلّص|bitxallaṣ",
+   "بنخلّص|binxallaṣ",
+   "بتخلّصوا|bitxallaṣu",
+   "بيخلّصوا|biyxallaṣu"
+  ],
+  "imp": [
+   "خلّص|xallaṣ",
+   "خلّصي|xallaṣi",
+   "خلّصوا|xallaṣu"
+  ]
+ },
+ "itfarrag": {
+  "en": "to watch",
+  "note": "itfarrag ʕala = watch (something)",
+  "past": [
+   "اتفرّجت|itfarragt",
+   "اتفرّجت|itfarragt",
+   "اتفرّجتي|itfarragti",
+   "اتفرّج|itfarrag",
+   "اتفرّجت|itfarragit",
+   "اتفرّجنا|itfarragna",
+   "اتفرّجتوا|itfarragtu",
+   "اتفرّجوا|itfarragu"
+  ],
+  "pres": [
+   "باتفرّج|batfarrag",
+   "بتتفرّج|bititfarrag",
+   "بتتفرّجي|bititfarragi",
+   "بيتفرّج|biyitfarrag",
+   "بتتفرّج|bititfarrag",
+   "بنتفرّج|binitfarrag",
+   "بتتفرّجوا|bititfarragu",
+   "بيتفرّجوا|biyitfarragu"
+  ],
+  "imp": [
+   "اتفرّج|itfarrag",
+   "اتفرّجي|itfarragi",
+   "اتفرّجوا|itfarragu"
+  ]
+ },
+ "samma": {
+  "en": "to name, to call",
+  "past": [
+   "سمّيت|sammēt",
+   "سمّيت|sammēt",
+   "سمّيتي|sammēti",
+   "سمّى|samma",
+   "سمّت|sammit",
+   "سمّينا|sammēna",
+   "سمّيتوا|sammētu",
+   "سمّوا|sammu"
+  ],
+  "pres": [
+   "بسمّي|basammi",
+   "بتسمّي|bitsammi",
+   "بتسمّي|bitsammi",
+   "بيسمّي|biysammi",
+   "بتسمّي|bitsammi",
+   "بنسمّي|binsammi",
+   "بتسمّوا|bitsammu",
+   "بيسمّوا|biysammu"
+  ],
+  "imp": [
+   "سمّي|sammi",
+   "سمّي|sammi",
+   "سمّوا|sammu"
+  ]
+ },
+ "fidi": {
+  "en": "to become empty; to be free",
+  "past": [
+   "فضيت|fiḍīt",
+   "فضيت|fiḍīt",
+   "فضيتي|fiḍīti",
+   "فضي|fiḍi",
+   "فضيت|fiḍyit",
+   "فضينا|fiḍīna",
+   "فضيتوا|fiḍītu",
+   "فضيوا|fiḍyu"
+  ],
+  "pres": [
+   "بفضى|bafḍa",
+   "بتفضى|bitifḍa",
+   "بتفضي|bitifḍi",
+   "بيفضى|biyifḍa",
+   "بتفضى|bitifḍa",
+   "بنفضى|binifḍa",
+   "بتفضوا|bitifḍu",
+   "بيفضوا|biyifḍu"
+  ]
+ },
+ "itxaani2": {
+  "en": "to argue, to fight (with words)",
+  "past": [
+   "اتخانقت|itxaniʔt",
+   "اتخانقت|itxaniʔt",
+   "اتخانقتي|itxaniʔti",
+   "اتخانق|itxāniʔ",
+   "اتخانقت|itxanʔit",
+   "اتخانقنا|itxaniʔna",
+   "اتخانقتوا|itxaniʔtu",
+   "اتخانقوا|itxanʔu"
+  ],
+  "pres": [
+   "باتخانق|batxāniʔ",
+   "بتتخانق|bititxāniʔ",
+   "بتتخانقي|bititxanʔi",
+   "بيتخانق|biyitxāniʔ",
+   "بتتخانق|bititxāniʔ",
+   "بنتخانق|binitxāniʔ",
+   "بتتخانقوا|bititxanʔu",
+   "بيتخانقوا|biyitxanʔu"
+  ],
+  "imp": [
+   "اتخانق|itxāniʔ",
+   "اتخانقي|itxanʔi",
+   "اتخانقوا|itxanʔu"
+  ]
+ },
+ "gaab": {
+  "en": "to bring; to get",
+  "note": "the command form is a different word (hāt)",
+  "past": [
+   "جبت|gibt",
+   "جبت|gibt",
+   "جبتي|gibti",
+   "جاب|gāb",
+   "جابت|gābit",
+   "جبنا|gibna",
+   "جبتوا|gibtu",
+   "جابوا|gābu"
+  ],
+  "pres": [
+   "بجيب|bagīb",
+   "بتجيب|bitgīb",
+   "بتجيبي|bitgībi",
+   "بيجيب|biygīb",
+   "بتجيب|bitgīb",
+   "بنجيب|bingīb",
+   "بتجيبوا|bitgību",
+   "بيجيبوا|biygību"
+  ],
+  "imp": [
+   "هات|hāt",
+   "هاتي|hāti",
+   "هاتوا|hātu"
+  ]
+ },
+ "natt": {
+  "en": "to jump",
+  "past": [
+   "نطّيت|naṭṭēt",
+   "نطّيت|naṭṭēt",
+   "نطّيتي|naṭṭēti",
+   "نطّ|naṭṭ",
+   "نطّت|naṭṭit",
+   "نطّينا|naṭṭēna",
+   "نطّيتوا|naṭṭētu",
+   "نطّوا|naṭṭu"
+  ],
+  "pres": [
+   "بنطّ|banuṭṭ",
+   "بتنطّ|bitnuṭṭ",
+   "بتنطّي|bitnuṭṭi",
+   "بينطّ|biynuṭṭ",
+   "بتنطّ|bitnuṭṭ",
+   "بننطّ|binnuṭṭ",
+   "بتنطّوا|bitnuṭṭu",
+   "بينطّوا|biynuṭṭu"
+  ],
+  "imp": [
+   "نطّ|nuṭṭ",
+   "نطّي|nuṭṭi",
+   "نطّوا|nuṭṭu"
+  ]
+ },
+ "sikit": {
+  "en": "to go quiet, to stay silent",
+  "past": [
+   "سكتّ|sikitt",
+   "سكتّ|sikitt",
+   "سكتّي|sikitti",
+   "سكت|sikit",
+   "سكتت|siktit",
+   "سكتنا|sikitna",
+   "سكتّوا|sikittu",
+   "سكتوا|siktu"
+  ],
+  "pres": [
+   "بسكت|baskut",
+   "بتسكت|bitiskut",
+   "بتسكتي|bitiskuti",
+   "بيسكت|biyiskut",
+   "بتسكت|bitiskut",
+   "بنسكت|biniskut",
+   "بتسكتوا|bitiskutu",
+   "بيسكتوا|biyiskutu"
+  ],
+  "imp": [
+   "اسكت|uskut",
+   "اسكتي|uskuti",
+   "اسكتوا|uskutu"
+  ]
+ },
+ "ishtara": {
+  "en": "to buy",
+  "past": [
+   "اشتريت|ištarēt",
+   "اشتريت|ištarēt",
+   "اشتريتي|ištarēti",
+   "اشترى|ištara",
+   "اشترت|ištarit",
+   "اشترينا|ištarēna",
+   "اشتريتوا|ištarētu",
+   "اشتروا|ištaru"
+  ],
+  "pres": [
+   "بشتري|baštiri",
+   "بتشتري|bitištiri",
+   "بتشتري|bitištiri",
+   "بيشتري|biyištiri",
+   "بتشتري|bitištiri",
+   "بنشتري|biništiri",
+   "بتشتروا|bitištiru",
+   "بيشتروا|biyištiru"
+  ],
+  "imp": [
+   "اشتري|ištiri",
+   "اشتري|ištiri",
+   "اشتروا|ištiru"
+  ]
+ },
+ "istanna": {
+  "en": "to wait",
+  "past": [
+   "استنّيت|istannēt",
+   "استنّيت|istannēt",
+   "استنّيتي|istannēti",
+   "استنّى|istanna",
+   "استنّت|istannit",
+   "استنّينا|istannēna",
+   "استنّيتوا|istannētu",
+   "استنّوا|istannu"
+  ],
+  "pres": [
+   "بستنّى|bastanna",
+   "بتستنّى|bitistanna",
+   "بتستنّي|bitistanni",
+   "بيستنّى|biyistanna",
+   "بتستنّى|bitistanna",
+   "بنستنّى|binistanna",
+   "بتستنّوا|bitistannu",
+   "بيستنّوا|biyistannu"
+  ],
+  "imp": [
+   "استنّى|istanna",
+   "استنّي|istanni",
+   "استنّوا|istannu"
+  ]
+ },
+ "laff": {
+  "en": "to turn; to go round",
+  "past": [
+   "لفّيت|laffēt",
+   "لفّيت|laffēt",
+   "لفّيتي|laffēti",
+   "لفّ|laff",
+   "لفّت|laffit",
+   "لفّينا|laffēna",
+   "لفّيتوا|laffētu",
+   "لفّوا|laffu"
+  ],
+  "pres": [
+   "بلفّ|baliff",
+   "بتلفّ|bitliff",
+   "بتلفّي|bitliffi",
+   "بيلفّ|biyliff",
+   "بتلفّ|bitliff",
+   "بنلفّ|binliff",
+   "بتلفّوا|bitliffu",
+   "بيلفّوا|biyliffu"
+  ],
+  "imp": [
+   "لفّ|liff",
+   "لفّي|liffi",
+   "لفّوا|liffu"
+  ]
+ },
+ "xataf": {
+  "en": "to snatch, to grab",
+  "past": [
+   "خطفت|xaṭaft",
+   "خطفت|xaṭaft",
+   "خطفتي|xaṭafti",
+   "خطف|xaṭaf",
+   "خطفت|xaṭafit",
+   "خطفنا|xaṭafna",
+   "خطفتوا|xaṭaftu",
+   "خطفوا|xaṭafu"
+  ],
+  "pres": [
+   "بخطف|baxṭaf",
+   "بتخطف|bitixṭaf",
+   "بتخطفي|bitixṭafi",
+   "بيخطف|biyixṭaf",
+   "بتخطف|bitixṭaf",
+   "بنخطف|binixṭaf",
+   "بتخطفوا|bitixṭafu",
+   "بيخطفوا|biyixṭafu"
+  ],
+  "imp": [
+   "اخطف|ixṭaf",
+   "اخطفي|ixṭafi",
+   "اخطفوا|ixṭafu"
+  ]
+ },
+ "giri": {
+  "en": "to run",
+  "past": [
+   "جريت|girīt",
+   "جريت|girīt",
+   "جريتي|girīti",
+   "جري|giri",
+   "جريت|giryit",
+   "جرينا|girīna",
+   "جريتوا|girītu",
+   "جريوا|giryu"
+  ],
+  "pres": [
+   "بجري|bagri",
+   "بتجري|bitigri",
+   "بتجري|bitigri",
+   "بيجري|biyigri",
+   "بتجري|bitigri",
+   "بنجري|binigri",
+   "بتجروا|bitigru",
+   "بيجروا|biyigru"
+  ],
+  "imp": [
+   "اجري|igri",
+   "اجري|igri",
+   "اجروا|igru"
+  ]
+ },
+ "zi3i2": {
+  "en": "to shout",
+  "past": [
+   "زعقت|ziʕiʔt",
+   "زعقت|ziʕiʔt",
+   "زعقتي|ziʕiʔti",
+   "زعق|ziʕiʔ",
+   "زعقت|ziʕʔit",
+   "زعقنا|ziʕiʔna",
+   "زعقتوا|ziʕiʔtu",
+   "زعقوا|ziʕʔu"
+  ],
+  "pres": [
+   "بزعق|bazʕaʔ",
+   "بتزعق|bitizʕaʔ",
+   "بتزعقي|bitizʕaʔi",
+   "بيزعق|biyizʕaʔ",
+   "بتزعق|bitizʕaʔ",
+   "بنزعق|binizʕaʔ",
+   "بتزعقوا|bitizʕaʔu",
+   "بيزعقوا|biyizʕaʔu"
+  ],
+  "imp": [
+   "ازعق|izʕaʔ",
+   "ازعقي|izʕaʔi",
+   "ازعقوا|izʕaʔu"
+  ]
+ },
+ "faram": {
+  "en": "to chop finely, to mince",
+  "past": [
+   "فرمت|faramt",
+   "فرمت|faramt",
+   "فرمتي|faramti",
+   "فرم|faram",
+   "فرمت|faramit",
+   "فرمنا|faramna",
+   "فرمتوا|faramtu",
+   "فرموا|faramu"
+  ],
+  "pres": [
+   "بفرم|bafrim",
+   "بتفرم|bitifrim",
+   "بتفرمي|bitifrimi",
+   "بيفرم|biyifrim",
+   "بتفرم|bitifrim",
+   "بنفرم|binifrim",
+   "بتفرموا|bitifrimu",
+   "بيفرموا|biyifrimu"
+  ],
+  "imp": [
+   "افرم|ifrim",
+   "افرمي|ifrimi",
+   "افرموا|ifrimu"
+  ]
+ },
+ "tabax": {
+  "en": "to cook",
+  "past": [
+   "طبخت|ṭabaxt",
+   "طبخت|ṭabaxt",
+   "طبختي|ṭabaxti",
+   "طبخ|ṭabax",
+   "طبخت|ṭabaxit",
+   "طبخنا|ṭabaxna",
+   "طبختوا|ṭabaxtu",
+   "طبخوا|ṭabaxu"
+  ],
+  "pres": [
+   "بطبخ|baṭbux",
+   "بتطبخ|bituṭbux",
+   "بتطبخي|bituṭbuxi",
+   "بيطبخ|biyuṭbux",
+   "بتطبخ|bituṭbux",
+   "بنطبخ|binuṭbux",
+   "بتطبخوا|bituṭbuxu",
+   "بيطبخوا|biyuṭbuxu"
+  ],
+  "imp": [
+   "اطبخ|uṭbux",
+   "اطبخي|uṭbuxi",
+   "اطبخوا|uṭbuxu"
+  ]
+ },
+ "shihi2": {
+  "en": "to gasp",
+  "past": [
+   "شهقت|šihiʔt",
+   "شهقت|šihiʔt",
+   "شهقتي|šihiʔti",
+   "شهق|šihiʔ",
+   "شهقت|šihʔit",
+   "شهقنا|šihiʔna",
+   "شهقتوا|šihiʔtu",
+   "شهقوا|šihʔu"
+  ],
+  "pres": [
+   "بشهق|bašhaʔ",
+   "بتشهق|bitišhaʔ",
+   "بتشهقي|bitišhaʔi",
+   "بيشهق|biyišhaʔ",
+   "بتشهق|bitišhaʔ",
+   "بنشهق|binišhaʔ",
+   "بتشهقوا|bitišhaʔu",
+   "بيشهقوا|biyišhaʔu"
+  ],
+  "imp": [
+   "اشهق|išhaʔ",
+   "اشهقي|išhaʔi",
+   "اشهقوا|išhaʔu"
+  ]
+ },
+ "baa3": {
+  "en": "to sell",
+  "past": [
+   "بعت|biʕt",
+   "بعت|biʕt",
+   "بعتي|biʕti",
+   "باع|bāʕ",
+   "باعت|bāʕit",
+   "بعنا|biʕna",
+   "بعتوا|biʕtu",
+   "باعوا|bāʕu"
+  ],
+  "pres": [
+   "ببيع|babīʕ",
+   "بتبيع|bitbīʕ",
+   "بتبيعي|bitbīʕi",
+   "بيبيع|biybīʕ",
+   "بتبيع|bitbīʕ",
+   "بنبيع|binbīʕ",
+   "بتبيعوا|bitbīʕu",
+   "بيبيعوا|biybīʕu"
+  ],
+  "imp": [
+   "بيع|bīʕ",
+   "بيعي|bīʕi",
+   "بيعوا|bīʕu"
+  ]
+ },
+ "3agab": {
+  "en": "to please (= to be liked by)",
+  "past": [
+   "عجبت|ʕagabt",
+   "عجبت|ʕagabt",
+   "عجبتي|ʕagabti",
+   "عجب|ʕagab",
+   "عجبت|ʕagabit",
+   "عجبنا|ʕagabna",
+   "عجبتوا|ʕagabtu",
+   "عجبوا|ʕagabu"
+  ],
+  "pres": [
+   "بعجب|baʕgib",
+   "بتعجب|bitiʕgib",
+   "بتعجبي|bitiʕgibi",
+   "بيعجب|biyiʕgib",
+   "بتعجب|bitiʕgib",
+   "بنعجب|biniʕgib",
+   "بتعجبوا|bitiʕgibu",
+   "بيعجبوا|biyiʕgibu"
+  ],
+  "note": "Egyptians say “it pleased me” for “I like it”: ʕagabni"
+ },
+ "dafa3": {
+  "en": "to pay",
+  "past": [
+   "دفعت|dafaʕt",
+   "دفعت|dafaʕt",
+   "دفعتي|dafaʕti",
+   "دفع|dafaʕ",
+   "دفعت|dafaʕit",
+   "دفعنا|dafaʕna",
+   "دفعتوا|dafaʕtu",
+   "دفعوا|dafaʕu"
+  ],
+  "pres": [
+   "بدفع|badfaʕ",
+   "بتدفع|bitidfaʕ",
+   "بتدفعي|bitidfaʕi",
+   "بيدفع|biyidfaʕ",
+   "بتدفع|bitidfaʕ",
+   "بندفع|binidfaʕ",
+   "بتدفعوا|bitidfaʕu",
+   "بيدفعوا|biyidfaʕu"
+  ],
+  "imp": [
+   "ادفع|idfaʕ",
+   "ادفعي|idfaʕi",
+   "ادفعوا|idfaʕu"
+  ]
+ },
+ "faasil": {
+  "en": "to haggle",
+  "past": [
+   "فاصلت|fāṣilt",
+   "فاصلت|fāṣilt",
+   "فاصلتي|fāṣilti",
+   "فاصل|fāṣil",
+   "فاصلت|faṣlit",
+   "فاصلنا|fāṣilna",
+   "فاصلتوا|fāṣiltu",
+   "فاصلوا|faṣlu"
+  ],
+  "pres": [
+   "بفاصل|bafāṣil",
+   "بتفاصل|bitfāṣil",
+   "بتفاصلي|bitfaṣli",
+   "بيفاصل|biyfāṣil",
+   "بتفاصل|bitfāṣil",
+   "بنفاصل|binfāṣil",
+   "بتفاصلوا|bitfaṣlu",
+   "بيفاصلوا|biyfaṣlu"
+  ],
+  "imp": [
+   "فاصل|fāṣil",
+   "فاصلي|faṣli",
+   "فاصلوا|faṣlu"
+  ]
+ },
+ "ibtasam": {
+  "en": "to smile",
+  "past": [
+   "ابتسمت|ibtasamt",
+   "ابتسمت|ibtasamt",
+   "ابتسمتي|ibtasamti",
+   "ابتسم|ibtasam",
+   "ابتسمت|ibtasamit",
+   "ابتسمنا|ibtasamna",
+   "ابتسمتوا|ibtasamtu",
+   "ابتسموا|ibtasamu"
+  ],
+  "pres": [
+   "ببتسم|babtisim",
+   "بتبتسم|bitibtisim",
+   "بتبتسمي|bitibtismi",
+   "بيبتسم|biyibtisim",
+   "بتبتسم|bitibtisim",
+   "بنبتسم|binibtisim",
+   "بتبتسموا|bitibtismu",
+   "بيبتسموا|biyibtismu"
+  ],
+  "imp": [
+   "ابتسم|ibtisim",
+   "ابتسمي|ibtismi",
+   "ابتسموا|ibtismu"
+  ]
+ },
+ "itkallim": {
+  "en": "to speak, to talk",
+  "past": [
+   "اتكلّمت|itkallimt",
+   "اتكلّمت|itkallimt",
+   "اتكلّمتي|itkallimti",
+   "اتكلّم|itkallim",
+   "اتكلّمت|itkallimit",
+   "اتكلّمنا|itkallimna",
+   "اتكلّمتوا|itkallimtu",
+   "اتكلّموا|itkallimu"
+  ],
+  "pres": [
+   "باتكلّم|batkallim",
+   "بتتكلّم|bititkallim",
+   "بتتكلّمي|bititkallimi",
+   "بيتكلّم|biyitkallim",
+   "بتتكلّم|bititkallim",
+   "بنتكلّم|binitkallim",
+   "بتتكلّموا|bititkallimu",
+   "بيتكلّموا|biyitkallimu"
+  ],
+  "imp": [
+   "اتكلّم|itkallim",
+   "اتكلّمي|itkallimi",
+   "اتكلّموا|itkallimu"
+  ]
+ },
+ "naada": {
+  "en": "to call (out to)",
+  "past": [
+   "ناديت|nadēt",
+   "ناديت|nadēt",
+   "ناديتي|nadēti",
+   "نادى|nāda",
+   "نادت|nādit",
+   "نادينا|nadēna",
+   "ناديتوا|nadētu",
+   "نادوا|nādu"
+  ],
+  "pres": [
+   "بنادي|banādi",
+   "بتنادي|bitnādi",
+   "بتنادي|bitnādi",
+   "بينادي|biynādi",
+   "بتنادي|bitnādi",
+   "بننادي|binnādi",
+   "بتنادوا|bitnādu",
+   "بينادوا|biynādu"
+  ],
+  "imp": [
+   "نادي|nādi",
+   "نادي|nādi",
+   "نادوا|nādu"
+  ]
+ },
+ "shirib": {
+  "en": "to drink",
+  "past": [
+   "شربت|širibt",
+   "شربت|širibt",
+   "شربتي|širibti",
+   "شرب|širib",
+   "شربت|širbit",
+   "شربنا|širibna",
+   "شربتوا|širibtu",
+   "شربوا|širbu"
+  ],
+  "pres": [
+   "بشرب|bašrab",
+   "بتشرب|bitišrab",
+   "بتشربي|bitišrabi",
+   "بيشرب|biyišrab",
+   "بتشرب|bitišrab",
+   "بنشرب|binišrab",
+   "بتشربوا|bitišrabu",
+   "بيشربوا|biyišrabu"
+  ],
+  "imp": [
+   "اشرب|išrab",
+   "اشربي|išrabi",
+   "اشربوا|išrabu"
+  ]
+ },
+ "si7i": {
+  "en": "to wake up",
+  "past": [
+   "صحيت|ṣiḥīt",
+   "صحيت|ṣiḥīt",
+   "صحيتي|ṣiḥīti",
+   "صحي|ṣiḥi",
+   "صحيت|ṣiḥyit",
+   "صحينا|ṣiḥīna",
+   "صحيتوا|ṣiḥītu",
+   "صحيوا|ṣiḥyu"
+  ],
+  "pres": [
+   "بصحى|baṣḥa",
+   "بتصحى|bitiṣḥa",
+   "بتصحي|bitiṣḥi",
+   "بيصحى|biyiṣḥa",
+   "بتصحى|bitiṣḥa",
+   "بنصحى|biniṣḥa",
+   "بتصحوا|bitiṣḥu",
+   "بيصحوا|biyiṣḥu"
+  ],
+  "imp": [
+   "اصحى|iṣḥa",
+   "اصحي|iṣḥi",
+   "اصحوا|iṣḥu"
+  ]
+ },
+ "7arrak": {
+  "en": "to move (something)",
+  "past": [
+   "حرّكت|ḥarrakt",
+   "حرّكت|ḥarrakt",
+   "حرّكتي|ḥarrakti",
+   "حرّك|ḥarrak",
+   "حرّكت|ḥarrakit",
+   "حرّكنا|ḥarrakna",
+   "حرّكتوا|ḥarraktu",
+   "حرّكوا|ḥarraku"
+  ],
+  "pres": [
+   "بحرّك|baḥarrak",
+   "بتحرّك|bitḥarrak",
+   "بتحرّكي|bitḥarraki",
+   "بيحرّك|biyḥarrak",
+   "بتحرّك|bitḥarrak",
+   "بنحرّك|binḥarrak",
+   "بتحرّكوا|bitḥarraku",
+   "بيحرّكوا|biyḥarraku"
+  ],
+  "imp": [
+   "حرّك|ḥarrak",
+   "حرّكي|ḥarraki",
+   "حرّكوا|ḥarraku"
+  ]
+ },
+ "zaar": {
+  "en": "to visit",
+  "past": [
+   "زرت|zurt",
+   "زرت|zurt",
+   "زرتي|zurti",
+   "زار|zār",
+   "زارت|zārit",
+   "زرنا|zurna",
+   "زرتوا|zurtu",
+   "زاروا|zāru"
+  ],
+  "pres": [
+   "بزور|bazūr",
+   "بتزور|bitzūr",
+   "بتزوري|bitzūri",
+   "بيزور|biyzūr",
+   "بتزور|bitzūr",
+   "بنزور|binzūr",
+   "بتزوروا|bitzūru",
+   "بيزوروا|biyzūru"
+  ],
+  "imp": [
+   "زور|zūr",
+   "زوري|zūri",
+   "زوروا|zūru"
+  ]
+ },
+ "tili3": {
+  "en": "to go up; to go out (on a trip)",
+  "past": [
+   "طلعت|ṭiliʕt",
+   "طلعت|ṭiliʕt",
+   "طلعتي|ṭiliʕti",
+   "طلع|ṭiliʕ",
+   "طلعت|ṭilʕit",
+   "طلعنا|ṭiliʕna",
+   "طلعتوا|ṭiliʕtu",
+   "طلعوا|ṭilʕu"
+  ],
+  "pres": [
+   "بطلع|baṭlaʕ",
+   "بتطلع|bitiṭlaʕ",
+   "بتطلعي|bitiṭlaʕi",
+   "بيطلع|biyiṭlaʕ",
+   "بتطلع|bitiṭlaʕ",
+   "بنطلع|biniṭlaʕ",
+   "بتطلعوا|bitiṭlaʕu",
+   "بيطلعوا|biyiṭlaʕu"
+  ],
+  "imp": [
+   "اطلع|iṭlaʕ",
+   "اطلعي|iṭlaʕi",
+   "اطلعوا|iṭlaʕu"
+  ]
+ },
+ "kisib": {
+  "en": "to win; to earn",
+  "past": [
+   "كسبت|kisibt",
+   "كسبت|kisibt",
+   "كسبتي|kisibti",
+   "كسب|kisib",
+   "كسبت|kisbit",
+   "كسبنا|kisibna",
+   "كسبتوا|kisibtu",
+   "كسبوا|kisbu"
+  ],
+  "pres": [
+   "بكسب|baksab",
+   "بتكسب|bitiksab",
+   "بتكسبي|bitiksabi",
+   "بيكسب|biyiksab",
+   "بتكسب|bitiksab",
+   "بنكسب|biniksab",
+   "بتكسبوا|bitiksabu",
+   "بيكسبوا|biyiksabu"
+  ],
+  "imp": [
+   "اكسب|iksab",
+   "اكسبي|iksabi",
+   "اكسبوا|iksabu"
+  ]
+ },
+ "ibtada": {
+  "en": "to start, to begin",
+  "past": [
+   "ابتديت|ibtadēt",
+   "ابتديت|ibtadēt",
+   "ابتديتي|ibtadēti",
+   "ابتدى|ibtada",
+   "ابتدت|ibtadit",
+   "ابتدينا|ibtadēna",
+   "ابتديتوا|ibtadētu",
+   "ابتدوا|ibtadu"
+  ],
+  "pres": [
+   "ببتدي|babtidi",
+   "بتبتدي|bitibtidi",
+   "بتبتدي|bitibtidi",
+   "بيبتدي|biyibtidi",
+   "بتبتدي|bitibtidi",
+   "بنبتدي|binibtidi",
+   "بتبتدوا|bitibtidu",
+   "بيبتدوا|biyibtidu"
+  ],
+  "imp": [
+   "ابتدي|ibtidi",
+   "ابتدي|ibtidi",
+   "ابتدوا|ibtidu"
+  ]
+ },
+ "li3ib": {
+  "en": "to play",
+  "past": [
+   "لعبت|liʕibt",
+   "لعبت|liʕibt",
+   "لعبتي|liʕibti",
+   "لعب|liʕib",
+   "لعبت|liʕbit",
+   "لعبنا|liʕibna",
+   "لعبتوا|liʕibtu",
+   "لعبوا|liʕbu"
+  ],
+  "pres": [
+   "بلعب|balʕab",
+   "بتلعب|bitilʕab",
+   "بتلعبي|bitilʕabi",
+   "بيلعب|biyilʕab",
+   "بتلعب|bitilʕab",
+   "بنلعب|binilʕab",
+   "بتلعبوا|bitilʕabu",
+   "بيلعبوا|biyilʕabu"
+  ],
+  "imp": [
+   "العب|ilʕab",
+   "العبي|ilʕabi",
+   "العبوا|ilʕabu"
+  ]
+ },
+ "bi2i": {
+  "en": "to become; to be",
+  "past": [
+   "بقيت|biʔīt",
+   "بقيت|biʔīt",
+   "بقيتي|biʔīti",
+   "بقى|biʔi",
+   "بقت|biʔyit",
+   "بقينا|biʔīna",
+   "بقيتوا|biʔītu",
+   "بقوا|biʔyu"
+  ],
+  "pres": [
+   "ببقى|babʔa",
+   "بتبقى|bitibʔa",
+   "بتبقي|bitibʔi",
+   "بيبقى|biyibʔa",
+   "بتبقى|bitibʔa",
+   "بنبقى|binibʔa",
+   "بتبقوا|bitibʔu",
+   "بيبقوا|biyibʔu"
+  ],
+  "imp": [
+   "ابقى|ibʔa",
+   "ابقي|ibʔi",
+   "ابقوا|ibʔu"
+  ]
+ },
+ "kibir": {
+  "en": "to grow (up), to get bigger",
+  "past": [
+   "كبرت|kibirt",
+   "كبرت|kibirt",
+   "كبرتي|kibirti",
+   "كبر|kibir",
+   "كبرت|kibrit",
+   "كبرنا|kibirna",
+   "كبرتوا|kibirtu",
+   "كبروا|kibru"
+  ],
+  "pres": [
+   "بكبر|bakbar",
+   "بتكبر|bitikbar",
+   "بتكبري|bitikbari",
+   "بيكبر|biyikbar",
+   "بتكبر|bitikbar",
+   "بنكبر|binikbar",
+   "بتكبروا|bitikbaru",
+   "بيكبروا|biyikbaru"
+  ],
+  "imp": [
+   "اكبر|ikbar",
+   "اكبري|ikbari",
+   "اكبروا|ikbaru"
+  ]
+ },
+ "faad": {
+  "en": "to flood, to overflow",
+  "past": [
+   "فضت|fiḍt",
+   "فضت|fiḍt",
+   "فضتي|fiḍti",
+   "فاض|fāḍ",
+   "فاضت|fāḍit",
+   "فضنا|fiḍna",
+   "فضتوا|fiḍtu",
+   "فاضوا|fāḍu"
+  ],
+  "pres": [
+   "بفيض|bafīḍ",
+   "بتفيض|bitfīḍ",
+   "بتفيضي|bitfīḍi",
+   "بيفيض|biyfīḍ",
+   "بتفيض|bitfīḍ",
+   "بنفيض|binfīḍ",
+   "بتفيضوا|bitfīḍu",
+   "بيفيضوا|biyfīḍu"
+  ],
+  "note": "mostly used of rivers and liquids"
+ },
+ "ghatta": {
+  "en": "to cover",
+  "past": [
+   "غطّيت|ġaṭṭēt",
+   "غطّيت|ġaṭṭēt",
+   "غطّيتي|ġaṭṭēti",
+   "غطّى|ġaṭṭa",
+   "غطّت|ġaṭṭit",
+   "غطّينا|ġaṭṭēna",
+   "غطّيتوا|ġaṭṭētu",
+   "غطّوا|ġaṭṭu"
+  ],
+  "pres": [
+   "بغطّي|baġaṭṭi",
+   "بتغطّي|bitġaṭṭi",
+   "بتغطّي|bitġaṭṭi",
+   "بيغطّي|biyġaṭṭi",
+   "بتغطّي|bitġaṭṭi",
+   "بنغطّي|binġaṭṭi",
+   "بتغطّوا|bitġaṭṭu",
+   "بيغطّوا|biyġaṭṭu"
+  ],
+  "imp": [
+   "غطّي|ġaṭṭi",
+   "غطّي|ġaṭṭi",
+   "غطّوا|ġaṭṭu"
+  ]
+ },
+ "2assim": {
+  "en": "to divide",
+  "past": [
+   "قسّمت|ʔassimt",
+   "قسّمت|ʔassimt",
+   "قسّمتي|ʔassimti",
+   "قسّم|ʔassim",
+   "قسّمت|ʔassimit",
+   "قسّمنا|ʔassimna",
+   "قسّمتوا|ʔassimtu",
+   "قسّموا|ʔassimu"
+  ],
+  "pres": [
+   "بقسّم|baʔassim",
+   "بتقسّم|bitʔassim",
+   "بتقسّمي|bitʔassimi",
+   "بيقسّم|biyʔassim",
+   "بتقسّم|bitʔassim",
+   "بنقسّم|binʔassim",
+   "بتقسّموا|bitʔassimu",
+   "بيقسّموا|biyʔassimu"
+  ],
+  "imp": [
+   "قسّم|ʔassim",
+   "قسّمي|ʔassimi",
+   "قسّموا|ʔassimu"
+  ]
+ },
+ "2aas": {
+  "en": "to measure",
+  "past": [
+   "قست|ʔist",
+   "قست|ʔist",
+   "قستي|ʔisti",
+   "قاس|ʔās",
+   "قاست|ʔāsit",
+   "قسنا|ʔisna",
+   "قستوا|ʔistu",
+   "قاسوا|ʔāsu"
+  ],
+  "pres": [
+   "بقيس|baʔīs",
+   "بتقيس|bitʔīs",
+   "بتقيسي|bitʔīsi",
+   "بيقيس|biyʔīs",
+   "بتقيس|bitʔīs",
+   "بنقيس|binʔīs",
+   "بتقيسوا|bitʔīsu",
+   "بيقيسوا|biyʔīsu"
+  ],
+  "imp": [
+   "قيس|ʔīs",
+   "قيسي|ʔīsi",
+   "قيسوا|ʔīsu"
+  ]
+ },
+ "3irif": {
+  "en": "to know; to find out",
+  "past": [
+   "عرفت|ʕirift",
+   "عرفت|ʕirift",
+   "عرفتي|ʕirifti",
+   "عرف|ʕirif",
+   "عرفت|ʕirfit",
+   "عرفنا|ʕirifna",
+   "عرفتوا|ʕiriftu",
+   "عرفوا|ʕirfu"
+  ],
+  "pres": [
+   "بعرف|baʕraf",
+   "بتعرف|bitiʕraf",
+   "بتعرفي|bitiʕrafi",
+   "بيعرف|biyiʕraf",
+   "بتعرف|bitiʕraf",
+   "بنعرف|biniʕraf",
+   "بتعرفوا|bitiʕrafu",
+   "بيعرفوا|biyiʕrafu"
+  ],
+  "imp": [
+   "اعرف|iʕraf",
+   "اعرفي|iʕrafi",
+   "اعرفوا|iʕrafu"
+  ]
+ },
+ "xilis": {
+  "en": "to end, to be finished; to run out",
+  "past": [
+   "خلصت|xiliṣt",
+   "خلصت|xiliṣt",
+   "خلصتي|xiliṣti",
+   "خلص|xiliṣ",
+   "خلصت|xilṣit",
+   "خلصنا|xiliṣna",
+   "خلصتوا|xiliṣtu",
+   "خلصوا|xilṣu"
+  ],
+  "pres": [
+   "بخلص|baxlaṣ",
+   "بتخلص|bitixlaṣ",
+   "بتخلصي|bitixlaṣi",
+   "بيخلص|biyixlaṣ",
+   "بتخلص|bitixlaṣ",
+   "بنخلص|binixlaṣ",
+   "بتخلصوا|bitixlaṣu",
+   "بيخلصوا|biyixlaṣu"
+  ],
+  "note": "compare xallaṣ: to finish (something)"
+ },
+ "fidil": {
+  "en": "to stay, to remain; to keep (doing)",
+  "past": [
+   "فضلت|fiḍilt",
+   "فضلت|fiḍilt",
+   "فضلتي|fiḍilti",
+   "فضل|fiḍil",
+   "فضلت|fiḍlit",
+   "فضلنا|fiḍilna",
+   "فضلتوا|fiḍiltu",
+   "فضلوا|fiḍlu"
+  ],
+  "pres": [
+   "بفضل|bafḍal",
+   "بتفضل|bitifḍal",
+   "بتفضلي|bitifḍali",
+   "بيفضل|biyifḍal",
+   "بتفضل|bitifḍal",
+   "بنفضل|binifḍal",
+   "بتفضلوا|bitifḍalu",
+   "بيفضلوا|biyifḍalu"
+  ],
+  "imp": [
+   "افضل|ifḍal",
+   "افضلي|ifḍali",
+   "افضلوا|ifḍalu"
+  ]
+ },
+ "katab": {
+  "en": "to write",
+  "past": [
+   "كتبت|katabt",
+   "كتبت|katabt",
+   "كتبتي|katabti",
+   "كتب|katab",
+   "كتبت|katabit",
+   "كتبنا|katabna",
+   "كتبتوا|katabtu",
+   "كتبوا|katabu"
+  ],
+  "pres": [
+   "بكتب|baktib",
+   "بتكتب|bitiktib",
+   "بتكتبي|bitiktibi",
+   "بيكتب|biyiktib",
+   "بتكتب|bitiktib",
+   "بنكتب|biniktib",
+   "بتكتبوا|bitiktibu",
+   "بيكتبوا|biyiktibu"
+  ],
+  "imp": [
+   "اكتب|iktib",
+   "اكتبي|iktibi",
+   "اكتبوا|iktibu"
+  ]
+ },
+ "it3allim": {
+  "en": "to learn",
+  "past": [
+   "اتعلّمت|itʕallimt",
+   "اتعلّمت|itʕallimt",
+   "اتعلّمتي|itʕallimti",
+   "اتعلّم|itʕallim",
+   "اتعلّمت|itʕallimit",
+   "اتعلّمنا|itʕallimna",
+   "اتعلّمتوا|itʕallimtu",
+   "اتعلّموا|itʕallimu"
+  ],
+  "pres": [
+   "باتعلّم|batʕallim",
+   "بتتعلّم|bititʕallim",
+   "بتتعلّمي|bititʕallimi",
+   "بيتعلّم|biyitʕallim",
+   "بتتعلّم|bititʕallim",
+   "بنتعلّم|binitʕallim",
+   "بتتعلّموا|bititʕallimu",
+   "بيتعلّموا|biyitʕallimu"
+  ],
+  "imp": [
+   "اتعلّم|itʕallim",
+   "اتعلّمي|itʕallimi",
+   "اتعلّموا|itʕallimu"
+  ]
+ },
+ "tawwar": {
+  "en": "to develop, to improve",
+  "past": [
+   "طوّرت|ṭawwart",
+   "طوّرت|ṭawwart",
+   "طوّرتي|ṭawwarti",
+   "طوّر|ṭawwar",
+   "طوّرت|ṭawwarit",
+   "طوّرنا|ṭawwarna",
+   "طوّرتوا|ṭawwartu",
+   "طوّروا|ṭawwaru"
+  ],
+  "pres": [
+   "بطوّر|baṭawwar",
+   "بتطوّر|bitṭawwar",
+   "بتطوّري|bitṭawwari",
+   "بيطوّر|biyṭawwar",
+   "بتطوّر|bitṭawwar",
+   "بنطوّر|binṭawwar",
+   "بتطوّروا|bitṭawwaru",
+   "بيطوّروا|biyṭawwaru"
+  ],
+  "imp": [
+   "طوّر|ṭawwar",
+   "طوّري|ṭawwari",
+   "طوّروا|ṭawwaru"
+  ]
+ },
+ "nashar": {
+  "en": "to spread; to publish; to hang out (washing)",
+  "past": [
+   "نشرت|našart",
+   "نشرت|našart",
+   "نشرتي|našarti",
+   "نشر|našar",
+   "نشرت|našarit",
+   "نشرنا|našarna",
+   "نشرتوا|našartu",
+   "نشروا|našaru"
+  ],
+  "pres": [
+   "بنشر|banšur",
+   "بتنشر|bitinšur",
+   "بتنشري|bitinšuri",
+   "بينشر|biyinšur",
+   "بتنشر|bitinšur",
+   "بننشر|bininšur",
+   "بتنشروا|bitinšuru",
+   "بينشروا|biyinšuru"
+  ],
+  "imp": [
+   "انشر|unšur",
+   "انشري|unšuri",
+   "انشروا|unšuru"
+  ]
+ },
+ "istaxdim": {
+  "en": "to use",
+  "past": [
+   "استخدمت|istaxdimt",
+   "استخدمت|istaxdimt",
+   "استخدمتي|istaxdimti",
+   "استخدم|istaxdim",
+   "استخدمت|istaxdimit",
+   "استخدمنا|istaxdimna",
+   "استخدمتوا|istaxdimtu",
+   "استخدموا|istaxdimu"
+  ],
+  "pres": [
+   "بستخدم|bastaxdim",
+   "بتستخدم|bitistaxdim",
+   "بتستخدمي|bitistaxdimi",
+   "بيستخدم|biyistaxdim",
+   "بتستخدم|bitistaxdim",
+   "بنستخدم|binistaxdim",
+   "بتستخدموا|bitistaxdimu",
+   "بيستخدموا|biyistaxdimu"
+  ],
+  "imp": [
+   "استخدم|istaxdim",
+   "استخدمي|istaxdimi",
+   "استخدموا|istaxdimu"
+  ]
+ }
 }

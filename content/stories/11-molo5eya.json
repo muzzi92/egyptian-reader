@@ -1,0 +1,26 @@
+{
+  "titleAr": "الملوخية والشهقة",
+  "titleEn": "Molokhia and the gasp",
+  "kind": "Explainer",
+  "topic": "Food",
+  "level": "Intermediate",
+  "order": 11,
+  "sentences": [
+    { "en": "Molokhia is one of the most famous Egyptian home-cooked dishes.",
+      "w": [["الملوخية","el-molo5eya","il-muluxiyya","molokhia"],["من","men","min","(one) of"],["أشهر","ashhar","ašhar","the most famous","mashhuur@m|superlative: ašhar = most famous"],["الأكلات","el-aklat","il-aklāt","dishes","akla@pl|with il- (the)"],["المصرية","el-masreya","il-maṣriyya","Egyptian","masri@f|with il- (the) · plural things take the feminine"],["في","fi","fi","in"],["البيوت.","el-biyoot","il-biyūt","homes","beet@pl|with il- (the)"]] },
+    { "en": "It’s a green soup made from the leaves of a plant called molokhia.",
+      "w": [["هي","heya","hiyya","it is (lit. she)"],["شوربة","shorba","šurba","a soup"],["خضرا","5adra","xaḍra","green","axdar@f"],["معمولة","ma3moola","maʕmūla","made","ma3muul@f"],["من","men","min","from"],["ورق","wara2","waraʔ","the leaves (of)"],["نبات","nabat","nabāt","a plant"],["اسمه","esmo","ismu","called (lit. its name)","ism@sg|+ -u: its"],["الملوخية.","el-molo5eya","il-muluxiyya","molokhia (jute mallow)"]] },
+    { "en": "Women chop the leaves very finely with a tool called the makhrata.",
+      "w": [["الستات","el-settat","is-sittāt","women","sitt@pl|with is- (the)"],["بيفرموا","beyefremo","biyifrimu","chop finely","faram@pres.3p"],["الورق","el-wara2","il-waraʔ","the leaves"],["ناعم","na3em","nāʕim","fine(ly)","naa3im@m"],["أوي","awi","ʔawi","very"],["بآلة","be-ala","bi-āla","with a tool"],["اسمها","esmaha","ismaha","called (lit. its name)","ism@sg|+ -ha: its"],["المخرطة.","el-ma5rata","il-maxraṭa","the makhrata (a curved chopping blade)"]] },
+    { "en": "Then they cook it in chicken or meat stock.",
+      "w": [["وبعد","w ba3d","wi baʕd","and after"],["كده","keda","kida","that"],["بيطبخوها","beyotbo5oha","biyuṭbuxūha","they cook it","tabax@pres.3p|+ -ha: it"],["في","fi","fi","in"],["شوربة","shorbet","šurbit","soup, stock (of)"],["فراخ","fera5","firāx","chicken"],["أو","aw","aw","or"],["لحمة.","la7ma","laḥma","meat"]] },
+    { "en": "The most important step is the taʔliya: garlic and coriander fried golden in ghee.",
+      "w": [["أهم","aham","ahamm","the most important"],["خطوة","5atwa","xaṭwa","step","xatwa@sg"],["هي","heya","hiyya","is"],["التقلية:","el-ta2leya","it-taʔliya","the taʔliya (fried garlic topping)"],["توم","toom","tōm","garlic"],["وكزبرة","w kozbara","wi kuzbara","and coriander"],["محمرين","me7ammareen","miḥammarīn","fried golden","mi7ammar@pl"],["في","fi","fi","in"],["السمنة.","el-samna","is-samna","ghee"]] },
+    { "en": "And when they add the taʔliya to the pot, some people gasp out loud!",
+      "w": [["ولما","w lamma","wi lamma","and when"],["يحطوا","ye7otto","yiḥuṭṭu","they put","7att@pres.3p|without b- (after lamma)"],["التقلية","el-ta2leya","it-taʔliya","the taʔliya"],["في","fi","fi","in"],["الحلة،","el-7alla","il-ḥalla","the pot","7alla@sg|with il- (the)"],["فيه","fih","fī","there are"],["ناس","nas","nās","people"],["بتشهق","betesh-ha2","bitišhaʔ","(who) gasp","shihi2@pres.3f|people (nās) takes “she”"],["بصوت","besot","bi-ṣōt","in a voice"],["عالي!","3ali","ʕāli","loud","3aali@m"]] },
+    { "en": "They say this gasp makes the molokhia taste better.",
+      "w": [["بيقولوا","bey2oolo","biyʔūlu","they say","2aal@pres.3p"],["إن","en","inn","that"],["الشهقة","el-shah2a","iš-šahʔa","the gasp"],["دي","di","di","this"],["بتخلي","bet5alli","bitxalli","makes","xalla@pres.3f"],["طعم","ta3m","ṭaʕm","the taste (of)"],["الملوخية","el-molo5eya","il-muluxiyya","molokhia"],["أحلى.","a7la","aḥla","nicer","7ilw@m|comparative: aḥla = nicer"]] },
+    { "en": "It’s eaten with rice or bread, and the best one is always Mum’s.",
+      "w": [["وبتتاكل","w betetakel","wi bititākil","and it’s eaten"],["مع","ma3","maʕa","with"],["رز","roz","ruzz","rice"],["أو","aw","aw","or"],["عيش،","3eish","ʕēš","bread"],["وأحسن","w a7san","wi aḥsan","and the best"],["واحدة","wa7da","waḥda","one (f)"],["دايماً","dayman","dayman","always"],["هي","heya","hiyya","is"],["بتاعة","beta3et","bitāʕit","the one belonging to"],["ماما.","mama","māma","Mum"]] }
+  ]
+}

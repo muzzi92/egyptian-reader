@@ -1,0 +1,24 @@
+{
+  "titleAr": "مشمش والسمّاك",
+  "titleEn": "Mishmish and the fishmonger",
+  "kind": "Story",
+  "topic": "Stories",
+  "level": "Beginner",
+  "order": 10,
+  "sentences": [
+    { "en": "In our alley there’s a naughty cat called Mishmish.",
+      "w": [["في","fi","fi","in"],["الحارة","el-7ara","il-ḥāra","the alley","7aara@sg|with il- (the)"],["بتاعتنا","beta3etna","bitaʕitna","our (lit. belonging to us)"],["فيه","fih","fī","there is"],["قطة","2otta","ʔuṭṭa","a cat","2otta@sg"],["شقية","sha2eyya","šaʔiyya","naughty","sha2i@f"],["اسمها","esmaha","ismaha","her name (is)","ism@sg|+ -ha: her"],["مشمش.","meshmesh","mišmiš","Mishmish (lit. apricot)"]] },
+    { "en": "Every day at noon, she waits in front of the fish shop.",
+      "w": [["كل","kol","kull","every"],["يوم","yom","yōm","day","yoom@sg"],["الضهر،","el-dohr","iḍ-ḍuhr","at noon"],["بتستنى","betestanna","bitistanna","she waits","istanna@pres.3f"],["قدام","2odam","ʔuddām","in front of"],["محل","ma7all","maḥall","the shop (of)","ma7all@sg"],["السمك.","el-samak","is-samak","the fish","samaka@pl|with is- (the)"]] },
+    { "en": "Uncle Hassan the fishmonger tells her: “Go away, Mishmish, there’s nothing today!”",
+      "w": [["عم","3am","ʕamm","Uncle (a polite title for older men)"],["حسن","7asan","ḥasan","Hassan (a name)"],["السماك","el-sammak","is-sammāk","the fishmonger"],["بيقولها:","bey2ollaha","biyʔullaha","says to her","2aal@pres.3m|+ -laha: to her"],["«امشي","emshi","imši","go away (to a woman)","mishi@imp.f"],["يا","ya","ya","(word used when calling someone)"],["مشمش،","meshmesh","mišmiš","Mishmish"],["مفيش","mafeesh","mafīš","there isn’t"],["حاجة","7aga","ḥāga","anything (lit. a thing)","7aaga@sg"],["النهارده!»","ennaharda","innaharda","today"]] },
+    { "en": "But Mishmish is clever, and she waits until he turns his back.",
+      "w": [["بس","bas","bass","but"],["مشمش","meshmesh","mišmiš","Mishmish"],["ذكية،","zakeyya","zakiyya","clever","zaki@f"],["وبتستنى","w betestanna","wi bitistanna","and she waits","istanna@pres.3f|with wi- (and)"],["لحد","le7ad","li-ḥadd","until"],["ما","ma","ma","(links “until” to a verb)"],["يلف","yeleff","yiliff","he turns","laff@pres.3m|without b- (after li-ḥadd ma)"],["ضهره.","dahro","ḍahru","his back"]] },
+    { "en": "And in a second, she snatches a small fish and runs!",
+      "w": [["وفي","w fi","wi fi","and in"],["ثانية،","sanya","sanya","a second","sanya@sg"],["تخطف","te5taf","tixṭaf","she snatches","xataf@pres.3f|without b- (telling a story: “she snatches”)"],["سمكة","samaka","samaka","a fish","samaka@sg"],["صغيرة","sughayyara","ṣuġayyara","small","sughayyar@f"],["وتجري!","w tegri","wi tigri","and runs","giri@pres.3f|without b-, with wi- (and)"]] },
+    { "en": "Uncle Hassan shouts, but in the end he laughs.",
+      "w": [["عم","3am","ʕamm","Uncle"],["حسن","7asan","ḥasan","Hassan"],["بيزعق،","beyez3a2","biyizʕaʔ","shouts","zi3i2@pres.3m"],["بس","bas","bass","but"],["في","fi","fi","in"],["الآخر","el-a5er","il-āxir","the end"],["بيضحك.","beyed7ak","biyiḍḥak","laughs","di7ik@pres.3m"]] },
+    { "en": "And says: “This cat is cleverer than lots of people!”",
+      "w": [["وبيقول:","w bey2ool","wi biyʔūl","and says","2aal@pres.3m|with wi- (and)"],["«القطة","el-2otta","il-ʔuṭṭa","the cat","2otta@sg|with il- (the)"],["دي","di","di","this"],["أذكى","azka","azka","cleverer","zaki@m|comparative: azka = cleverer"],["من","men","min","than"],["ناس","nas","nās","people"],["كتير!»","kteer","ktīr","many, lots of"]] }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "titleAr": "بالقطر لأسوان",
+  "titleEn": "To Aswan by train",
+  "kind": "Explainer",
+  "topic": "Travel",
+  "level": "Intermediate",
+  "order": 13,
+  "sentences": [
+    { "en": "The best way to get to Aswan is the night train.",
+      "w": [["أحسن","a7san","aḥsan","the best"],["طريقة","taree2a","ṭarīʔa","way","tarii2a@sg"],["تروح","troo7","trūḥ","you go","raah@pres.2m|without b-"],["بيها","beeha","bīha","by it"],["أسوان","aswan","aswān","Aswan"],["هي","heya","hiyya","is"],["القطر","el-2atr","il-ʔaṭr","the train","2atr@sg|with il- (the)"],["بالليل.","bel-leil","bil-lēl","at night"]] },
+    { "en": "You board in Cairo at night and wake up in the morning to a view of the Nile.",
+      "w": [["بتركب","beterkab","bitirkab","you get on","rikib@pres.2m"],["من","men","min","from"],["القاهرة","el-2ahera","il-ʔahira","Cairo"],["بالليل،","bel-leil","bil-lēl","at night"],["وتصحى","w tes7a","wi tiṣḥa","and you wake up","si7i@pres.2m|without b-, with wi- (and)"],["الصبح","el-sob7","iṣ-ṣubḥ","in the morning"],["على","3ala","ʕala","to (lit. on)"],["منظر","manzar","manẓar","the view (of)","manzar@sg"],["النيل.","el-neel","in-nīl","the Nile"]] },
+    { "en": "The trip is long, about twelve hours, but sleeping on a train is something special.",
+      "w": [["الرحلة","el-re7la","ir-riḥla","the trip","ri7la@sg|with ir- (the)"],["طويلة،","taweela","ṭawīla","long","tawiil@f"],["حوالي","7awali","ḥawāli","about"],["اتناشر","etnashar","itnāšar","twelve"],["ساعة،","sa3a","sāʕa","hours","saa3a@sg|after numbers over ten, the singular is used"],["بس","bas","bass","but"],["النوم","el-noom","in-nōm","sleeping"],["في","fi","fi","on (lit. in)"],["القطر","el-2atr","il-ʔaṭr","the train","2atr@sg|with il- (the)"],["ليه","leeh","līh","has (lit. to it)"],["طعم","ta3m","ṭaʕm","a taste"],["تاني.","tani","tāni","different (lit. another)","taani@m"]] },
+    { "en": "Aswan is much calmer than Cairo, and the people there are very kind.",
+      "w": [["أسوان","aswan","aswān","Aswan"],["أهدى","ahda","ahda","calmer","haadi@m|comparative: ahda = calmer"],["بكتير","be-kteer","bi-ktīr","by far (lit. by a lot)"],["من","men","min","than"],["القاهرة،","el-2ahera","il-ʔahira","Cairo"],["والناس","wel-nas","win-nās","and the people"],["هناك","henak","hināk","there"],["طيبين","tayyebeen","ṭayyibīn","kind","tayyib@pl"],["جداً.","gedan","giddan","very"]] },
+    { "en": "Take a felucca on the Nile at sunset, with the wind moving the sail.",
+      "w": [["اركب","erkab","irkab","take (lit. ride)","rikib@imp.m"],["فلوكة","felooka","flūka","a felucca (Nile sailing boat)","fluuka@sg"],["في","fi","fi","on (lit. in)"],["النيل","el-neel","in-nīl","the Nile"],["وقت","wa2t","waʔt","at the time of","wa2t@sg"],["الغروب،","el-ghoroob","il-ġurūb","sunset"],["والهوا","wel-hawa","wil-hawa","and the wind"],["بيحرك","bey7arrak","biyḥarrak","moves","7arrak@pres.3m"],["الشراع.","el-sheraa3","iš-širāʕ","the sail"]] },
+    { "en": "And visit a Nubian village; the houses there are painted in cheerful colours.",
+      "w": [["وزور","w zoor","wi zūr","and visit","zaar@imp.m|with wi- (and)"],["قرية","2arya","ʔarya","a village","2arya@sg"],["نوبية،","nobeyya","nubiyya","Nubian","nuubi@f"],["البيوت","el-biyoot","il-biyūt","the houses","beet@pl|with il- (the)"],["هناك","henak","hināk","there"],["ملونة","mlawwena","mlawwina","coloured","mlawwin@f|plural things take the feminine"],["بألوان","be-alwan","bi-alwān","with colours","loon@pl|with bi- (with)"],["مبهجة.","mobhega","mubhiga","cheerful","mubhig@f"]] },
+    { "en": "And if you have time, take a trip to Abu Simbel, about three hours south of Aswan.",
+      "w": [["ولو","w law","wi law","and if"],["عندك","3andak","ʕandak","you have"],["وقت،","wa2t","waʔt","time","wa2t@sg"],["اطلع","etla3","iṭlaʕ","go on (lit. go up)","tili3@imp.m"],["رحلة","re7la","riḥla","a trip","ri7la@sg"],["لأبو","le-abu","li-abu","to Abu"],["سمبل،","sembel","simbil","Simbel"],["على","3ala","ʕala","at"],["بعد","bo3d","buʕd","a distance of"],["تلات","talat","talat","three"],["ساعات","sa3at","saʕāt","hours","saa3a@pl"],["جنوب","ganoob","ganūb","south of"],["أسوان.","aswan","aswān","Aswan"]] }
+  ]
+}

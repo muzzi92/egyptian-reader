@@ -256,5 +256,275 @@
   "sg": "طريقة|ṭarīʔa",
   "du": "طريقتين|ṭariʔtēn",
   "pl": "طرق|ṭuruʔ"
+ },
+ "suu2": {
+  "en": "market",
+  "sg": "سوق|sūʔ",
+  "du": "سوقين|suʔēn",
+  "pl": "أسواق|aswāʔ"
+ },
+ "bayyaa3": {
+  "en": "seller",
+  "sg": "بيّاع|bayyāʕ",
+  "du": "بيّاعين|bayyaʕēn",
+  "pl": "بيّاعين|bayyaʕīn"
+ },
+ "gineeh": {
+  "en": "pound (Egyptian money)",
+  "sg": "جنيه|ginēh",
+  "du": "جنيهين|ginēhēn",
+  "pl": "جنيهات|ginēhāt"
+ },
+ "7aara": {
+  "en": "alley, side street",
+  "sg": "حارة|ḥāra",
+  "du": "حارتين|ḥartēn",
+  "pl": "حواري|ḥawāri"
+ },
+ "2otta": {
+  "en": "cat",
+  "sg": "قطّة|ʔuṭṭa",
+  "du": "قطّتين|ʔuṭṭitēn",
+  "pl": "قطط|ʔuṭaṭ"
+ },
+ "ism": {
+  "en": "name",
+  "sg": "اسم|ism",
+  "du": "اسمين|ismēn",
+  "pl": "أسامي|asāmi"
+ },
+ "ma7all": {
+  "en": "shop",
+  "sg": "محل|maḥall",
+  "du": "محلّين|maḥallēn",
+  "pl": "محلّات|maḥallāt"
+ },
+ "sanya": {
+  "en": "second",
+  "sg": "ثانية|sanya",
+  "du": "ثانيتين|sanyitēn",
+  "pl": "ثواني|sawāni"
+ },
+ "samaka": {
+  "en": "a fish",
+  "sg": "سمكة|samaka",
+  "du": "سمكتين|samaktēn",
+  "pl": "سمك|samak",
+  "note": "for fish in general, Egyptians say samak"
+ },
+ "sitt": {
+  "en": "woman, lady",
+  "sg": "ست|sitt",
+  "du": "ستّين|sittēn",
+  "pl": "ستّات|sittāt"
+ },
+ "xatwa": {
+  "en": "step",
+  "sg": "خطوة|xaṭwa",
+  "du": "خطوتين|xaṭwitēn",
+  "pl": "خطوات|xaṭwāt"
+ },
+ "7alla": {
+  "en": "pot, saucepan",
+  "sg": "حلّة|ḥalla",
+  "du": "حلّتين|ḥalltēn",
+  "pl": "حلل|ḥilal"
+ },
+ "2alb": {
+  "en": "heart",
+  "sg": "قلب|ʔalb",
+  "du": "قلبين|ʔalbēn",
+  "pl": "قلوب|ʔulūb"
+ },
+ "3umr": {
+  "en": "age; life",
+  "sg": "عمر|ʕumr",
+  "pl": "أعمار|aʕmār",
+  "note": "ʕumrak kām? = how old are you?"
+ },
+ "taagir": {
+  "en": "merchant",
+  "sg": "تاجر|tāgir",
+  "du": "تاجرين|tagrēn",
+  "pl": "تجّار|tuggār"
+ },
+ "fanuus": {
+  "en": "lantern",
+  "sg": "فانوس|fanūs",
+  "du": "فانوسين|fanusēn",
+  "pl": "فوانيس|fawanīs"
+ },
+ "hidiyya": {
+  "en": "gift",
+  "sg": "هديّة|hidiyya",
+  "du": "هديّتين|hidiyytēn",
+  "pl": "هدايا|hadāya"
+ },
+ "si3r": {
+  "en": "price",
+  "sg": "سعر|siʕr",
+  "du": "سعرين|siʕrēn",
+  "pl": "أسعار|asʕār"
+ },
+ "guz2": {
+  "en": "part",
+  "sg": "جزء|guzʔ",
+  "du": "جزءين|guzʔēn",
+  "pl": "أجزاء|agzāʔ"
+ },
+ "li3ba": {
+  "en": "game; toy",
+  "sg": "لعبة|liʕba",
+  "du": "لعبتين|liʕbitēn",
+  "pl": "لعب|liʕab"
+ },
+ "2atr": {
+  "en": "train",
+  "sg": "قطر|ʔaṭr",
+  "du": "قطرين|ʔaṭrēn",
+  "pl": "قطورات|ʔuṭurāt"
+ },
+ "manzar": {
+  "en": "view, scene",
+  "sg": "منظر|manẓar",
+  "du": "منظرين|manẓarēn",
+  "pl": "مناظر|manāẓir"
+ },
+ "ri7la": {
+  "en": "trip, journey",
+  "sg": "رحلة|riḥla",
+  "du": "رحلتين|riḥlitēn",
+  "pl": "رحلات|riḥlāt"
+ },
+ "fluuka": {
+  "en": "felucca (Nile sailing boat)",
+  "sg": "فلوكة|flūka",
+  "du": "فلوكتين|flukitēn",
+  "pl": "فلوكات|flukāt"
+ },
+ "loon": {
+  "en": "colour",
+  "sg": "لون|lōn",
+  "du": "لونين|lonēn",
+  "pl": "ألوان|alwān"
+ },
+ "wa2t": {
+  "en": "time",
+  "sg": "وقت|waʔt",
+  "du": "وقتين|waʔtēn",
+  "pl": "أوقات|awʔāt"
+ },
+ "koora": {
+  "en": "ball; football",
+  "sg": "كورة|kōra",
+  "du": "كورتين|kurtēn",
+  "pl": "كور|kuwar"
+ },
+ "batal": {
+  "en": "champion; hero",
+  "sg": "بطل|baṭal",
+  "du": "بطلين|baṭalēn",
+  "pl": "أبطال|abṭāl"
+ },
+ "raagil": {
+  "en": "man",
+  "sg": "راجل|rāgil",
+  "du": "راجلين|ragilēn",
+  "pl": "رجّالة|riggāla"
+ },
+ "naadi": {
+  "en": "club",
+  "sg": "نادي|nādi",
+  "du": "ناديين|nadyēn",
+  "pl": "نوادي|nawādi"
+ },
+ "mal3ab": {
+  "en": "court, pitch; stadium",
+  "sg": "ملعب|malʕab",
+  "du": "ملعبين|malʕabēn",
+  "pl": "ملاعب|malāʕib"
+ },
+ "walad": {
+  "en": "boy; child",
+  "sg": "ولد|walad",
+  "du": "ولدين|waladēn",
+  "pl": "ولاد|wilād"
+ },
+ "7ilm": {
+  "en": "dream",
+  "sg": "حلم|ḥilm",
+  "du": "حلمين|ḥilmēn",
+  "pl": "أحلام|aḥlām"
+ },
+ "ard": {
+  "en": "land; ground",
+  "sg": "أرض|arḍ",
+  "du": "أرضين|arḍēn",
+  "pl": "أراضي|arāḍi"
+ },
+ "balad": {
+  "en": "country; town",
+  "sg": "بلد|balad",
+  "du": "بلدين|baladēn",
+  "pl": "بلاد|bilād"
+ },
+ "gabal": {
+  "en": "mountain",
+  "sg": "جبل|gabal",
+  "du": "جبلين|gabalēn",
+  "pl": "جبال|gibāl"
+ },
+ "mawsim": {
+  "en": "season",
+  "sg": "موسم|mawsim",
+  "du": "موسمين|mawsimēn",
+  "pl": "مواسم|mawāsim"
+ },
+ "sadd": {
+  "en": "dam",
+  "sg": "سد|sadd",
+  "du": "سدّين|saddēn",
+  "pl": "سدود|sudūd"
+ },
+ "2issa": {
+  "en": "story",
+  "sg": "قصّة|ʔiṣṣa",
+  "du": "قصّتين|ʔiṣṣitēn",
+  "pl": "قصص|ʔiṣaṣ"
+ },
+ "7itta": {
+  "en": "place; piece",
+  "sg": "حتّة|ḥitta",
+  "du": "حتّتين|ḥittitēn",
+  "pl": "حتت|ḥitat"
+ },
+ "3aalim": {
+  "en": "scholar, scientist",
+  "sg": "عالم|ʕālim",
+  "du": "عالمين|ʕalmēn",
+  "pl": "علما|ʕulama"
+ },
+ "kitaab": {
+  "en": "book",
+  "sg": "كتاب|kitāb",
+  "du": "كتابين|kitabēn",
+  "pl": "كتب|kutub"
+ },
+ "kilma": {
+  "en": "word",
+  "sg": "كلمة|kilma",
+  "du": "كلمتين|kilmitēn",
+  "pl": "كلمات|kalimāt"
+ },
+ "shakl": {
+  "en": "shape; look; way",
+  "sg": "شكل|šakl",
+  "du": "شكلين|šaklēn",
+  "pl": "أشكال|aškāl"
+ },
+ "asl": {
+  "en": "origin",
+  "sg": "أصل|aṣl",
+  "pl": "أصول|uṣūl"
  }
 }

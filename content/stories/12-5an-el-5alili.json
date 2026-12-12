@@ -1,0 +1,26 @@
+{
+  "titleAr": "يوم في خان الخليلي",
+  "titleEn": "A day in Khan el-Khalili",
+  "kind": "Explainer",
+  "topic": "Travel",
+  "level": "Intermediate",
+  "order": 12,
+  "sentences": [
+    { "en": "Khan el-Khalili is an old market in the heart of Cairo.",
+      "w": [["خان","5an","xān","Khan (a caravan inn)"],["الخليلي","el-5alili","il-xalīli","el-Khalili"],["سوق","soo2","sūʔ","a market","suu2@sg"],["قديم","2adeem","ʔadīm","old","2adiim@m"],["في","fi","fi","in"],["قلب","2alb","ʔalb","the heart (of)","2alb@sg"],["القاهرة.","el-2ahera","il-ʔahira","Cairo"]] },
+    { "en": "It’s more than six hundred years old, and it used to be a place for merchants.",
+      "w": [["عمره","3omro","ʕumru","its age (is)","3umr@sg|+ -u: its"],["أكتر","aktar","aktar","more"],["من","men","min","than"],["ستمية","settomeya","suttumiyya","six hundred"],["سنة،","sana","sana","years","sana@sg|after numbers over ten, the singular is used"],["وكان","w kan","wi kān","and it was","kaan@past.3m|with wi- (and)"],["زمان","zaman","zamān","in the past"],["مكان","makan","makān","a place","makaan@sg"],["للتجار.","let-toggar","lit-tuggār","for merchants","taagir@pl|with li- (for) and it- (the)"]] },
+    { "en": "Today there are shops selling lanterns, copper, spices and gifts.",
+      "w": [["النهارده","ennaharda","innaharda","today"],["فيه","fih","fī","there are"],["محلات","ma7allat","maḥallāt","shops","ma7all@pl"],["بتبيع","betbee3","bitbīʕ","selling (lit. that sell)","baa3@pres.3f|plural things take “she”"],["فوانيس","fawanees","fawanīs","lanterns","fanuus@pl"],["ونحاس","w na7as","wi naḥās","and copper"],["وتوابل","w tawabel","wi tawābil","and spices"],["وهدايا.","w hadaya","wi hadāya","and gifts","hidiyya@pl|with wi- (and)"]] },
+    { "en": "If you like something, don’t pay the first price he tells you.",
+      "w": [["لو","law","law","if"],["عجبتك","3agabetak","ʕagabitak","you liked (lit. it pleased you)","3agab@past.3f|+ -ak: you (“it pleased you”)"],["حاجة،","7aga","ḥāga","something","7aaga@sg"],["ماتدفعش","matedfa3sh","matidfaʕš","don’t pay","dafa3@imp.m|negative command: ma-…-š"],["أول","awel","awwil","the first"],["سعر","se3r","siʕr","price","si3r@sg"],["يقولهولك.","ye2olhoolak","yiʔulhūlak","he tells you","2aal@pres.3m|without b-, + -hū-lak: it to you"]] },
+    { "en": "Haggling is part of the game here, and the seller himself expects you to haggle.",
+      "w": [["الفصال","el-fesal","il-fiṣāl","haggling"],["هنا","hena","hina","here"],["جزء","goz2","guzʔ","part","guz2@sg"],["من","men","min","of"],["اللعبة،","el-le3ba","il-liʕba","the game","li3ba@sg|with il- (the)"],["والبياع","wel-bayya3","wil-bayyāʕ","and the seller","bayyaa3@sg|with wi- (and) and il- (the)"],["نفسه","nafso","nafsu","himself"],["مستني","mestanni","mistanni","is expecting (lit. waiting)","mistanni@m"],["تفاصل.","tfasel","tfāṣil","you to haggle","faasil@pres.2m|without b-"]] },
+    { "en": "Smile, speak calmly, and if you don’t like the price, walk away slowly.",
+      "w": [["ابتسم،","ebtesem","ibtisim","smile","ibtasam@imp.m"],["واتكلم","w etkallem","wi itkallim","and speak","itkallim@imp.m|with wi- (and)"],["بهدوء،","be-hodoo2","bi-hudūʔ","calmly"],["ولو","w law","wi law","and if"],["السعر","el-se3r","is-siʕr","the price","si3r@sg|with is- (the)"],["مش","mesh","miš","not"],["عاجبك","3agbak","ʕagbak","pleasing you (= you don’t like it)","3aagib@m|+ -ak: you"],["امشي","emshi","imši","walk away","mishi@imp.m"],["بالراحة.","bel-ra7a","bir-rāḥa","slowly, gently"]] },
+    { "en": "Sometimes the seller calls out to you: “Come back, fine, just for you!”",
+      "w": [["ساعات","sa3at","saʕāt","sometimes (lit. hours)","saa3a@pl|here it means “sometimes”"],["البياع","el-bayya3","il-bayyāʕ","the seller","bayyaa3@sg|with il- (the)"],["يناديلك","ynadeelak","ynadīlak","calls out to you","naada@pres.3m|without b-, + -lak: to you"],["ويقول:","w ye2ool","wi yiʔūl","and says","2aal@pres.3m|without b-, with wi- (and)"],["«تعالى،","ta3ala","taʕāla","come here","geh@imp.m"],["خلاص،","5alas","xalāṣ","fine, done"],["علشانك!»","3alashanak","ʕalašānak","for you, just for you"]] },
+    { "en": "And after shopping, sit at El-Fishawy café and drink tea with mint.",
+      "w": [["وبعد","w ba3d","wi baʕd","and after"],["التسوق،","el-tasawwo2","it-tasawwuʔ","shopping"],["اقعد","o23od","uʔʕud","sit","2a3ad@imp.m"],["على","3ala","ʕala","at (lit. on)"],["قهوة","2ahwet","ʔahwit","the café (of)","ahwa@sg|here ʔahwit = “the café of”"],["الفيشاوي","el-fishawi","il-fišāwi","El-Fishawy"],["واشرب","w eshrab","wi išrab","and drink","shirib@imp.m|with wi- (and)"],["شاي","shay","šāy","tea"],["بالنعناع.","bel-ne3na3","bin-niʕnāʕ","with mint"]] }
+  ]
+}
