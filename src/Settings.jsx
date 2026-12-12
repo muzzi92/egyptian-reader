@@ -35,7 +35,7 @@ export default function Settings({ settings, setSettings, flags, setFlags, index
           <section className="card">
             <h2>Reported problems ({items.length})</h2>
             {items.length === 0 ? (
-              <p className="muted small">Tap the flag on any sentence to report a mistake. They collect here so you can send them to Claude in one go.</p>
+              <p className="muted small">Tap the flag on any sentence to report a mistake. They collect here so you can send them to Muzzi in one go.</p>
             ) : (
               <>
                 <ul className="flag-list" id="flag-text">
@@ -59,7 +59,7 @@ export default function Settings({ settings, setSettings, flags, setFlags, index
                     Clear
                   </button>
                 </div>
-                <p className="muted small">Paste them into your chat with Claude, then clear them once they're fixed.</p>
+                <p className="muted small">Paste them into a message to Muzzi, then clear them once they're fixed.</p>
               </>
             )}
           </section>
@@ -67,8 +67,9 @@ export default function Settings({ settings, setSettings, flags, setFlags, index
           <section className="card">
             <h2>About</h2>
             <p className="muted small">
-              Stories are written in Egyptian Arabic (عامية) by Claude and voiced with Microsoft's Egyptian Arabic voice. Your settings, saved words and reports are stored on this phone
-              only.
+              This educational app was built by Muzzi Aldean and is not for commercial use. Please reach out to Muzzi if you have any questions or feedback.
+            </p>
+            <p className="muted small">Your settings, saved words and reports are stored on this phone only.
             </p>
           </section>
         </main>

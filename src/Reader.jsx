@@ -251,7 +251,7 @@ export default function Reader({ id, index, lexicon, settings, setSettings, save
           <button className="btn primary" onClick={saveFlag}>
             Save report
           </button>
-          <div className="muted small">Your reports are collected under Settings, ready to send to Claude.</div>
+          <div className="muted small">Your reports are collected under Settings, ready to send to Muzzi.</div>
         </div>
       )}
     </div>
